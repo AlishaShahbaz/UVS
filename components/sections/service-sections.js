@@ -336,6 +336,25 @@ export function HandoffSection({ handoff, target }) {
    ACT
    ========================================================================== */
 
+/**
+ * MORE TO READ — the site's own cross-links, in one place.
+ *
+ * Before this existed, /technologies had one inbound link, /blog had two and
+ * /faq had three, while the operations pages carried twenty-plus each. A page
+ * nobody links to is a page Google crawls rarely and ranks poorly, and the FAQ
+ * page is the one an answer engine is most likely to quote.
+ *
+ * It lives in the shared CTA so every service and operations page carries it
+ * and no page can quietly lose it in a rewrite.
+ */
+const MORE_TO_READ = [
+  { href: '/faq', label: 'Common questions' },
+  { href: '/blog', label: 'Guides and write-ups' },
+  { href: '/operations', label: 'All desks' },
+  { href: '/services', label: 'All systems' },
+  { href: '/technologies', label: 'Technologies we use' },
+];
+
 export function CtaSection({
   headline = { lead: 'Tell us the problem,', accent: 'not the specification.' },
   body = 'A short call is usually enough to say which half of the business your problem belongs to, roughly what it costs, and whether it is worth doing at all.',
@@ -353,6 +372,24 @@ export function CtaSection({
           <Button href="/industries" variant="outline">
             Find your business type
           </Button>
+        </div>
+
+        <div className="border-paper-edge flex flex-col gap-5 border-t pt-10">
+          <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
+            More to read
+          </p>
+          <ul className="flex flex-wrap gap-x-8 gap-y-3">
+            {MORE_TO_READ.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="text-micro text-prose-soft hover:text-prose underline underline-offset-4 transition-colors"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {related.length > 0 && (

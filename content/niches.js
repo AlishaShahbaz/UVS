@@ -46,7 +46,12 @@ const nicheEntries = [
     constraint:
       'Booking has to respect real technician availability and real drive time. An agent that books two jobs an hour apart across town has created a problem, not solved one.',
     services: ['ai-voice-agents', 'google-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'live-chat-support'],
+    operations: [
+      'after-hours-answering',
+      'answering-service',
+      'voice-calls',
+      'order-taking',
+    ],
   },
   {
     slug: 'ecommerce',
@@ -82,7 +87,7 @@ const nicheEntries = [
     constraint:
       'Patient data has a boundary it cannot cross, and every automated action needs an audit trail. Where data cannot leave your infrastructure, the system runs inside it — that is an architecture decision made on day one, not a setting toggled later.',
     services: ['ai-voice-agents', 'ai-agents', 'website-development', 'seo'],
-    operations: ['voice-calls', 'email-support', 'data-entry'],
+    operations: ['answering-service', 'after-hours-answering', 'voice-calls', 'data-entry'],
   },
   {
     slug: 'logistics',
@@ -118,7 +123,12 @@ const nicheEntries = [
     constraint:
       'Qualification cannot become gatekeeping. An agent that filters too hard loses the buyer who was worth the call, so the escalation rule matters more than the qualification rule.',
     services: ['ai-voice-agents', 'google-ads', 'meta-ads', 'website-development', 'seo'],
-    operations: ['voice-calls', 'live-chat-support', 'data-entry'],
+    operations: [
+      'virtual-assistant',
+      'answering-service',
+      'voice-calls',
+      'live-chat-support',
+    ],
   },
   {
     slug: 'fintech',
@@ -247,7 +257,7 @@ const nicheEntries = [
     constraint:
       'An intake system may collect and route, never advise. The line between qualification and legal advice has to be drawn in the prompt, enforced in the tooling, and visible in the transcript.',
     services: ['ai-voice-agents', 'google-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'live-chat-support', 'data-entry'],
+    operations: ['after-hours-answering', 'answering-service', 'voice-calls', 'data-entry'],
   },
   {
     slug: 'saas',
@@ -283,7 +293,7 @@ const nicheEntries = [
     constraint:
       'Availability must be live against the PMS or booking system. Taking a reservation for a room that is gone is worse than missing the call.',
     services: ['ai-voice-agents', 'meta-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'live-chat-support', 'limo-dispatching'],
+    operations: ['answering-service', 'voice-calls', 'order-taking', 'limo-dispatching'],
   },
   {
     slug: 'education',
@@ -319,7 +329,7 @@ const nicheEntries = [
     constraint:
       'Bay capacity, technician skill and parts availability are three separate constraints on one booking. A system that models only the calendar will book work that cannot be done.',
     services: ['ai-voice-agents', 'google-ads', 'meta-ads', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'b2b-sales'],
+    operations: ['answering-service', 'voice-calls', 'order-taking', 'b2b-sales'],
   },
   {
     slug: 'manufacturing',
