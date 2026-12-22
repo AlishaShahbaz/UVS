@@ -18,6 +18,7 @@ import { Inter_Tight, Instrument_Serif, JetBrains_Mono } from 'next/font/google'
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { company } from '@/content/company';
+import { GoogleAnalytics } from '@/components/analytics/google-analytics';
 import './globals.css';
 
 const interTight = Inter_Tight({
@@ -57,6 +58,7 @@ export const metadata = {
     url: company.url,
   },
   twitter: { card: 'summary_large_image' },
+  verification: { google: 'AW_K9P9gms67VELL4SZ4qkriFV7pZpp95Bxf5fJstlE' },
   robots: {
     index: true,
     follow: true,
@@ -94,6 +96,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <GoogleAnalytics />
       </body>
     </html>
   );
