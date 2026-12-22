@@ -64,8 +64,18 @@ export default async function IndustryPage({ params }) {
   if (!niche) notFound();
 
   const services = servicesForNiche(niche);
+  /* A niche lists its desks as { slug, note }. The note is why that desk
+     matters to this business type, and it replaces the desk's own summary on
+     this page — otherwise fifteen industry pages carry the same four
+     paragraphs and none of them reads as written for anybody. Plain strings
+     are still accepted and fall back to the summary. */
   const operations = (niche.operations ?? [])
-    .map((s) => operationBySlug[s])
+    .map((entry) => {
+      const slug = typeof entry === 'string' ? entry : entry.slug;
+      const operation = operationBySlug[slug];
+      if (!operation) return null;
+      return { ...operation, note: typeof entry === 'string' ? null : entry.note };
+    })
     .filter(Boolean);
 
   /* Pull the service-specific writing back out for this niche, so the page can
@@ -339,7 +349,7 @@ export default async function IndustryPage({ params }) {
                       </span>
                       <span className="text-h4 font-medium">{operation.title}</span>
                       <span className="text-micro text-prose-inv-faint leading-relaxed">
-                        {operation.summary}
+                        {operation.note ?? operation.summary}
                       </span>
                     </Link>
                   </li>
