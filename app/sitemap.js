@@ -50,6 +50,7 @@ export default function sitemap() {
     entry('/about', 0.6),
     entry('/technologies', 0.5),
     entry('/faq', 0.6),
+    entry('/australia', 0.7),
     entry('/contact', 0.7),
     ...legalSlugs.map((slug) => entry(`/legal/${slug}`, 0.2, 'yearly')),
   ];
