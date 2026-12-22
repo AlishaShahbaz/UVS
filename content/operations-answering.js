@@ -256,6 +256,14 @@ export const answeringOperations = [
         q: 'Is this the same as your Voice Calls desk?',
         a: 'It is the same operation entered from a different direction. Voice Calls is the full operational engagement — inbound, outbound, overflow, with an SLA. This page is for businesses whose problem is specifically the unanswered inbound call. If you need outbound work as well, start there.',
       },
+      {
+        q: 'What is an answering service?',
+        a: 'An answering service is a team that answers your business line in your company name when you cannot. Calls are taken by a person, handled to rules you write, and passed to you as messages, booked appointments or transferred calls — rather than going to voicemail.',
+      },
+      {
+        q: 'How do you choose an answering service?',
+        a: 'Ask three things in writing: what is billed and whether hold and transfer time counts, what happens when the first escalation attempt fails, and whether you can see a log of every call. The answers separate providers far better than the feature list on the page does.',
+      },
     ],
 
     handoff: {
@@ -481,6 +489,18 @@ export const answeringOperations = [
         q: 'What if your system fails overnight?',
         a: 'Calls fall back to your existing line automatically. The failure mode is exactly what you have today, never a dead line.',
       },
+      {
+        q: 'Is an out-of-hours answering service the same thing?',
+        a: 'Yes. Out of hours is the British phrasing and after hours the American one, and they describe the same cover: your line answered by a person once the office closes. If you are searching for an out-of-hours answering service in the UK, this is the desk you want.',
+      },
+      {
+        q: 'Do you cover weekends and public holidays?',
+        a: 'Yes, and they are usually the hours that matter most. A weekend answering service is often where the value shows up first, because a competitor who answers on a Saturday takes the job that reached your voicemail on Friday evening.',
+      },
+      {
+        q: 'Can you cover overnight only?',
+        a: 'Yes. Some businesses want an overnight answering service and nothing else, where the evening is already staffed but nobody is on after midnight. Cover is set by the hours you choose rather than by a package, and emergency call answering can run on a separate rule inside those hours.',
+      },
     ],
 
     handoff: {
@@ -701,6 +721,14 @@ export const answeringOperations = [
       {
         q: 'Do callers know the receptionist is remote?',
         a: 'The greeting is yours, so the experience matches an in-house front desk. We do not instruct agents to claim to be sitting in your office, and if a caller asks directly they get an honest answer.',
+      },
+      {
+        q: 'What is a virtual receptionist?',
+        a: 'A virtual receptionist is a trained person who answers your phone in your company name from outside your office. They greet, screen, transfer and book into your calendar the way an in-house receptionist would, without the desk, the chair or the cover problem when that person is ill.',
+      },
+      {
+        q: 'How much does a virtual receptionist cost?',
+        a: 'Cost depends on how many calls you get and which hours you want covered, so a quote follows a conversation rather than a price list. Most providers bill per minute or per call; we price a desk against your actual volume once we have seen a week of it.',
       },
     ],
 
