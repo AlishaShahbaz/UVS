@@ -1,5 +1,5 @@
 /**
- * TRADE ANSWERING PAGES.
+ * VERTICAL ANSWERING PAGES.
  *
  * Three pages, one template, and a hard rule: swap the trade name between any
  * two of them and both have to stop making sense. That is the test Google
@@ -255,6 +255,318 @@ export const trades = [
       {
         q: 'Can the desk cover only the hours we are on site?',
         a: 'Yes. Daytime overflow is the common starting point for electrical contractors, which is the reverse of what HVAC and plumbing companies usually need, because your missed calls cluster during working hours rather than after them.',
+      },
+    ],
+    related: ['answering-service', 'after-hours-answering', 'virtual-receptionist'],
+  },
+  {
+    slug: 'roofing',
+    label: 'Roofing',
+    metaTitle: 'Roofing Answering Service — Storm Weeks Covered',
+    metaDescription:
+      'An answering service for roofers: leak calls separated from quote enquiries, storm surges absorbed, and inspections booked while you are on a roof.',
+    headline: {
+      lead: 'A roof leak is a water emergency',
+      accent: 'that happens to be on a roof.',
+    },
+    intro:
+      'Roofing demand does not arrive steadily. It arrives with the weather — a storm passes through on Tuesday night and Wednesday brings a week of calls in a single morning, from people whose ceilings are already marked.',
+    forWhom:
+      'Roofing contractors doing repair and replacement work, including storm and insurance work, where the owner is usually on a roof and the phone is in a van.',
+    triageTitle: 'What counts as a roofing emergency',
+    triageLead:
+      'Water inside the building is the line. Everything else is a job with a date on it:',
+    triage: [
+      {
+        label: 'Water coming in now',
+        body: 'An active leak into a room, a ceiling that is bulging or staining while the caller watches, or a section of roof that has come off. These are sorted by your rule and escalated, usually with a temporary-cover question attached.',
+      },
+      {
+        label: 'Damage, but dry inside',
+        body: 'Missing tiles or slates, a dislodged ridge, a blocked or broken gutter, flashing lifted by wind. Booked for inspection, with the detail that tells you whether it needs a ladder or a scaffold.',
+      },
+      {
+        label: 'Quote work',
+        body: 'Full replacements, flat roof renewals, insurance claims and surveys. The slowest calls and the largest invoices, and the ones most often lost because nobody answered during a working day.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in your company name and confirm the property is inside your area.',
+      'Establish whether water is entering the building right now, and whether the caller can safely contain it. That single answer decides which pile the call goes in.',
+      'Take what the caller can see from the ground — which part of the roof, what came off, whether there is scaffolding already up, how old the roof is if they know.',
+      'Record the property type and height, because a bungalow and a three-storey terrace are different jobs before anyone quotes.',
+      'Ask whether an insurance claim is involved, so the paperwork conversation starts on the first call rather than the third.',
+      'Escalate by your rule or book the inspection, and leave the job written up where your team already looks for work.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'Storm days get answered',
+        body: 'The morning after a storm produces more calls in two hours than a normal week. Those calls are answered in parallel instead of landing in a voicemail box that fills up.',
+      },
+      {
+        label: 'Quote enquiries stop going to whoever picks up',
+        body: 'A full roof is a five-figure job that often goes to the first company that answers the phone. Being on a roof is not a reason to lose it.',
+      },
+      {
+        label: 'Insurance work arrives with its facts attached',
+        body: 'Claim reference, insurer, date of damage and whether a loss adjuster has been out — captured on the first call, not reconstructed later.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can you tell the difference between a real leak and a blocked gutter?',
+        a: 'Agents do not diagnose roofs. They ask the questions on your intake sheet and record the answers, and your rule decides what happens. In practice the sorting question is whether water is entering the building, which a caller can answer without knowing anything about roofing.',
+      },
+      {
+        q: 'What happens during a storm when calls arrive together?',
+        a: 'They are answered in parallel rather than queued behind one person. Every call is logged with the time it came in, so when you work through the list the order reflects who called first and how bad it was.',
+      },
+      {
+        q: 'Do you book inspections directly into our diary?',
+        a: 'Where you want that, yes — agents work in the system you already use. Some roofing companies prefer every job to come back as a message so the owner sets the route for the day. Both are normal and it is decided before the desk goes live.',
+      },
+      {
+        q: 'Can agents give a price over the phone?',
+        a: 'No, unless you supply a published price list and tell us to read from it. Roofing prices depend on access, pitch and what is under the covering, and a number given on the phone becomes an argument on the scaffold.',
+      },
+      {
+        q: 'We only want cover for storm weeks. Is that possible?',
+        a: 'Yes. Some roofing companies run the desk permanently, others switch it on when the forecast turns. Seasonal and on-demand cover are both workable, though a desk that runs continuously knows your rules better by the time the weather arrives.',
+      },
+    ],
+    related: ['after-hours-answering', 'answering-service', 'order-taking'],
+  },
+  {
+    slug: 'construction',
+    label: 'Construction',
+    metaTitle: 'Construction Answering Service — Bids & Site Calls',
+    metaDescription:
+      'An answering service for builders: tender and quote enquiries qualified, site and supplier calls handled, and nothing missed while you are on site.',
+    headline: {
+      lead: 'The call worth six figures',
+      accent: 'arrives while you are on site.',
+    },
+    intro:
+      'Construction is the trade where the emergency is not the problem. The problem is that the calls that matter — a tender invitation, an architect with a project, a client ready to start — all arrive between eight and five, which is exactly when the phone is in a pocket on a noisy site.',
+    forWhom:
+      'Main contractors, builders, fit-out and specialist trade firms where the person who wins work is also the person running the site.',
+    triageTitle: 'What a construction desk sorts',
+    triageLead:
+      'The sorting here is commercial rather than urgent. Most construction desks run three lanes:',
+    triage: [
+      {
+        label: 'New work',
+        body: 'Tender invitations, architects, developers, and clients with a project. These are qualified properly — scope, location, timescale, whether drawings exist, whether planning is in place — and reach you as something you can price rather than a name and a number.',
+      },
+      {
+        label: 'Live job traffic',
+        body: 'Suppliers confirming deliveries, subcontractors chasing information, clients asking when the plasterer is coming. Handled against the job record so the site manager is not fielding them from a scaffold.',
+      },
+      {
+        label: 'Everything else',
+        body: 'Recruitment calls, sales calls and the ones that are not worth your afternoon. Filtered out, logged, and not passed on.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in your company name, and identify quickly whether this is new work, a live job, or neither.',
+      'For new work, run your qualification questions: type of project, location, approximate value or size, when it starts, who else is involved, and whether there are drawings or a specification already.',
+      'For live job calls, take the job reference and the question, and route by your rule — some go to the site manager, most do not need to.',
+      'Capture the caller’s preferred callback window, because a developer who cannot reach you twice will call the next contractor.',
+      'Write it up where your team already works, so the enquiry is in the pipeline rather than in somebody’s phone.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'Tender invitations stop being missed',
+        body: 'An invitation to price has a deadline on it. Missing the call can mean missing the window entirely, and the next invitation may not come.',
+      },
+      {
+        label: 'The site manager stops being a switchboard',
+        body: 'Supplier and subcontractor calls are absorbed before they reach the person who is meant to be running the work.',
+      },
+      {
+        label: 'Enquiries arrive priced-ready',
+        body: 'Scope, location, value band and timescale captured on the first call, so the callback is a conversation about the job rather than about the basics.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can your agents qualify a construction enquiry properly?',
+        a: 'They work from your qualification sheet, not from judgement. You decide the questions — project type, value band, location, start date, procurement route — and the agent asks all of them in order. The skill is in asking consistently, which is what gets lost when a site manager answers between deliveries.',
+      },
+      {
+        q: 'Do you answer during the day or only after hours?',
+        a: 'Mostly during the day, which is the opposite of what plumbing and HVAC companies need. Construction calls cluster inside working hours, and that is exactly when nobody is free to answer them.',
+      },
+      {
+        q: 'What about calls from our own subcontractors?',
+        a: 'They are handled against the job record by your rule. Many firms want them taken, logged and batched rather than put through, so the site manager deals with ten messages at a sensible point in the day instead of ten interruptions.',
+      },
+      {
+        q: 'Will you filter out sales and recruitment calls?',
+        a: 'Yes, and that is often the first thing clients notice. They are logged so you can see what was blocked, and never put through unless your rule says otherwise.',
+      },
+      {
+        q: 'Can you handle calls for more than one trading name?',
+        a: 'Yes. Agents answer in whichever company name the number belongs to, with a separate greeting and separate rules for each. Groups running a main contractor and a specialist arm usually do exactly this.',
+      },
+    ],
+    related: ['answering-service', 'b2b-sales', 'virtual-receptionist'],
+  },
+  {
+    slug: 'real-estate',
+    label: 'Real estate and property management',
+    metaTitle: 'Real Estate & Property Management Answering Service',
+    metaDescription:
+      'An answering service for estate agents and property managers: viewing enquiries answered first, and out-of-hours tenant repairs triaged by your own rules.',
+    headline: {
+      lead: 'Two phone lines, one number:',
+      accent: 'the buyer, and the tenant with a leak.',
+    },
+    intro:
+      'Property is unusual because the same number carries two completely different calls. One is an applicant who is ringing three agencies and will register with whoever answers. The other is a tenant at eleven at night with water coming through a light fitting, and a landlord obligation attached to the answer.',
+    forWhom:
+      'Sales and lettings agencies, property managers and block managers, including those carrying out-of-hours obligations for landlords or freeholders.',
+    triageTitle: 'How the two lines get sorted',
+    triageLead:
+      'The first question is which business the call belongs to, because the rules after that are different:',
+    triage: [
+      {
+        label: 'Tenant emergency',
+        body: 'Water entering a property, no heating or hot water in winter, no power, a failed lock or anything affecting security. Handled by your out-of-hours protocol, with the contractor or on-call manager reached by the route you set and the time recorded.',
+      },
+      {
+        label: 'Tenant routine',
+        body: 'A dripping tap, a broken appliance, a repair chase. Logged against the property and the tenancy, and left for the office rather than waking anybody.',
+      },
+      {
+        label: 'New business',
+        body: 'Viewing requests, valuation enquiries, applicants and landlords looking for an agent. Speed decides these. A viewing booked at eight in the evening is a viewing your competitor did not get.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in your agency name, and establish immediately whether the caller is a tenant, an applicant, a landlord or a contractor.',
+      'For a tenant, take the property address and the tenancy reference if they have it, then work your emergency definition — is there water, heat, power or security involved.',
+      'Where it qualifies, follow your out-of-hours protocol exactly: the named contractor, the on-call manager, or the escalation list in order, with each attempt recorded.',
+      'For an applicant, book the viewing or register the enquiry while they are still on the phone, with budget, area and timescale captured.',
+      'Everything is written into your system against the right property, so the morning starts with a diary rather than a voicemail list.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'The evening applicant becomes a viewing',
+        body: 'Most property searching happens after work. An agency that answers at seven in the evening is registering the applicants the nine-to-five agencies hear about the next day.',
+      },
+      {
+        label: 'Out-of-hours obligations have a record',
+        body: 'What the tenant reported, when, who was contacted and when they answered. If a landlord or a complaint asks later, the log answers instead of memory.',
+      },
+      {
+        label: 'Negotiators stop fielding maintenance calls',
+        body: 'The people paid to let and sell property stop spending their afternoons on repair chases, which is the most common quiet drain in an agency.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can you follow our out-of-hours repair protocol exactly?',
+        a: 'That is the main thing this desk does. You supply the definition of an emergency, the contractor list and the escalation order, and the agent follows it and records each step. Where a block or a landlord has its own protocol, that one is used for those properties.',
+      },
+      {
+        q: 'Do you contact our contractors directly?',
+        a: 'Where you want that, yes — many managers prefer the contractor called straight away for genuine emergencies, with the manager informed rather than woken. Where you want every call to come to you first, it does.',
+      },
+      {
+        q: 'Can agents book viewings into our diary?',
+        a: 'Yes, against your availability rather than into an empty slot. Which properties can be booked without a confirmation step is something you set.',
+      },
+      {
+        q: 'How do you handle a tenant who calls something an emergency when it is not?',
+        a: 'Politely, and by your definition rather than theirs. The call is logged with what was described, so if your definition is sorting wrongly you can see it in the log and change it rather than discovering it through a complaint.',
+      },
+      {
+        q: 'We manage blocks as well as lets. Can the rules differ?',
+        a: 'Yes. Block management calls — communal failures, lifts, door entry, leaks between flats — usually need a different list and a different urgency rule, and they can run as a separate protocol on the same line.',
+      },
+    ],
+    related: ['virtual-assistant', 'answering-service', 'after-hours-answering'],
+  },
+  {
+    slug: 'medical',
+    label: 'Medical and dental',
+    metaTitle: 'Medical Answering Service for Clinics & Dental',
+    metaDescription:
+      'An answering service for clinics and dental practices: patient calls answered and booked, urgent ones routed by your protocol, and no clinical advice given.',
+    headline: {
+      lead: 'The one thing a medical desk must never do',
+      accent: 'is give an opinion.',
+    },
+    intro:
+      'A medical answering service is defined by its boundary rather than its script. Agents take calls, book appointments and follow a practice protocol — and they do not assess symptoms, advise, or decide how serious anything is. Everything else is built around holding that line.',
+    forWhom:
+      'Clinics, dental and specialty practices, and telehealth groups running their own front desk, including those with an on-call clinician out of hours.',
+    triageTitle: 'What the desk does, and what it will not',
+    triageLead: 'The split is simple and it is not negotiable:',
+    triage: [
+      {
+        label: 'Routed by protocol',
+        body: 'A caller describing something on your urgent list is routed the way you have written it — to the on-call clinician, to your out-of-hours provider, or told to use the emergency number. The agent reads your words; they do not judge the symptom.',
+      },
+      {
+        label: 'Handled by the desk',
+        body: 'Appointment booking, rescheduling and cancellations, recall calls, repeat-prescription requests passed to your process, directions, opening times and account questions.',
+      },
+      {
+        label: 'Never',
+        body: 'Clinical advice, symptom assessment, reassurance about whether something can wait, or any sentence that could be read as triage. If a call goes beyond the protocol, it goes to a clinician.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in the practice name with the greeting you supply.',
+      'Identify the patient against your system, and confirm the detail your practice uses for that.',
+      'Listen for anything on your urgent list. Where it appears, stop the booking conversation and follow the protocol you have written, word for word.',
+      'Otherwise, book, move or cancel the appointment in your own system, respecting the rules that govern which clinician and which appointment type.',
+      'Record the call against the patient record the way your practice requires, so the morning list and the notes agree.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'Reception stops choosing between the desk and the phone',
+        body: 'The person in front of you and the person ringing both get answered, instead of one of them waiting.',
+      },
+      {
+        label: 'The cancellation gets refilled',
+        body: 'A cancellation taken at eight in the evening can be offered to somebody on the waiting list before the clinic opens, which is the difference between a lost slot and a used one.',
+      },
+      {
+        label: 'Out-of-hours routing is consistent',
+        body: 'The protocol is followed the same way at three in the morning as at three in the afternoon, and each routing decision is logged.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Will your agents ever advise a patient?',
+        a: 'No. That is the boundary this desk is built around. Agents follow a written protocol and route anything on your urgent list to a clinician or to the number you nominate. They do not assess, reassure or judge urgency, and the script is written so they are never asked to.',
+      },
+      {
+        q: 'Is the service HIPAA compliant?',
+        a: 'Compliance is an arrangement, not a badge. What matters is what data the desk touches, where it is stored, what the agreement says and what is logged — and that is written down and signed before the desk goes live rather than claimed on a web page. Practices outside the United States have their own equivalent, and the same applies.',
+      },
+      {
+        q: 'Can you book into our practice management system?',
+        a: 'Agents work in the system your practice already uses, with access limited to what the role needs. Which appointment types can be booked without a clinician confirming is a rule you set.',
+      },
+      {
+        q: 'What about repeat prescription requests?',
+        a: 'They are taken and passed into your own process. The desk does not make a decision about a prescription and does not chase one.',
+      },
+      {
+        q: 'Do dental practices use this differently?',
+        a: 'Yes. Dental desks spend more time on cancellations, recalls and pain calls, and the urgent list is shorter and more specific — which is why the protocol is written per practice rather than taken from a template.',
       },
     ],
     related: ['answering-service', 'after-hours-answering', 'virtual-receptionist'],

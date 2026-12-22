@@ -70,7 +70,7 @@ const nicheEntries = [
     /* Trade-level pages. Each one is written around what counts as an emergency
        in that trade, which is the only thing that stops three near-identical
        pages. See content/trades.js. */
-    tradePages: ['hvac', 'plumbing', 'electrical'],
+    tradePages: ['hvac', 'plumbing', 'electrical', 'roofing', 'construction'],
   },
   {
     slug: 'ecommerce',
@@ -143,6 +143,7 @@ const nicheEntries = [
         note: 'Referrals, forms and records keyed into your system with an audit trail behind each entry.',
       },
     ],
+    tradePages: ['medical'],
   },
   {
     slug: 'logistics',
@@ -219,6 +220,7 @@ const nicheEntries = [
         note: 'Portal and website enquiries qualified before they land in an inbox nobody is watching.',
       },
     ],
+    tradePages: ['real-estate'],
   },
   {
     slug: 'fintech',
