@@ -18,6 +18,7 @@ import Link from 'next/link';
 import { nicheBySlug, nicheSlugs } from '@/content/niches';
 import { servicesForNiche } from '@/content/services';
 import { operationBySlug } from '@/content/operations';
+import { tradeBySlug } from '@/content/trades';
 import { company } from '@/content/company';
 import { breadcrumbSchema } from '@/lib/schema';
 import {
@@ -276,6 +277,34 @@ export default async function IndustryPage({ params }) {
             ))}
           </div>
         </IntentSection>
+      )}
+
+      {/* TRADE PAGES — only where the niche declares them. Without this the
+          trade pages are reachable from the sitemap and from each other, and
+          from nothing that carries any authority. */}
+      {(niche.tradePages ?? []).length > 0 && (
+        <Section>
+          <Container>
+            <p className="text-micro text-prose-faint leading-relaxed">
+              By trade:{' '}
+              {niche.tradePages.map((slug, i) => {
+                const trade = tradeBySlug[slug];
+                if (!trade) return null;
+                return (
+                  <span key={slug}>
+                    {i > 0 && ' · '}
+                    <Link
+                      href={`/answering/${slug}`}
+                      className="underline underline-offset-4"
+                    >
+                      {trade.label.toLowerCase()} answering service
+                    </Link>
+                  </span>
+                );
+              })}
+            </p>
+          </Container>
+        </Section>
       )}
 
       {/* EXTEND — the desks */}

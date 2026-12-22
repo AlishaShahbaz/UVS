@@ -55,6 +55,10 @@ const nicheEntries = [
       'voice-calls',
       'order-taking',
     ],
+    /* Trade-level pages. Each one is written around what counts as an emergency
+       in that trade, which is the only thing that stops three near-identical
+       pages. See content/trades.js. */
+    tradePages: ['hvac', 'plumbing', 'electrical'],
   },
   {
     slug: 'ecommerce',

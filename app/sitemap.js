@@ -17,6 +17,7 @@
  */
 
 import { serviceSlugs } from '@/content/services';
+import { tradeSlugs } from '@/content/trades';
 import { operationSlugs } from '@/content/operations';
 import { nicheSlugs } from '@/content/niches';
 import { legalSlugs } from '@/content/legal';
@@ -51,6 +52,7 @@ export default function sitemap() {
     entry('/technologies', 0.5),
     entry('/faq', 0.6),
     entry('/australia', 0.7),
+    ...tradeSlugs.map((slug) => entry(`/answering/${slug}`, 0.8)),
     entry('/contact', 0.7),
     ...legalSlugs.map((slug) => entry(`/legal/${slug}`, 0.2, 'yearly')),
   ];
