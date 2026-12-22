@@ -32,6 +32,9 @@
 const nicheEntries = [
   {
     slug: 'home-services',
+    metaTitle: 'Answering Service for Contractors & Home Services',
+    metaDescription:
+      'After-hours answering, dispatch and booking support for HVAC, plumbing, roofing and electrical companies. Calls answered at the hour the job is won.',
     label: 'Home services',
     accent: 'ember',
     who: 'HVAC, plumbing, roofing, electrical, pest and restoration companies running dispatch off a phone line.',
@@ -46,10 +49,34 @@ const nicheEntries = [
     constraint:
       'Booking has to respect real technician availability and real drive time. An agent that books two jobs an hour apart across town has created a problem, not solved one.',
     services: ['ai-voice-agents', 'google-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'live-chat-support'],
+    operations: [
+      {
+        slug: 'after-hours-answering',
+        note: 'The seven in the evening no-heat call that decides whether the job is yours or the next company’s.',
+      },
+      {
+        slug: 'answering-service',
+        note: 'Every call answered while the office manager is dispatching, scheduling and quoting at once.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Storm weeks arrive as four times the calls and the same number of people.',
+      },
+      {
+        slug: 'order-taking',
+        note: 'Jobs booked against real technician availability and real drive time, not into an empty slot.',
+      },
+    ],
+    /* Trade-level pages. Each one is written around what counts as an emergency
+       in that trade, which is the only thing that stops three near-identical
+       pages. See content/trades.js. */
+    tradePages: ['hvac', 'plumbing', 'electrical'],
   },
   {
     slug: 'ecommerce',
+    metaTitle: 'E-commerce Customer Service Outsourcing',
+    metaDescription:
+      'Staffed chat, email and order support for DTC brands and marketplace sellers, scaled for peak weeks and worked inside the helpdesk and store platform you run.',
     label: 'E-commerce & DTC',
     accent: 'magenta',
     who: 'Direct-to-consumer brands, subscription boxes and marketplace sellers shipping physical product.',
@@ -64,10 +91,26 @@ const nicheEntries = [
     constraint:
       'Anything touching an order must read live from the commerce platform. A support answer based on a stale export is worse than no answer, because the customer acts on it.',
     services: ['meta-ads', 'google-ads', 'seo', 'ai-agents', 'website-development'],
-    operations: ['live-chat-support', 'email-support', 'order-taking'],
+    operations: [
+      {
+        slug: 'live-chat-support',
+        note: 'The pre-purchase question answered in the minute it is asked, while the basket is still open.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Peak-week backlogs worked down overnight so the morning does not start two days behind.',
+      },
+      {
+        slug: 'order-taking',
+        note: 'Where is my order, changed address, wrong size — handled against the store, not a spreadsheet.',
+      },
+    ],
   },
   {
     slug: 'healthcare',
+    metaTitle: 'Medical Answering Service & Clinic Front Desk',
+    metaDescription:
+      'Trained agents answering patient calls, booking appointments and covering front-desk overflow for clinics, dental practices and specialty groups.',
     label: 'Healthcare & clinics',
     accent: 'teal',
     who: 'Multi-site clinics, dental and specialty practices, and telehealth groups running their own front desk.',
@@ -82,10 +125,30 @@ const nicheEntries = [
     constraint:
       'Patient data has a boundary it cannot cross, and every automated action needs an audit trail. Where data cannot leave your infrastructure, the system runs inside it — that is an architecture decision made on day one, not a setting toggled later.',
     services: ['ai-voice-agents', 'ai-agents', 'website-development', 'seo'],
-    operations: ['voice-calls', 'email-support', 'data-entry'],
+    operations: [
+      {
+        slug: 'answering-service',
+        note: 'Patient calls answered while reception is checking somebody in at the desk.',
+      },
+      {
+        slug: 'after-hours-answering',
+        note: 'Evening and weekend calls sorted by your rules, urgent ones escalated and the rest booked.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Recall campaigns, appointment reminders and the Monday morning queue that never clears.',
+      },
+      {
+        slug: 'data-entry',
+        note: 'Referrals, forms and records keyed into your system with an audit trail behind each entry.',
+      },
+    ],
   },
   {
     slug: 'logistics',
+    metaTitle: 'Logistics Back Office & Customer Support',
+    metaDescription:
+      'Track and trace calls, load entry, carrier follow-up and document handling for freight brokers, 3PLs and last-mile carriers, across the hours freight moves.',
     label: 'Logistics & freight',
     accent: 'slate',
     who: 'Freight brokers, 3PL operators, last-mile carriers and warehousing companies.',
@@ -100,10 +163,30 @@ const nicheEntries = [
     constraint:
       'The TMS is the system of record and it is usually old. Integration happens on its terms — file drops, EDI, an API written a decade ago — and the design has to accept that rather than assume a modern endpoint.',
     services: ['ai-agents', 'ai-development', 'website-development'],
-    operations: ['voice-calls', 'data-entry', 'email-support', 'b2b-sales'],
+    operations: [
+      {
+        slug: 'voice-calls',
+        note: 'Track-and-trace calls taken off the dispatchers who should be moving freight.',
+      },
+      {
+        slug: 'data-entry',
+        note: 'Load entry, proof-of-delivery capture and carrier paperwork worked while your lanes are quiet.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Rate requests and status chasers answered to a target rather than whenever somebody reaches the inbox.',
+      },
+      {
+        slug: 'b2b-sales',
+        note: 'Shipper follow-up and carrier onboarding kept moving between the loads that pay today.',
+      },
+    ],
   },
   {
     slug: 'real-estate',
+    metaTitle: 'Real Estate Virtual Assistant & Call Answering',
+    metaDescription:
+      'Virtual assistants and live call answering for brokerages, property managers and proptech platforms: enquiries qualified, viewings booked, follow-up done.',
     label: 'Real estate & property',
     accent: 'amber',
     who: 'Brokerages, property management firms and proptech platforms handling inbound enquiry at volume.',
@@ -118,10 +201,30 @@ const nicheEntries = [
     constraint:
       'Qualification cannot become gatekeeping. An agent that filters too hard loses the buyer who was worth the call, so the escalation rule matters more than the qualification rule.',
     services: ['ai-voice-agents', 'google-ads', 'meta-ads', 'website-development', 'seo'],
-    operations: ['voice-calls', 'live-chat-support', 'data-entry'],
+    operations: [
+      {
+        slug: 'virtual-assistant',
+        note: 'Listing admin, viewing diaries and landlord paperwork handled while agents are out of the office.',
+      },
+      {
+        slug: 'answering-service',
+        note: 'Enquiries answered on the first ring — an applicant who rings three agencies books with whoever picks up.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Viewing confirmations, chase calls and the maintenance line that rings all weekend.',
+      },
+      {
+        slug: 'live-chat-support',
+        note: 'Portal and website enquiries qualified before they land in an inbox nobody is watching.',
+      },
+    ],
   },
   {
     slug: 'fintech',
+    metaTitle: 'KYC, AML & Support Desks for Fintech Companies',
+    metaDescription:
+      'Trained reviewers on verification, onboarding and alert queues, plus staffed customer support, worked to an SLA with every decision recorded and auditable.',
     label: 'Fintech, neobanks & web3',
     accent: 'cyan',
     who: 'Fintechs, neobanks, payment platforms and web3 companies growing faster than their compliance function can hire.',
@@ -138,11 +241,26 @@ const nicheEntries = [
       'Every decision has to be reconstructable months later — who reviewed it, against which policy version, on what evidence. Data residency is fixed by jurisdiction rather than chosen, and the audit trail is not a reporting feature added afterwards; it is the shape of the system from the first day.',
     services: ['ai-development', 'ai-agents', 'website-development', 'seo'],
     operations: [
-      'kyc-onboarding',
-      'transaction-monitoring',
-      'live-chat-support',
-      'email-support',
-      'data-entry',
+      {
+        slug: 'kyc-onboarding',
+        note: 'Verification queues worked to an SLA, so a funded account is not waiting two days on a document check.',
+      },
+      {
+        slug: 'transaction-monitoring',
+        note: 'Alert review and account investigations worked with the reasoning recorded, not only the outcome.',
+      },
+      {
+        slug: 'live-chat-support',
+        note: 'In-app chat for users who are mid-transaction and will not wait for an email reply.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Ticket queues held to a first-response target through the growth weeks that break them.',
+      },
+      {
+        slug: 'data-entry',
+        note: 'Document checks and the manual steps that sit behind an automated product.',
+      },
     ],
 
     /**
@@ -215,6 +333,9 @@ const nicheEntries = [
   },
   {
     slug: 'financial-services',
+    metaTitle: 'Financial Services Back Office & Support Desks',
+    metaDescription:
+      'Document processing, client servicing and regulated back-office work for lenders, brokers, accountants and advisers, with an audit trail behind every action.',
     label: 'Financial services',
     accent: 'deep',
     who: 'Established lenders, insurance brokers, accounting practices and wealth advisers handling regulated client work. (Building a fintech or neobank? That is a different set of pressures — see fintech.)',
@@ -229,10 +350,26 @@ const nicheEntries = [
     constraint:
       'Approximately right is the same as wrong. Every extracted figure needs a confidence score and a review threshold, and every decision needs a lineage a regulator can follow.',
     services: ['ai-development', 'ai-agents', 'website-development', 'google-ads'],
-    operations: ['data-entry', 'email-support', 'voice-calls'],
+    operations: [
+      {
+        slug: 'data-entry',
+        note: 'Client files, forms and regulated paperwork keyed with an audit trail behind every entry.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Client servicing queues answered to a standard your compliance team can evidence.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'The enquiry line, renewal calls and the chase work advisers never get to.',
+      },
+    ],
   },
   {
     slug: 'legal',
+    metaTitle: 'Legal Answering Service & Law Firm Intake',
+    metaDescription:
+      'After-hours answering and trained intake for personal injury, immigration, family and conveyancing firms. Every enquiry captured before it calls elsewhere.',
     label: 'Legal practices',
     accent: 'clay',
     who: 'Personal injury, immigration, family and conveyancing firms with high inbound enquiry volume.',
@@ -247,10 +384,30 @@ const nicheEntries = [
     constraint:
       'An intake system may collect and route, never advise. The line between qualification and legal advice has to be drawn in the prompt, enforced in the tooling, and visible in the transcript.',
     services: ['ai-voice-agents', 'google-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'live-chat-support', 'data-entry'],
+    operations: [
+      {
+        slug: 'after-hours-answering',
+        note: 'The enquiry at nine in the evening that will call the next firm if nobody answers.',
+      },
+      {
+        slug: 'answering-service',
+        note: 'Calls answered in your firm’s name while fee earners are in court or with a client.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Client updates, chase calls and the switchboard work that pulls paralegals off matters.',
+      },
+      {
+        slug: 'data-entry',
+        note: 'Matter files, forms and bundles prepared with the detail a file review will look for.',
+      },
+    ],
   },
   {
     slug: 'saas',
+    metaTitle: 'SaaS Customer Support Outsourcing for Platforms',
+    metaDescription:
+      'Tier one and tier two support for software and API businesses: chat, email and ticket queues worked to your SLA by agents who can read a log and file a bug.',
     label: 'B2B SaaS & platforms',
     accent: 'iris',
     who: 'Software companies, API businesses and platform operators supporting technical customers.',
@@ -265,10 +422,26 @@ const nicheEntries = [
     constraint:
       'Technical answers must be grounded in current docs and current API behaviour. A confidently wrong answer about an endpoint costs more trust than a slow one.',
     services: ['ai-agents', 'ai-development', 'website-development', 'seo'],
-    operations: ['live-chat-support', 'email-support', 'b2b-sales'],
+    operations: [
+      {
+        slug: 'live-chat-support',
+        note: 'Tier one chat handled by agents who can read a log before escalating to your engineers.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Ticket queues worked to your SLA, including the weekend backlog that greets Monday.',
+      },
+      {
+        slug: 'b2b-sales',
+        note: 'Trial follow-up and demo booking done on the day the trial starts, not the week after.',
+      },
+    ],
   },
   {
     slug: 'hospitality',
+    metaTitle: 'Hotel & Hospitality Reservations Answering',
+    metaDescription:
+      'Live answering and reservation handling for independent hotels, restaurant groups and tour operators, so direct bookings are taken, not lost to voicemail.',
     label: 'Hospitality & travel',
     accent: 'ember',
     who: 'Independent hotels, restaurant groups, tour operators and venue businesses taking direct bookings.',
@@ -283,10 +456,30 @@ const nicheEntries = [
     constraint:
       'Availability must be live against the PMS or booking system. Taking a reservation for a room that is gone is worse than missing the call.',
     services: ['ai-voice-agents', 'meta-ads', 'seo', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'live-chat-support', 'limo-dispatching'],
+    operations: [
+      {
+        slug: 'answering-service',
+        note: 'The direct booking call answered instead of lost to the aggregator the guest tries next.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Reservation changes, late arrivals and the group enquiry that lands after the office closes.',
+      },
+      {
+        slug: 'order-taking',
+        note: 'Table, room and event bookings written into your system rather than a notepad behind the desk.',
+      },
+      {
+        slug: 'limo-dispatching',
+        note: 'Guest transfers arranged and tracked, so the car is there before the guest is.',
+      },
+    ],
   },
   {
     slug: 'education',
+    metaTitle: 'Admissions & Student Enquiry Support Desks',
+    metaDescription:
+      'Staffed enquiry, admissions and student support desks for course providers, tutoring companies and EdTech platforms, across the hours applicants actually ask.',
     label: 'Education & training',
     accent: 'violet',
     who: 'Online course providers, tutoring companies, training institutes and EdTech platforms.',
@@ -301,10 +494,26 @@ const nicheEntries = [
     constraint:
       'Eligibility and fee answers must come from current policy, versioned. A wrong answer about entry requirements is a complaint, sometimes a refund.',
     services: ['ai-agents', 'meta-ads', 'google-ads', 'website-development', 'seo'],
-    operations: ['live-chat-support', 'email-support', 'data-entry'],
+    operations: [
+      {
+        slug: 'live-chat-support',
+        note: 'Course enquiries answered during the evenings and weekends applicants actually browse.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Admissions and student queues answered to a standard through intake season.',
+      },
+      {
+        slug: 'data-entry',
+        note: 'Applications, enrolments and records processed through the weeks they arrive together.',
+      },
+    ],
   },
   {
     slug: 'automotive',
+    metaTitle: 'Dealership Answering Service & BDC Support',
+    metaDescription:
+      'Call answering, appointment booking and follow-up for dealership groups, service centres and fleet operators, so a booking is never lost to a ringing phone.',
     label: 'Automotive',
     accent: 'azure',
     who: 'Dealership groups, independent service centres, parts distributors and fleet operators.',
@@ -319,10 +528,30 @@ const nicheEntries = [
     constraint:
       'Bay capacity, technician skill and parts availability are three separate constraints on one booking. A system that models only the calendar will book work that cannot be done.',
     services: ['ai-voice-agents', 'google-ads', 'meta-ads', 'website-development'],
-    operations: ['voice-calls', 'order-taking', 'b2b-sales'],
+    operations: [
+      {
+        slug: 'answering-service',
+        note: 'Service bookings answered while the advisers are on the ramp with a customer.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Service reminders, parts enquiries and the callback nobody in the workshop has time for.',
+      },
+      {
+        slug: 'order-taking',
+        note: 'Parts and service orders captured against live availability rather than promised blind.',
+      },
+      {
+        slug: 'b2b-sales',
+        note: 'Fleet and trade account follow-up worked as a process rather than when the diary allows.',
+      },
+    ],
   },
   {
     slug: 'manufacturing',
+    metaTitle: 'Manufacturing Order Processing & Back Office',
+    metaDescription:
+      'Order capture, quote follow-up and trade account support for manufacturers, wholesalers and distributors, worked inside your own ERP, not a separate tool.',
     label: 'Manufacturing & distribution',
     accent: 'moss',
     who: 'Industrial manufacturers, wholesalers and distributors selling into trade accounts.',
@@ -337,10 +566,30 @@ const nicheEntries = [
     constraint:
       'Part numbers are unforgiving. Extraction needs validation against the real catalogue and a human gate on anything below confidence, because a transposed digit ships the wrong item to a production line.',
     services: ['ai-development', 'ai-agents', 'website-development', 'seo'],
-    operations: ['data-entry', 'order-taking', 'b2b-sales', 'email-support'],
+    operations: [
+      {
+        slug: 'data-entry',
+        note: 'Purchase orders, specifications and trade paperwork keyed into your ERP rather than a parallel sheet.',
+      },
+      {
+        slug: 'order-taking',
+        note: 'Trade orders captured against live stock and written where production can see them.',
+      },
+      {
+        slug: 'b2b-sales',
+        note: 'Quote follow-up and dormant account work done between the orders that arrive by themselves.',
+      },
+      {
+        slug: 'email-support',
+        note: 'Distributor and trade enquiries answered to a target rather than when the office is quiet.',
+      },
+    ],
   },
   {
     slug: 'limo-chauffeur',
+    metaTitle: 'Limo & Chauffeur Dispatch and Booking Support',
+    metaDescription:
+      'Outsourced dispatch, booking and after-hours cover for limousine, chauffeur and airport transfer companies, run inside your own system and under your name.',
     label: 'Limo & chauffeur',
     accent: 'amber',
     who: 'Limousine, executive chauffeur and airport transfer companies running pre-booked, high-value journeys.',
@@ -355,10 +604,26 @@ const nicheEntries = [
     constraint:
       'Dispatch has to happen inside the operator’s own booking platform and under the operator’s name. A second system that has to be reconciled — or a passenger who can tell the call was outsourced — costs more than it saves.',
     services: ['ai-voice-agents', 'website-development', 'seo', 'google-ads'],
-    operations: ['limo-dispatching', 'after-hours-answering', 'voice-calls'],
+    operations: [
+      {
+        slug: 'limo-dispatching',
+        note: 'Bookings taken, chauffeurs allocated and flight times watched inside your own system.',
+      },
+      {
+        slug: 'after-hours-answering',
+        note: 'The two in the morning airport change that decides whether the account stays with you.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Corporate account calls and repeat bookings handled without a driver answering mid-journey.',
+      },
+    ],
   },
   {
     slug: 'taxi-private-hire',
+    metaTitle: 'Taxi & Private Hire Dispatch and Controller Support',
+    metaDescription:
+      'Outsourced controllers for cab and private-hire fleets: bookings answered, jobs allocated and drivers kept moving across the hours you cannot staff.',
     label: 'Taxi & private hire',
     accent: 'azure',
     who: 'Taxi, cab and private-hire operators running a control room for on-demand and pre-booked work.',
@@ -373,7 +638,20 @@ const nicheEntries = [
     constraint:
       'The dispatch system is the control room. Controllers have to work the live board in that system with real driver positions — a desk working from a copy of the jobs will allocate cars that are already busy.',
     services: ['ai-voice-agents', 'mobile-app-development', 'google-ads', 'seo'],
-    operations: ['taxi-dispatch', 'after-hours-answering', 'voice-calls'],
+    operations: [
+      {
+        slug: 'taxi-dispatch',
+        note: 'Jobs allocated and drivers kept moving through the hours your control room is thinnest.',
+      },
+      {
+        slug: 'after-hours-answering',
+        note: 'Friday and Saturday night overflow, when the phone rings faster than one controller can answer.',
+      },
+      {
+        slug: 'voice-calls',
+        note: 'Account work, pre-bookings and the complaint call that needs a person rather than an app.',
+      },
+    ],
   },
 ];
 

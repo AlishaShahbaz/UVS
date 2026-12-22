@@ -18,6 +18,7 @@ import Link from 'next/link';
 import { nicheBySlug, nicheSlugs } from '@/content/niches';
 import { servicesForNiche } from '@/content/services';
 import { operationBySlug } from '@/content/operations';
+import { tradeBySlug } from '@/content/trades';
 import { company } from '@/content/company';
 import { breadcrumbSchema } from '@/lib/schema';
 import {
@@ -41,12 +42,19 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const niche = nicheBySlug[slug];
   if (!niche) return {};
-  const title = `${niche.label} — systems and staffed desks`;
+  /* The generated title was `<label> — systems and staffed desks` on all fifteen
+     pages, which carried no keyword anyone searches and read identically across
+     the set. The generated description concatenated two fields and ran past 200
+     characters, so Google cut it mid-sentence. Both now come from the niche and
+     fall back to the old behaviour only if a niche has not been given them. */
+  const title = niche.metaTitle ?? `${niche.label} — systems and staffed desks`;
+  const description =
+    niche.metaDescription ?? `${niche.who} ${niche.pressure.slice(0, 110)}…`;
   return {
     title,
-    description: `${niche.who} ${niche.pressure.slice(0, 110)}…`,
+    description,
     alternates: { canonical: `/industries/${niche.slug}` },
-    openGraph: { title, description: niche.who, url: `/industries/${niche.slug}` },
+    openGraph: { title, description, url: `/industries/${niche.slug}` },
   };
 }
 
@@ -56,8 +64,18 @@ export default async function IndustryPage({ params }) {
   if (!niche) notFound();
 
   const services = servicesForNiche(niche);
+  /* A niche lists its desks as { slug, note }. The note is why that desk
+     matters to this business type, and it replaces the desk's own summary on
+     this page — otherwise fifteen industry pages carry the same four
+     paragraphs and none of them reads as written for anybody. Plain strings
+     are still accepted and fall back to the summary. */
   const operations = (niche.operations ?? [])
-    .map((s) => operationBySlug[s])
+    .map((entry) => {
+      const slug = typeof entry === 'string' ? entry : entry.slug;
+      const operation = operationBySlug[slug];
+      if (!operation) return null;
+      return { ...operation, note: typeof entry === 'string' ? null : entry.note };
+    })
     .filter(Boolean);
 
   /* Pull the service-specific writing back out for this niche, so the page can
@@ -271,6 +289,34 @@ export default async function IndustryPage({ params }) {
         </IntentSection>
       )}
 
+      {/* TRADE PAGES — only where the niche declares them. Without this the
+          trade pages are reachable from the sitemap and from each other, and
+          from nothing that carries any authority. */}
+      {(niche.tradePages ?? []).length > 0 && (
+        <Section>
+          <Container>
+            <p className="text-micro text-prose-faint leading-relaxed">
+              By trade:{' '}
+              {niche.tradePages.map((slug, i) => {
+                const trade = tradeBySlug[slug];
+                if (!trade) return null;
+                return (
+                  <span key={slug}>
+                    {i > 0 && ' · '}
+                    <Link
+                      href={`/answering/${slug}`}
+                      className="underline underline-offset-4"
+                    >
+                      {trade.label.toLowerCase()} answering service
+                    </Link>
+                  </span>
+                );
+              })}
+            </p>
+          </Container>
+        </Section>
+      )}
+
       {/* EXTEND — the desks */}
       {operations.length > 0 && (
         <Section register="ink">
@@ -303,7 +349,7 @@ export default async function IndustryPage({ params }) {
                       </span>
                       <span className="text-h4 font-medium">{operation.title}</span>
                       <span className="text-micro text-prose-inv-faint leading-relaxed">
-                        {operation.summary}
+                        {operation.note ?? operation.summary}
                       </span>
                     </Link>
                   </li>

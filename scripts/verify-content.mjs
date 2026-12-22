@@ -65,6 +65,22 @@ for (const service of services) {
 }
 
 /* ── 2. Operation → niche joins ───────────────────────────────────────── */
+/* Desk notes have to be unique across the site. A repeated one puts the same
+   paragraph back on two industry pages, which is the thing the notes exist to
+   stop. */
+{
+  const seenNotes = new Map();
+  for (const niche of niches) {
+    for (const entry of niche.operations) {
+      if (typeof entry === 'string') continue;
+      const first = seenNotes.get(entry.note);
+      if (first)
+        fail(`niche "${niche.slug}" reuses a desk note already used by "${first}"`);
+      else seenNotes.set(entry.note, niche.slug);
+    }
+  }
+}
+
 for (const operation of operations) {
   if (!operation.builtFor?.segments?.length) {
     fail(`operation "${operation.slug}" has no builtFor segments`);
@@ -85,9 +101,14 @@ for (const niche of niches) {
   for (const slug of niche.services) {
     if (!serviceBySlug[slug]) fail(`niche "${niche.slug}" names unknown service "${slug}"`);
   }
-  for (const slug of niche.operations) {
+  /* A niche lists its desks as { slug, note } — the note is the line that page
+     shows instead of the desk's own summary. Plain strings still work. */
+  for (const entry of niche.operations) {
+    const slug = typeof entry === 'string' ? entry : entry.slug;
     if (!operationBySlug[slug])
       fail(`niche "${niche.slug}" names unknown operation "${slug}"`);
+    if (typeof entry !== 'string' && !entry.note)
+      fail(`niche "${niche.slug}" lists desk "${slug}" with an empty note`);
   }
   if (!niche.services.length && !niche.operations.length) {
     fail(
@@ -397,7 +418,6 @@ if (process.env.NODE_ENV === 'production' || process.argv.includes('--production
   }
 }
 
-
 /* ── 8.5 Regulatory-claim gate ────────────────────────────────────────── */
 /**
  * Certain sentences are not marketing copy and must never be written casually.
@@ -466,15 +486,21 @@ for (const [label, corpus] of [
       const match = rule.test.exec(text);
       if (!match) continue;
       if (NEGATED.test(text.slice(0, match.index))) continue;
-      claimHits.push({ path, rule: rule.id, why: rule.why, quote: text.slice(Math.max(0, match.index - 40), match.index + 60).trim() });
+      claimHits.push({
+        path,
+        rule: rule.id,
+        why: rule.why,
+        quote: text.slice(Math.max(0, match.index - 40), match.index + 60).trim(),
+      });
     }
   });
 }
 
 for (const hit of claimHits) {
-  fail(`unevidenced compliance claim (${hit.rule}) at ${hit.path} — ${hit.why}\n          …${hit.quote}…`);
+  fail(
+    `unevidenced compliance claim (${hit.rule}) at ${hit.path} — ${hit.why}\n          …${hit.quote}…`,
+  );
 }
-
 
 /* ── 8.7 Blog ─────────────────────────────────────────────────────────── */
 /**
@@ -491,8 +517,15 @@ for (const hit of claimHits) {
  * afterwards.
  */
 const validPaths = new Set([
-  '/', '/services', '/operations', '/industries', '/about', '/technologies',
-  '/faq', '/contact', '/blog',
+  '/',
+  '/services',
+  '/operations',
+  '/industries',
+  '/about',
+  '/technologies',
+  '/faq',
+  '/contact',
+  '/blog',
   ...services.map((x) => `/services/${x.slug}`),
   ...operations.map((x) => `/operations/${x.slug}`),
   ...niches.map((x) => `/industries/${x.slug}`),
@@ -520,10 +553,14 @@ for (const post of posts) {
     fail(`blog "${post.slug}" declares no keywords`);
     continue;
   }
-  const haystack = `${post.title} ${post.metaTitle} ${post.metaDescription} ${JSON.stringify(post.sections)} ${JSON.stringify(post.faq)}`
+  const haystack =
+    `${post.title} ${post.metaTitle} ${post.metaDescription} ${JSON.stringify(post.sections)} ${JSON.stringify(post.faq)}`
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ');
+  const needle = primary
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ');
-  const needle = primary.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
   if (!haystack.includes(needle)) {
     fail(`blog "${post.slug}" no longer contains its primary keyword "${primary}"`);
   }
@@ -543,12 +580,15 @@ for (const post of posts) {
       fail(`blog "${post.slug}" image ${post.image.src} is not in public/`);
     }
     if (!post.image.alt || post.image.alt.length < 40) {
-      fail(`blog "${post.slug}" image alt text is missing or too short to describe a diagram`);
+      fail(
+        `blog "${post.slug}" image alt text is missing or too short to describe a diagram`,
+      );
     }
   }
 
   const ids = post.sections.map((x) => x.id);
-  if (new Set(ids).size !== ids.length) fail(`blog "${post.slug}" has duplicate section ids`);
+  if (new Set(ids).size !== ids.length)
+    fail(`blog "${post.slug}" has duplicate section ids`);
 }
 
 /* ── 9. Production-only gates ─────────────────────────────────────────── */
