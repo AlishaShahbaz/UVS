@@ -41,12 +41,19 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const niche = nicheBySlug[slug];
   if (!niche) return {};
-  const title = `${niche.label} — systems and staffed desks`;
+  /* The generated title was `<label> — systems and staffed desks` on all fifteen
+     pages, which carried no keyword anyone searches and read identically across
+     the set. The generated description concatenated two fields and ran past 200
+     characters, so Google cut it mid-sentence. Both now come from the niche and
+     fall back to the old behaviour only if a niche has not been given them. */
+  const title = niche.metaTitle ?? `${niche.label} — systems and staffed desks`;
+  const description =
+    niche.metaDescription ?? `${niche.who} ${niche.pressure.slice(0, 110)}…`;
   return {
     title,
-    description: `${niche.who} ${niche.pressure.slice(0, 110)}…`,
+    description,
     alternates: { canonical: `/industries/${niche.slug}` },
-    openGraph: { title, description: niche.who, url: `/industries/${niche.slug}` },
+    openGraph: { title, description, url: `/industries/${niche.slug}` },
   };
 }
 

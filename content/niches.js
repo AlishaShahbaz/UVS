@@ -32,6 +32,9 @@
 const nicheEntries = [
   {
     slug: 'home-services',
+    metaTitle: 'Answering Service for Contractors & Home Services',
+    metaDescription:
+      'After-hours answering, dispatch and booking support for HVAC, plumbing, roofing and electrical companies. Calls answered at the hour the job is won.',
     label: 'Home services',
     accent: 'ember',
     who: 'HVAC, plumbing, roofing, electrical, pest and restoration companies running dispatch off a phone line.',
@@ -55,6 +58,9 @@ const nicheEntries = [
   },
   {
     slug: 'ecommerce',
+    metaTitle: 'E-commerce Customer Service Outsourcing',
+    metaDescription:
+      'Staffed chat, email and order support for DTC brands and marketplace sellers, scaled for peak weeks and worked inside the helpdesk and store platform you run.',
     label: 'E-commerce & DTC',
     accent: 'magenta',
     who: 'Direct-to-consumer brands, subscription boxes and marketplace sellers shipping physical product.',
@@ -73,6 +79,9 @@ const nicheEntries = [
   },
   {
     slug: 'healthcare',
+    metaTitle: 'Medical Answering Service & Clinic Front Desk',
+    metaDescription:
+      'Trained agents answering patient calls, booking appointments and covering front-desk overflow for clinics, dental practices and specialty groups.',
     label: 'Healthcare & clinics',
     accent: 'teal',
     who: 'Multi-site clinics, dental and specialty practices, and telehealth groups running their own front desk.',
@@ -91,6 +100,9 @@ const nicheEntries = [
   },
   {
     slug: 'logistics',
+    metaTitle: 'Logistics Back Office & Customer Support',
+    metaDescription:
+      'Track and trace calls, load entry, carrier follow-up and document handling for freight brokers, 3PLs and last-mile carriers, across the hours freight moves.',
     label: 'Logistics & freight',
     accent: 'slate',
     who: 'Freight brokers, 3PL operators, last-mile carriers and warehousing companies.',
@@ -109,6 +121,9 @@ const nicheEntries = [
   },
   {
     slug: 'real-estate',
+    metaTitle: 'Real Estate Virtual Assistant & Call Answering',
+    metaDescription:
+      'Virtual assistants and live call answering for brokerages, property managers and proptech platforms: enquiries qualified, viewings booked, follow-up done.',
     label: 'Real estate & property',
     accent: 'amber',
     who: 'Brokerages, property management firms and proptech platforms handling inbound enquiry at volume.',
@@ -132,6 +147,9 @@ const nicheEntries = [
   },
   {
     slug: 'fintech',
+    metaTitle: 'KYC, AML & Support Desks for Fintech Companies',
+    metaDescription:
+      'Trained reviewers on verification, onboarding and alert queues, plus staffed customer support, worked to an SLA with every decision recorded and auditable.',
     label: 'Fintech, neobanks & web3',
     accent: 'cyan',
     who: 'Fintechs, neobanks, payment platforms and web3 companies growing faster than their compliance function can hire.',
@@ -225,6 +243,9 @@ const nicheEntries = [
   },
   {
     slug: 'financial-services',
+    metaTitle: 'Financial Services Back Office & Support Desks',
+    metaDescription:
+      'Document processing, client servicing and regulated back-office work for lenders, brokers, accountants and advisers, with an audit trail behind every action.',
     label: 'Financial services',
     accent: 'deep',
     who: 'Established lenders, insurance brokers, accounting practices and wealth advisers handling regulated client work. (Building a fintech or neobank? That is a different set of pressures — see fintech.)',
@@ -243,6 +264,9 @@ const nicheEntries = [
   },
   {
     slug: 'legal',
+    metaTitle: 'Legal Answering Service & Law Firm Intake',
+    metaDescription:
+      'After-hours answering and trained intake for personal injury, immigration, family and conveyancing firms. Every enquiry captured before it calls elsewhere.',
     label: 'Legal practices',
     accent: 'clay',
     who: 'Personal injury, immigration, family and conveyancing firms with high inbound enquiry volume.',
@@ -261,6 +285,9 @@ const nicheEntries = [
   },
   {
     slug: 'saas',
+    metaTitle: 'SaaS Customer Support Outsourcing for Platforms',
+    metaDescription:
+      'Tier one and tier two support for software and API businesses: chat, email and ticket queues worked to your SLA by agents who can read a log and file a bug.',
     label: 'B2B SaaS & platforms',
     accent: 'iris',
     who: 'Software companies, API businesses and platform operators supporting technical customers.',
@@ -279,6 +306,9 @@ const nicheEntries = [
   },
   {
     slug: 'hospitality',
+    metaTitle: 'Hotel & Hospitality Reservations Answering',
+    metaDescription:
+      'Live answering and reservation handling for independent hotels, restaurant groups and tour operators, so direct bookings are taken, not lost to voicemail.',
     label: 'Hospitality & travel',
     accent: 'ember',
     who: 'Independent hotels, restaurant groups, tour operators and venue businesses taking direct bookings.',
@@ -297,6 +327,9 @@ const nicheEntries = [
   },
   {
     slug: 'education',
+    metaTitle: 'Admissions & Student Enquiry Support Desks',
+    metaDescription:
+      'Staffed enquiry, admissions and student support desks for course providers, tutoring companies and EdTech platforms, across the hours applicants actually ask.',
     label: 'Education & training',
     accent: 'violet',
     who: 'Online course providers, tutoring companies, training institutes and EdTech platforms.',
@@ -315,6 +348,9 @@ const nicheEntries = [
   },
   {
     slug: 'automotive',
+    metaTitle: 'Dealership Answering Service & BDC Support',
+    metaDescription:
+      'Call answering, appointment booking and follow-up for dealership groups, service centres and fleet operators, so a booking is never lost to a ringing phone.',
     label: 'Automotive',
     accent: 'azure',
     who: 'Dealership groups, independent service centres, parts distributors and fleet operators.',
@@ -333,6 +369,9 @@ const nicheEntries = [
   },
   {
     slug: 'manufacturing',
+    metaTitle: 'Manufacturing Order Processing & Back Office',
+    metaDescription:
+      'Order capture, quote follow-up and trade account support for manufacturers, wholesalers and distributors, worked inside your own ERP, not a separate tool.',
     label: 'Manufacturing & distribution',
     accent: 'moss',
     who: 'Industrial manufacturers, wholesalers and distributors selling into trade accounts.',
@@ -351,6 +390,9 @@ const nicheEntries = [
   },
   {
     slug: 'limo-chauffeur',
+    metaTitle: 'Limo & Chauffeur Dispatch and Booking Support',
+    metaDescription:
+      'Outsourced dispatch, booking and after-hours cover for limousine, chauffeur and airport transfer companies, run inside your own system and under your name.',
     label: 'Limo & chauffeur',
     accent: 'amber',
     who: 'Limousine, executive chauffeur and airport transfer companies running pre-booked, high-value journeys.',
@@ -369,6 +411,9 @@ const nicheEntries = [
   },
   {
     slug: 'taxi-private-hire',
+    metaTitle: 'Taxi & Private Hire Dispatch and Controller Support',
+    metaDescription:
+      'Outsourced controllers for cab and private-hire fleets: bookings answered, jobs allocated and drivers kept moving across the hours you cannot staff.',
     label: 'Taxi & private hire',
     accent: 'azure',
     who: 'Taxi, cab and private-hire operators running a control room for on-demand and pre-booked work.',
