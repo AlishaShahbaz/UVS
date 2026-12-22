@@ -549,4 +549,248 @@ export const development = [
 
     related: ['website-development', 'ai-development', 'ai-agents'],
   },
+
+  /**
+   * WEBSITE MAINTENANCE.
+   *
+   * Added because the research put it among the largest winnable terms on the
+   * whole list — website maintenance services runs at 4,400 searches in the US
+   * at difficulty 23, 1,900 in the UK and 1,600 in Australia — and because the
+   * work is already being done for clients without a page saying so.
+   *
+   * The page is deliberately specific about what a retainer covers, since the
+   * complaint behind the search is almost always the same: the last agency
+   * charged for every change and answered when it suited them.
+   */
+  {
+    slug: 'website-maintenance',
+    group: 'Development',
+    accent: 'moss',
+
+    eyebrow: 'Website Maintenance',
+    title: 'Website Maintenance',
+    headline: {
+      lead: 'A site nobody maintains',
+      accent: 'goes backwards quietly.',
+    },
+    summary:
+      'Ongoing care for a site that is already live — updates applied, breakages fixed, speed held to a budget and content changed without a quote for every sentence.',
+    metaTitle: 'Website Maintenance Services | Universal Virtual Support',
+    metaDescription:
+      'Ongoing website maintenance: updates applied, broken forms and links fixed, speed held to a budget, and content changes made without a quote for every edit.',
+    keywords: [
+      'website maintenance services',
+      'website maintenance plan',
+      'website support retainer',
+      'website rebuild services',
+      'website care plan',
+    ],
+
+    intent: {
+      primary:
+        'A business whose site was built once, by somebody who has since moved on, and has not been touched properly since.',
+      queries: [
+        'website maintenance services',
+        'what does website maintenance include',
+        'how much does website maintenance cost',
+        'who maintains my website after it is built',
+      ],
+    },
+
+    builtFor: {
+      headline: 'Built for sites that are live and nobody owns.',
+      intro:
+        'Most sites do not fail on a Tuesday. They decay — a form stops delivering, a plugin update is skipped, an image-heavy page gets slower every month, and nobody notices until a customer mentions it or the enquiries quietly stop.',
+      segments: [
+        {
+          niche: 'home-services',
+          label: 'Home services and trades',
+          trigger:
+            'The contact form stopped sending to the office address three months ago and nobody can say when.',
+          built:
+            'Form delivery monitored and tested on a schedule, with every submission logged somewhere you can see it rather than trusted to an email that may bounce.',
+          edge: 'Where the phone is the real conversion, the number and the call tracking get checked with the same routine.',
+        },
+        {
+          niche: 'ecommerce',
+          label: 'E-commerce and DTC',
+          trigger:
+            'Checkout works on desktop and breaks on one mobile browser, and the drop-off has been there for a season.',
+          built:
+            'Checkout and key journeys tested on real devices after every change, with the test running again before peak rather than after it.',
+          edge: 'Peak weeks get a freeze window: no non-urgent changes while the traffic that pays for the year is arriving.',
+        },
+        {
+          niche: 'legal',
+          label: 'Legal practices',
+          trigger:
+            'Partner profiles are out of date, a retired name is still listed, and nobody wants to raise a ticket for a paragraph.',
+          built:
+            'Content changes handled as routine work inside the retainer, with a turnaround you set, so small edits stop waiting for a quote.',
+          edge: 'Changes that touch regulated wording go back for approval before they publish rather than after.',
+        },
+        {
+          niche: 'saas',
+          label: 'B2B SaaS and platforms',
+          trigger:
+            'Marketing ships landing pages faster than anyone maintains them, and half of them now have broken links or outdated pricing.',
+          built:
+            'A link and content audit on a cycle, with the dead pages either fixed, redirected or removed rather than left to accumulate.',
+          edge: 'Redirects are kept in one place so a tidy-up does not quietly cost the rankings the old pages were earning.',
+        },
+      ],
+      notFor:
+        'If the site is slow because of how it was built rather than how it has been looked after, maintenance will not fix it. We will say that plainly and quote a rebuild instead of taking a monthly fee to keep something alive that should be replaced.',
+    },
+
+    problem: {
+      headline: 'The decay is slow, which is why nobody acts on it.',
+      body: 'A site is handed over and the relationship ends. From that day it gets older, and every month the gap between what it does and what it should do widens a little, with no single moment that forces anybody to look.',
+      points: [
+        'The agency that built it charges for every change, so small edits never get made.',
+        'Updates are skipped because nobody is sure what will break, until one of them has to be done urgently.',
+        'Forms break silently. Nothing errors, the enquiry simply never arrives.',
+        'Pages get heavier as content is added, and nobody is watching the speed budget the site was built to.',
+        'Nobody can say who owns the domain, the hosting or the analytics until something expires.',
+      ],
+    },
+
+    solution: {
+      headline: 'A retainer with a scope, not a monthly invoice.',
+      body: 'Maintenance means little unless what it covers is written down. These four things are the scope, and anything outside them is quoted separately rather than absorbed quietly or billed as a surprise.',
+      pillars: [
+        {
+          title: 'Keep it working',
+          body: 'Updates applied on a schedule with a rollback path, forms and key journeys tested after every change, and broken links found before a visitor finds them.',
+        },
+        {
+          title: 'Keep it fast',
+          body: 'The performance budget the site was built to is measured on a cycle rather than at launch, and a change that breaks it is treated as a defect.',
+        },
+        {
+          title: 'Keep it current',
+          body: 'Content edits, new pages and small layout changes handled as routine work with a turnaround you set, so nothing waits for a quote.',
+        },
+        {
+          title: 'Keep it yours',
+          body: 'Domain, hosting, analytics and the codebase stay in your accounts. The retainer can end without the site becoming hostage to it.',
+        },
+      ],
+    },
+
+    mechanism: {
+      headline: 'How a month actually runs.',
+      body: 'Maintenance is a loop rather than a project, and the only part that matters is that something checks the site when nobody is looking at it.',
+      module: 'gate-stack',
+      nodes: ['Monitor', 'Flag', 'Fix', 'Performance budget', 'Publish'],
+      branchAt: 'Performance budget',
+      branchLabel: 'Blocked',
+      notes: [
+        'Monitoring runs on a schedule rather than waiting for somebody to report it.',
+        'A change that pushes the site past its speed budget does not ship; it goes back.',
+        'Every change is logged, so the monthly report says what happened rather than that work was done.',
+      ],
+    },
+
+    outcomes: [
+      {
+        title: 'Breakages are found before customers find them',
+        body: 'Forms, checkout and the pages that carry enquiries are tested on a cycle rather than trusted until somebody complains.',
+        measure:
+          'Time between a breakage occurring and it being found, tracked month to month.',
+      },
+      {
+        title: 'Small changes stop being projects',
+        body: 'A paragraph, a price, a new team member — handled inside the retainer with a turnaround you agreed, not quoted.',
+        measure: 'Turnaround on routine content changes, reported monthly.',
+      },
+      {
+        title: 'The site stops getting slower',
+        body: 'The budget it was built to is measured every cycle, so the drift that normally takes a year to notice gets caught in a month.',
+        measure: 'Core Web Vitals on mobile, same pages, same conditions, each cycle.',
+      },
+    ],
+
+    stack: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Vercel',
+      'Playwright',
+      'Google Search Console',
+      'GA4',
+    ],
+
+    process: [
+      {
+        step: 'Inventory',
+        body: 'What the site is built on, where it is hosted, who owns the accounts, what is out of date, and what is already broken. Most of this has never been written down.',
+        artifacts: [
+          'Stack and hosting inventory',
+          'Account and ownership list',
+          'What is broken today',
+        ],
+      },
+      {
+        step: 'Baseline',
+        body: 'Speed, Core Web Vitals, broken links, form delivery and indexing measured once so later months have something to be compared against.',
+        artifacts: [
+          'Performance baseline',
+          'Link and form test results',
+          'Index coverage snapshot',
+        ],
+      },
+      {
+        step: 'Scope',
+        body: 'What the retainer covers, what it does not, the turnaround for routine changes, and the route for anything urgent. Agreed in writing before the first month.',
+        artifacts: ['Scope document', 'Turnaround and escalation rules'],
+      },
+      {
+        step: 'Stabilise',
+        body: 'The backlog of known breakages cleared first, so the retainer starts from a working site rather than carrying old faults forward.',
+        artifacts: ['Fix log', 'Before and after measurements'],
+      },
+      {
+        step: 'Run',
+        body: 'The monthly loop: monitor, fix, publish changes, test, report. The report says what changed and what was found, not how many hours were spent.',
+        artifacts: ['Monthly change log', 'Performance trend', 'Open items'],
+      },
+      {
+        step: 'Review',
+        body: 'A standing review of whether the site is still the right shape. Maintenance that quietly props up a site that should be rebuilt is a bad use of your money, and we will say so.',
+        artifacts: ['Quarterly review note', 'Rebuild recommendation where it applies'],
+      },
+    ],
+
+    faq: [
+      {
+        q: 'What does website maintenance actually include?',
+        a: 'Updates and security patching, fixing what breaks, testing forms and key journeys, watching speed against the budget the site was built to, and routine content changes. What it does not include is new features or a redesign, and that line is written into the scope rather than argued about later.',
+      },
+      {
+        q: 'How much does website maintenance cost?',
+        a: 'It depends on the size of the site and how much routine change you expect, so the quote follows an inventory rather than a price list. What we will not do is quote a small monthly figure and then bill every change as extra, which is the practice most people are escaping when they search for this.',
+      },
+      {
+        q: 'We did not build the site with you. Can you still maintain it?',
+        a: 'Usually yes. The first step is an inventory of what it is built on and what state it is in. If that inventory says the site is unsafe to keep patching, we will tell you that instead of taking a monthly fee for it.',
+      },
+      {
+        q: 'Who owns the hosting and the accounts?',
+        a: 'You do, from the first day. Domain, hosting, analytics and the codebase live in your accounts with us holding access rather than ownership, so ending the retainer never means losing the site.',
+      },
+      {
+        q: 'What happens when something breaks at the weekend?',
+        a: 'There is an escalation route agreed in the scope, with a response window that matches what the site does. A brochure site and a storefront in peak season do not need the same promise, and pretending otherwise either costs you money or sets up a promise that will be missed.',
+      },
+    ],
+
+    handoff: {
+      headline: 'A site that works produces enquiries.',
+      body: 'Fixing the form that was silently failing usually means the enquiries start arriving again — and then somebody has to answer them within the hour, which is a different problem and a different desk.',
+      operation: 'answering-service',
+    },
+
+    related: ['website-development', 'seo', 'ai-development'],
+  },
 ];
