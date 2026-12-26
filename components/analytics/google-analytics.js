@@ -15,6 +15,19 @@ import Script from 'next/script';
 
 export const GA_MEASUREMENT_ID = 'G-9CY0PW2Y3D';
 
+/**
+ * Send one GA4 event.
+ *
+ * Guarded rather than assumed: the tag loads with `afterInteractive`, so a
+ * visitor who submits the form before the script has arrived — or who blocks
+ * it — would otherwise throw on an undefined `gtag`. A missed measurement is
+ * acceptable; a form that fails to submit because analytics is missing is not.
+ */
+export function trackEvent(name, params = {}) {
+  if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
+  window.gtag('event', name, params);
+}
+
 export function GoogleAnalytics() {
   return (
     <>

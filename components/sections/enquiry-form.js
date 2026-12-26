@@ -38,6 +38,7 @@
 
 import { useRef, useState } from 'react';
 import { company } from '@/content/company';
+import { trackEvent } from '@/components/analytics/google-analytics';
 import { Button, cn } from '@/design-system';
 
 /* Run first, matching the ordering the rest of the site uses. Operations is the
@@ -74,6 +75,11 @@ export function EnquiryForm() {
   /* The fallback. Composes the enquiry as a plain-text email and hands it to
      whatever the visitor's device has registered for mail. */
   function handOffToMailClient() {
+    /* Still a lead: the enquiry is valid and goes out through the visitor's
+       own mail client. Counted with the other route name so the two can be
+       told apart in GA4. */
+    trackEvent('generate_lead', { method: 'mailto' });
+
     const body = [
       `Name: ${values.name}`,
       `Email: ${values.email}`,
@@ -113,6 +119,10 @@ export function EnquiryForm() {
       const data = await res.json().catch(() => ({}));
 
       if (res.ok && data.ok) {
+        /* The enquiry reached us. This is the only thing on the site worth
+           calling a conversion, and until now GA4 recorded no key event at
+           all — so there was no way to tell which page produced a lead. */
+        trackEvent('generate_lead', { method: 'form' });
         setStatus('sent');
         setValues(EMPTY);
         setErrors({});
