@@ -153,9 +153,15 @@ export function Prose({ children, className, ...props }) {
 /** Mono readout. Used for figures, counts and anything instrument-like. */
 export function Datum({ value, label, className }) {
   return (
-    <div className={cn('flex flex-col gap-1', className)}>
-      <span className="font-mono text-h3 leading-none tracking-tight text-prose">{value}</span>
-      <span className="text-micro text-prose-faint">{label}</span>
+    /* dt/dd rather than two spans. Both callers render this inside a <dl>, and
+       a dl whose groups are not dt/dd pairs fails Lighthouse's definition-list
+       audit and leaves the accessibility tree malformed — which is also what
+       the Agentic Browsing check reads. The label is the term and the value is
+       its description, so the DOM order is label then value and the column is
+       reversed to keep the figure on top exactly as before. */
+    <div className={cn('flex flex-col-reverse gap-1', className)}>
+      <dt className="text-micro text-prose-faint m-0">{label}</dt>
+      <dd className="font-mono text-h3 text-prose m-0 leading-none tracking-tight">{value}</dd>
     </div>
   );
 }
