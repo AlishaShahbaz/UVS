@@ -53,7 +53,7 @@ export const posts = [
 
     metaTitle: 'Back office outsourcing: what moves, what breaks',
     metaDescription:
-      'A practical guide to back office outsourcing: which functions move offshore well, which quietly break, why response times slip, and the questions that actually separate providers.',
+      'A practical guide to back office outsourcing: which functions move offshore well, which quietly break, and the questions that actually separate providers.',
     keywords: [
       'back office outsourcing',
       'back office outsourcing services',
@@ -188,6 +188,9 @@ export const posts = [
     related: {
       operations: ['data-entry', 'order-taking', 'kyc-onboarding', 'transaction-monitoring'],
       services: ['ai-development'],
+      /* Cross-linked so neither guide sits on two inbound links, below the
+         floor of three the playbook sets for any page. */
+      posts: ['customer-support-outsourcing'],
     },
   },
   {
@@ -212,7 +215,7 @@ export const posts = [
 
     metaTitle: 'Customer support outsourcing: what breaks quality',
     metaDescription:
-      'Customer support outsourcing fails in one specific place, and it is not the accent on the phone. A guide to the tier boundary, what AI should and should not touch, and the questions that separate providers.',
+      'Customer support outsourcing fails in one specific place, and it is not the accent on the phone: the tier boundary, what AI should touch and what it should not.',
     keywords: [
       'customer support outsourcing',
       'outsourced customer support',
@@ -343,6 +346,7 @@ export const posts = [
     related: {
       operations: ['live-chat-support', 'voice-calls', 'email-support', 'answering-service'],
       services: ['ai-agents'],
+      posts: ['back-office-outsourcing'],
     },
   },
 ];

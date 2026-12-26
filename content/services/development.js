@@ -20,7 +20,7 @@ export const development = [
     },
     summary:
       'Fast, accessible, search-legible websites built on a performance budget — and handed over as a codebase you own, not a platform you rent.',
-    metaTitle: 'Website Development | Universal Virtual Support',
+    metaTitle: 'Website Design & Development | Universal Virtual Support',
     metaDescription:
       'Website development with a performance budget, WCAG 2.2 AA accessibility, structured data and full code ownership. Built to convert and to be maintained.',
     keywords: [

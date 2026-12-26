@@ -33,7 +33,7 @@ const baseOperations = [
       'Staffed chat with an AI layer on the repetitive share — covered to a response window you set, including the hours nobody wants.',
     metaTitle: 'Outsourced Live Chat Support | Universal Virtual Support',
     metaDescription:
-      'Outsourced live chat support with AI handling repetitive questions and trained agents handling the rest, to a response window you define.',
+      'Outsourced live chat support on your own tools, with an AI layer handling the repetitive questions and trained agents handling the rest, to a window you define.',
     keywords: [
       'outsourced live chat',
       'live chat support services',
@@ -269,7 +269,7 @@ const baseOperations = [
       'A staffed phone line with an AI layer on routine calls — inbound, outbound and overflow, to a service level you set.',
     metaTitle: 'Call Center Outsourcing | Universal Virtual Support',
     metaDescription:
-      'Call center outsourcing with trained agents and an AI layer for routine calls. Inbound, outbound and overflow coverage to a defined service level.',
+      'Call center outsourcing with trained agents and an AI layer on routine calls: inbound, outbound and overflow coverage, worked to a service level that you set.',
     keywords: [
       'call center outsourcing',
       'inbound call center services',
@@ -496,7 +496,7 @@ const baseOperations = [
       'Shared inbox and ticket handling with drafting automation and trained agents, worked to a first-response target rather than to inbox zero.',
     metaTitle: 'Email Support Outsourcing | Universal Virtual Support',
     metaDescription:
-      'Email support outsourcing with AI drafting and trained agents, worked to a defined first-response and resolution target on your own helpdesk.',
+      'Email support outsourcing with AI drafting and trained agents, worked to a first-response and resolution target you define, inside your own helpdesk and tone.',
     keywords: [
       'email support outsourcing',
       'outsourced ticket support',
@@ -728,9 +728,9 @@ const baseOperations = [
     },
     summary:
       'Order capture across phone, chat and email — validated against live stock and written into your system, not into a spreadsheet.',
-    metaTitle: 'Order Taking Services | Universal Virtual Support',
+    metaTitle: 'Outsourced Order Taking Services | Universal Virtual Support',
     metaDescription:
-      'Outsourced order taking across phone, chat and email with live stock validation and direct write-back into your commerce system or ERP.',
+      'Outsourced order taking across phone, chat and email, with live stock validation and direct write-back into your own commerce system or ERP rather than a copy.',
     keywords: [
       'order taking services',
       'outsourced order processing',
@@ -952,7 +952,7 @@ const baseOperations = [
       'Outbound prospecting, lead qualification and follow-up run as a disciplined process — the work that gets skipped when your closers are busy closing.',
     metaTitle: 'B2B Appointment Setting | Universal Virtual Support',
     metaDescription:
-      'B2B appointment setting and outsourced sales support: outbound prospecting, lead qualification and systematic follow-up, recorded in your CRM.',
+      'B2B appointment setting and outsourced sales support: outbound prospecting, lead qualification and systematic follow-up, every touch recorded in your own CRM.',
     keywords: [
       'b2b appointment setting',
       'outsourced sales support',

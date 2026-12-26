@@ -186,7 +186,7 @@ export const trades = [
     label: 'Electrical',
     metaTitle: 'Electrician Answering Service — Safety-First Triage',
     metaDescription:
-      'An answering service for electricians: hazard calls escalated on your rules, and panel, rewire and EV enquiries captured while you are on the tools.',
+      'An answering service for electricians: hazard calls escalated on the rules you set, and panel, rewire and EV enquiries captured while you are on the tools.',
     headline: {
       lead: 'An electrician cannot answer the phone',
       accent: 'with both hands inside a live board.',
@@ -264,7 +264,7 @@ export const trades = [
     label: 'Roofing',
     metaTitle: 'Roofing Answering Service — Storm Weeks Covered',
     metaDescription:
-      'An answering service for roofers: leak calls separated from quote enquiries, storm surges absorbed, and inspections booked while you are on a roof.',
+      'An answering service for roofers: leak calls separated from quote enquiries, storm surges absorbed, and inspections booked while you are still up on a roof.',
     headline: {
       lead: 'A roof leak is a water emergency',
       accent: 'that happens to be on a roof.',
@@ -343,7 +343,7 @@ export const trades = [
     label: 'Construction',
     metaTitle: 'Construction Answering Service — Bids & Site Calls',
     metaDescription:
-      'An answering service for builders: tender and quote enquiries qualified, site and supplier calls handled, and nothing missed while you are on site.',
+      'An answering service for builders: tender and quote enquiries qualified, site and supplier calls handled, and nothing missed while you are out on the site.',
     headline: {
       lead: 'The call worth six figures',
       accent: 'arrives while you are on site.',

@@ -541,9 +541,9 @@ export const aiEngineering = [
     headline: { lead: 'The call gets answered.', accent: 'On the first ring, at 2am.' },
     summary:
       'Voice agents that answer, qualify and book against live availability — and hand a warm call to a person the moment the conversation needs one.',
-    metaTitle: 'AI Voice Agents | Universal Virtual Support',
+    metaTitle: 'AI Voice Agents & Call Booking | Universal Virtual Support',
     metaDescription:
-      'AI voice agents that answer inbound calls, qualify the caller and book against real availability, with rule-based handoff to trained human agents.',
+      'AI voice agents that answer inbound calls, qualify the caller and book against real availability, with rule-based handoff to trained human agents when needed.',
     keywords: [
       'AI voice agent',
       'AI phone answering service',

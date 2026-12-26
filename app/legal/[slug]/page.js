@@ -11,6 +11,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { legal, legalBySlug, legalSlugs, legalNotice } from '@/content/legal';
 import { company } from '@/content/company';
+import { breadcrumbSchema } from '@/lib/schema';
 import { Container, Eyebrow, Headline, Lead, Section } from '@/design-system';
 
 export function generateStaticParams() {
@@ -60,8 +61,26 @@ export default async function LegalPage({ params }) {
     PLACEHOLDER.test(`${s.body} ${(s.list ?? []).join(' ')}`),
   );
 
+  const jsonLd = [
+    breadcrumbSchema([{ name: page.title, path: `/legal/${page.slug}` }]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: page.title,
+      description: page.summary,
+      url: `${company.url}/legal/${page.slug}`,
+      dateModified: page.updated,
+      isPartOf: { '@type': 'WebSite', url: company.url, name: company.name },
+      publisher: { '@type': 'Organization', name: company.name, url: company.url },
+    },
+  ];
+
   return (
     <div data-accent="slate">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* Ink, like every other page on the site. The floating header takes the
           ink register at rest, so a page opening on paper would render the
           navigation invisible — this is a structural requirement, not styling. */}

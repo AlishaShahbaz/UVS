@@ -10,6 +10,7 @@
 
 import Link from 'next/link';
 import { company } from '@/content/company';
+import { organizationSchema } from '@/lib/schema';
 import { Container, Eyebrow, Headline, Lead, Section } from '@/design-system';
 import { EnquiryForm } from '@/components/sections/enquiry-form';
 import { SocialList } from '@/components/brand/socials';
@@ -18,7 +19,7 @@ import { HeroField } from '@/components/bento/hero-field';
 export const metadata = {
   title: 'Start a conversation',
   description:
-    'Tell us what is going wrong. Thirty minutes, no deck — we will say which half of the business it belongs to, roughly what it costs, and whether it is worth doing.',
+    'Tell us what is going wrong. Thirty minutes, no deck — we will say which half of the business it belongs to, what it involves, and whether it is worth doing.',
   alternates: { canonical: '/contact' },
 };
 
@@ -28,13 +29,8 @@ export default function ContactPage() {
     '@type': 'ContactPage',
     url: `${company.url}/contact`,
     name: 'Contact Universal Virtual Support',
-    mainEntity: {
-      '@type': 'Organization',
-      name: company.name,
-      email: company.email,
-      url: company.url,
-      sameAs: company.socials.map((s) => s.href),
-    },
+    /* The shared Organization node, not a fourth partial copy of it. */
+    mainEntity: organizationSchema,
   };
 
   return (

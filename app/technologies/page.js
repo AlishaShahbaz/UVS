@@ -12,6 +12,7 @@ import Link from 'next/link';
 import { services } from '@/content/services';
 import { operations } from '@/content/operations';
 import { company } from '@/content/company';
+import { breadcrumbSchema } from '@/lib/schema';
 import { Container, Eyebrow, Headline, Lead, Section, Button, Badge } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
 import { HeroField } from '@/components/bento/hero-field';
@@ -19,7 +20,7 @@ import { HeroField } from '@/components/bento/hero-field';
 export const metadata = {
   title: 'Technologies',
   description:
-    'The tools we actually use, derived from the stacks declared by each service and desk — with the services that use each one.',
+    'The tools we actually use, derived from the stack declared by each service and desk rather than a logo wall — with the services and desks that use every one.',
   alternates: { canonical: '/technologies' },
 };
 
@@ -44,8 +45,33 @@ function buildIndex() {
 export default function TechnologiesPage() {
   const index = buildIndex();
 
+  const jsonLd = [
+    breadcrumbSchema([{ name: 'Technologies', path: '/technologies' }]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: `Technologies — ${company.name}`,
+      description: metadata.description,
+      url: `${company.url}/technologies`,
+      isPartOf: { '@type': 'WebSite', url: company.url, name: company.name },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: index.length,
+        itemListElement: index.map((entry, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: entry.tool,
+        })),
+      },
+    },
+  ];
+
   return (
     <div data-accent="azure">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Section register="ink" size="loose" overlap className="border-b border-ink-edge">
         <HeroField />
         <Container className="relative">

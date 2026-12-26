@@ -31,13 +31,13 @@ import { IntentSection } from '@/components/sections/intent-section';
 import { HandoffFigure } from '@/components/sections/handoff-figure';
 import { HeroField } from '@/components/bento/hero-field';
 import { CompliancePosture } from '@/components/sections/compliance-posture';
-import { areaServed } from '@/lib/schema';
+import { areaServed, organizationSchema } from '@/lib/schema';
 import { spell } from '@/lib/words';
 
 export const metadata = {
-  title: 'Universal Virtual Support — we build the system, then we run it',
+  title: 'Universal Virtual Support — we build the system, we run it',
   description:
-    'Limo and taxi dispatch, chat, voice, email, orders, sales and back office — staffed desks to a service level you set, plus the AI, software and campaigns that feed them.',
+    'Limo and taxi dispatch, chat, voice, email, orders, sales and back office — staffed desks to a service level you set, plus the AI and software that feed them.',
   alternates: { canonical: '/' },
 };
 
@@ -59,13 +59,13 @@ const DISPATCH_CAPABILITIES = [
 export default function HomePage() {
   const jsonLd = [
     {
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      name: company.name,
-      alternateName: company.short,
-      url: company.url,
-      email: company.email,
-      foundingDate: String(company.founded),
+      /* Extends the one Organization definition rather than declaring a second.
+         Three separate Organization objects were being emitted across the site
+         — here, on /contact and from lib/schema.js — which splits the entity a
+         search or answer engine is trying to resolve. The shared node carries
+         @id, logo, sameAs and areaServed; what follows is only what this page
+         adds on top. */
+      ...organizationSchema,
       description:
         'Support and AI engineering. We build the systems — AI, software and campaigns — then staff the queues those systems create.',
       numberOfEmployees: {
@@ -78,10 +78,6 @@ export default function HomePage() {
         email: company.email,
         availableLanguage: 'English',
       },
-      /* Corroborates that this domain and these profiles are one entity — the
-         cheapest identity signal available to a company with no client logos. */
-      sameAs: company.socials.map((s) => s.href),
-      areaServed,
       knowsAbout: niches.map((n) => n.label),
       makesOffer: services.map((s) => ({
         '@type': 'Offer',

@@ -20,7 +20,7 @@ import { HeroField } from '@/components/bento/hero-field';
 export const metadata = {
   title: 'Questions',
   description:
-    'How engagements work, who owns the code, how we price, and the awkward questions — including why we have no case studies to show you.',
+    'How engagements work, who owns the code, how we price, how desks are staffed and escalated, and the awkward questions — including why we have no case studies.',
   alternates: { canonical: '/faq' },
 };
 

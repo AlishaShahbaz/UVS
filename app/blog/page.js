@@ -20,7 +20,7 @@ import { HeroField } from '@/components/bento/hero-field';
 export const metadata = {
   title: 'Guides to outsourcing operations',
   description:
-    'Practical guides to outsourcing operations — back office, customer support and compliance desks. What moves well, what breaks, and the questions that separate providers.',
+    'Practical guides to outsourcing operations — back office, support and compliance desks. What moves well, what breaks, and the questions that separate providers.',
   alternates: { canonical: '/blog' },
 };
 

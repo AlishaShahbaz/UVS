@@ -112,14 +112,46 @@ export default async function TradePage({ params }) {
         lead={trade.triageLead}
         register="sunk"
       >
-        <dl className="flex flex-col gap-8">
-          {trade.triage.map((item) => (
-            <div key={item.label} className="flex flex-col gap-2">
-              <dt className="text-h4 font-medium">{item.label}</dt>
-              <dd className="text-prose-soft leading-relaxed">{item.body}</dd>
-            </div>
-          ))}
-        </dl>
+        {/* A table rather than a list, deliberately. The triage rule answers
+            the question people actually search — what counts as an emergency
+            for this trade — and a two-column table is the format featured
+            snippets and AI answers quote. The 27 Dec 2026 audit found no table
+            anywhere on the site; this is the same content, in a shape that can
+            be lifted. */}
+        <div className="rounded-tile border-paper-edge overflow-hidden border">
+          <table className="w-full border-collapse text-left">
+            <caption className="sr-only">{trade.triageTitle}</caption>
+            <thead>
+              <tr className="border-paper-edge bg-paper-sunk border-b">
+                <th
+                  scope="col"
+                  className="text-eyebrow text-prose-faint px-5 py-3 font-mono tracking-[0.14em] uppercase"
+                >
+                  If the call is
+                </th>
+                <th
+                  scope="col"
+                  className="text-eyebrow text-prose-faint px-5 py-3 font-mono tracking-[0.14em] uppercase"
+                >
+                  What happens
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {trade.triage.map((item) => (
+                <tr
+                  key={item.label}
+                  className="border-paper-edge border-b align-top last:border-0"
+                >
+                  <th scope="row" className="text-h4 w-[32%] px-5 py-4 font-medium">
+                    {item.label}
+                  </th>
+                  <td className="text-prose-soft px-5 py-4 leading-relaxed">{item.body}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </IntentSection>
 
       <IntentSection intent="understand" headline={{ lead: trade.flowTitle, accent: '' }}>

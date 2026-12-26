@@ -38,9 +38,8 @@ import { spell } from '@/lib/words';
 export const metadata = {
   title: 'Customer Support Outsourcing — staffed desks',
   description:
-    `${spell(operations.length, true)} operations desks across dispatch, conversation, transaction and compliance: ` +
-    `limo and taxi dispatch, live chat, voice, email, orders, B2B sales, data entry, KYC onboarding and transaction ` +
-    `monitoring. Every desk ships with a Team Lead and QA.`,
+    `${spell(operations.length, true)} operations desks across dispatch, conversation, transaction and compliance — ` +
+    `chat, voice, email, orders, B2B sales and KYC. Each has a Team Lead.`,
   alternates: { canonical: '/operations' },
 };
 

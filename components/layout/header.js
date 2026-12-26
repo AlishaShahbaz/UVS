@@ -232,6 +232,13 @@ function MobileDrawer({ open, onClose }) {
         open ? 'pointer-events-auto' : 'pointer-events-none',
       )}
       aria-hidden={!open}
+      /* `inert` as well as `aria-hidden`. aria-hidden alone hides the closed
+         drawer from assistive technology but leaves its 53 links in the tab
+         order, so a keyboard user tabs into an invisible menu. Lighthouse
+         reports it as "[aria-hidden] elements contain focusable descendents",
+         and it is also what fails the Agentic Browsing accessibility-tree
+         check. One attribute, no visual change. */
+      inert={!open}
     >
       <div
         onClick={onClose}

@@ -28,9 +28,9 @@ export const marketing = [
     },
     summary:
       'Channel strategy and execution that starts from capacity — because demand you cannot answer is spend you have already lost.',
-    metaTitle: 'Digital Marketing | Universal Virtual Support',
+    metaTitle: 'Digital Marketing Services | Universal Virtual Support',
     metaDescription:
-      'Digital marketing strategy and execution across search, social and paid, planned against the capacity to actually answer the demand it creates.',
+      'Digital marketing strategy and execution across search, social and paid channels, planned against the capacity to actually answer the demand that it creates.',
     keywords: [
       'digital marketing agency',
       'marketing channel strategy',
@@ -267,7 +267,7 @@ export const marketing = [
     headline: { lead: 'Ranking is no longer the finish line.', accent: 'Being cited is.' },
     summary:
       'Technical foundations, content that answers real questions, and structure that lets answer engines quote you — because a growing share of searches never produce a click.',
-    metaTitle: 'SEO & AEO Services | Universal Virtual Support',
+    metaTitle: 'SEO & Answer Engine Optimisation | Universal Virtual Support',
     metaDescription:
       'Search optimisation for both search engines and answer engines: technical foundations, question-shaped content, structured data and citation-ready sourcing.',
     keywords: [
@@ -549,7 +549,7 @@ export const marketing = [
     },
     summary:
       'Campaigns built to capture demand that already exists — measured against booked revenue rather than against the platform’s account of itself.',
-    metaTitle: 'Google Ads Management | Universal Virtual Support',
+    metaTitle: 'Google Ads Management Agency | Universal Virtual Support',
     metaDescription:
       'Google Ads management for businesses that need measurable return: intent-led structure, negative keyword discipline, call tracking and revenue-based reporting.',
     keywords: [
@@ -822,9 +822,9 @@ export const marketing = [
     },
     summary:
       'Paid social built for demand creation — creative volume as the main lever, tested against incremental revenue rather than platform-attributed conversions.',
-    metaTitle: 'Meta Ads Agency | Universal Virtual Support',
+    metaTitle: 'Facebook & Instagram Ads Agency | Universal Virtual Support',
     metaDescription:
-      'Facebook and Instagram advertising built around creative volume and incrementality testing, for businesses creating demand rather than capturing it.',
+      'Facebook and Instagram advertising built around creative volume and incrementality testing, for businesses that create demand rather than only capturing it.',
     keywords: [
       'Meta ads agency',
       'Facebook advertising management',

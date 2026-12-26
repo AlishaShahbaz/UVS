@@ -51,6 +51,9 @@ export default function BlogPostPage({ params }) {
 
   const desks = (post.related?.operations ?? []).map((s) => operationBySlug[s]).filter(Boolean);
   const builds = (post.related?.services ?? []).map((s) => serviceBySlug[s]).filter(Boolean);
+  const reads = (post.related?.posts ?? [])
+    .map((s) => postBySlug[s])
+    .filter((p) => p && p.slug !== post.slug);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -182,7 +185,7 @@ export default function BlogPostPage({ params }) {
 
       {/* The desks this guide describes. Every item is an in-content internal
           link with the desk's own name as the anchor. */}
-      {(desks.length > 0 || builds.length > 0) && (
+      {(desks.length > 0 || builds.length > 0 || reads.length > 0) && (
         <Section register="sunk" className="border-paper-edge border-t">
           <Container>
             <header className="flex flex-col gap-5">
@@ -197,6 +200,12 @@ export default function BlogPostPage({ params }) {
               {[
                 ...desks.map((d) => ({ ...d, href: `/operations/${d.slug}` })),
                 ...builds.map((b) => ({ ...b, href: `/services/${b.slug}` })),
+                ...reads.map((p) => ({
+                  ...p,
+                  href: `/blog/${p.slug}`,
+                  eyebrow: 'Guide',
+                  summary: p.excerpt,
+                })),
               ].map((item) => (
                 <li key={item.href} data-accent={item.accent} className="bg-paper">
                   <Link

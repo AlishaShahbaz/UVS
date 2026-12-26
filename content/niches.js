@@ -29,12 +29,14 @@
  *   accent      Palette key from globals.css.
  */
 
+import { nicheFaqs } from './niche-faqs.js';
+
 const nicheEntries = [
   {
     slug: 'home-services',
     metaTitle: 'Answering Service for Contractors & Home Services',
     metaDescription:
-      'After-hours answering, dispatch and booking support for HVAC, plumbing, roofing and electrical companies. Calls answered at the hour the job is won.',
+      'After-hours answering, dispatch and booking support for HVAC, plumbing, roofing and electrical companies. Calls answered at the hour the job is won or lost.',
     label: 'Home services',
     accent: 'ember',
     who: 'HVAC, plumbing, roofing, electrical, pest and restoration companies running dispatch off a phone line.',
@@ -74,7 +76,7 @@ const nicheEntries = [
   },
   {
     slug: 'ecommerce',
-    metaTitle: 'E-commerce Customer Service Outsourcing',
+    metaTitle: 'E-commerce Customer Service & Support Outsourcing',
     metaDescription:
       'Staffed chat, email and order support for DTC brands and marketplace sellers, scaled for peak weeks and worked inside the helpdesk and store platform you run.',
     label: 'E-commerce & DTC',
@@ -110,7 +112,7 @@ const nicheEntries = [
     slug: 'healthcare',
     metaTitle: 'Medical Answering Service & Clinic Front Desk',
     metaDescription:
-      'Trained agents answering patient calls, booking appointments and covering front-desk overflow for clinics, dental practices and specialty groups.',
+      'Trained agents answering patient calls, booking appointments and covering front-desk overflow for clinics, dental practices, specialty and telehealth groups.',
     label: 'Healthcare & clinics',
     accent: 'teal',
     who: 'Multi-site clinics, dental and specialty practices, and telehealth groups running their own front desk.',
@@ -147,7 +149,7 @@ const nicheEntries = [
   },
   {
     slug: 'logistics',
-    metaTitle: 'Logistics Back Office & Customer Support',
+    metaTitle: 'Logistics Back Office & Customer Support Desks',
     metaDescription:
       'Track and trace calls, load entry, carrier follow-up and document handling for freight brokers, 3PLs and last-mile carriers, across the hours freight moves.',
     label: 'Logistics & freight',
@@ -369,7 +371,7 @@ const nicheEntries = [
   },
   {
     slug: 'legal',
-    metaTitle: 'Legal Answering Service & Law Firm Intake',
+    metaTitle: 'Legal Answering Service & Law Firm Intake Desk',
     metaDescription:
       'After-hours answering and trained intake for personal injury, immigration, family and conveyancing firms. Every enquiry captured before it calls elsewhere.',
     label: 'Legal practices',
@@ -441,7 +443,7 @@ const nicheEntries = [
   },
   {
     slug: 'hospitality',
-    metaTitle: 'Hotel & Hospitality Reservations Answering',
+    metaTitle: 'Hotel & Hospitality Reservations Answering Desk',
     metaDescription:
       'Live answering and reservation handling for independent hotels, restaurant groups and tour operators, so direct bookings are taken, not lost to voicemail.',
     label: 'Hospitality & travel',
@@ -479,7 +481,7 @@ const nicheEntries = [
   },
   {
     slug: 'education',
-    metaTitle: 'Admissions & Student Enquiry Support Desks',
+    metaTitle: 'Admissions, Enrolment & Student Enquiry Desks',
     metaDescription:
       'Staffed enquiry, admissions and student support desks for course providers, tutoring companies and EdTech platforms, across the hours applicants actually ask.',
     label: 'Education & training',
@@ -513,7 +515,7 @@ const nicheEntries = [
   },
   {
     slug: 'automotive',
-    metaTitle: 'Dealership Answering Service & BDC Support',
+    metaTitle: 'Dealership Answering Service & BDC Support Desks',
     metaDescription:
       'Call answering, appointment booking and follow-up for dealership groups, service centres and fleet operators, so a booking is never lost to a ringing phone.',
     label: 'Automotive',
@@ -625,7 +627,7 @@ const nicheEntries = [
     slug: 'taxi-private-hire',
     metaTitle: 'Taxi & Private Hire Dispatch and Controller Support',
     metaDescription:
-      'Outsourced controllers for cab and private-hire fleets: bookings answered, jobs allocated and drivers kept moving across the hours you cannot staff.',
+      'Outsourced controllers for cab and private-hire fleets: bookings answered, jobs allocated and drivers kept moving across the peak hours you cannot fully staff.',
     label: 'Taxi & private hire',
     accent: 'azure',
     who: 'Taxi, cab and private-hire operators running a control room for on-demand and pre-booked work.',
@@ -690,11 +692,13 @@ export const DISPLAY_ORDER = [
   'manufacturing',
 ];
 
-export const niches = [...nicheEntries].sort((a, b) => {
-  const ai = DISPLAY_ORDER.indexOf(a.slug);
-  const bi = DISPLAY_ORDER.indexOf(b.slug);
-  return (ai === -1 ? Infinity : ai) - (bi === -1 ? Infinity : bi);
-});
+export const niches = [...nicheEntries]
+  .map((niche) => ({ ...niche, faq: nicheFaqs[niche.slug] ?? [] }))
+  .sort((a, b) => {
+    const ai = DISPLAY_ORDER.indexOf(a.slug);
+    const bi = DISPLAY_ORDER.indexOf(b.slug);
+    return (ai === -1 ? Infinity : ai) - (bi === -1 ? Infinity : bi);
+  });
 
 /** Slugs named in DISPLAY_ORDER that no longer exist. Checked by verify:content. */
 export function orphanedOrderSlugs() {

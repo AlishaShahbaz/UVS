@@ -20,7 +20,7 @@ import { servicesForNiche } from '@/content/services';
 import { operationBySlug } from '@/content/operations';
 import { tradeBySlug } from '@/content/trades';
 import { company } from '@/content/company';
-import { breadcrumbSchema } from '@/lib/schema';
+import { breadcrumbSchema, faqSchema } from '@/lib/schema';
 import {
   Container,
   Eyebrow,
@@ -106,6 +106,11 @@ export default async function IndustryPage({ params }) {
         url: `${company.url}/services/${s.slug}`,
       })),
     },
+    /* These were the only money pages on the site with no question-and-answer
+       block, so nothing here could be the direct answer to anything a buyer
+       typed. Built from the same array the page renders below, so the markup
+       cannot describe something the visitor cannot see. */
+    faqSchema(niche.faq),
   ];
 
   return (
@@ -359,6 +364,21 @@ export default async function IndustryPage({ params }) {
           </Container>
         </Section>
       )}
+
+      {/* OBJECT — the questions this business type asks before signing. */}
+      <IntentSection
+        intent="object"
+        headline={{ lead: 'Questions', accent: `${niche.label.toLowerCase()} businesses ask.` }}
+      >
+        <dl className="flex flex-col gap-10">
+          {niche.faq.map((item) => (
+            <div key={item.q} className="flex flex-col gap-3">
+              <dt className="text-h4 font-medium">{item.q}</dt>
+              <dd className="text-prose-soft leading-relaxed">{item.a}</dd>
+            </div>
+          ))}
+        </dl>
+      </IntentSection>
 
       {/* ACT */}
       <IntentSection

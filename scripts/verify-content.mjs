@@ -81,6 +81,39 @@ for (const service of services) {
   }
 }
 
+/* ── Industry FAQs ────────────────────────────────────────────────────────
+   Added after the 27 Dec 2026 audit, which found all fifteen industry pages
+   carrying no question-and-answer block. These are rendered and emitted as
+   FAQPage from one array, so an empty or duplicated entry would ship a page
+   claiming a question it does not show. Answers are held near the 40-60 word
+   band the playbook uses for answer blocks, and every question has to be
+   unique — a reused question is the signal that copy was padded rather than
+   written for that business type. */
+{
+  const seenQuestions = new Map();
+  for (const niche of niches) {
+    const faq = niche.faq ?? [];
+    if (faq.length < 5) {
+      fail(`niche "${niche.slug}" has ${faq.length} FAQ entries, expected at least 5`);
+    }
+    for (const item of faq) {
+      if (!item?.q?.trim() || !item?.a?.trim()) {
+        fail(`niche "${niche.slug}" has an FAQ entry missing a question or answer`);
+        continue;
+      }
+      const words = item.a.trim().split(/\s+/).length;
+      if (words < 35 || words > 70) {
+        fail(
+          `niche "${niche.slug}" FAQ answer is ${words} words (want 40-60): "${item.q.slice(0, 50)}"`,
+        );
+      }
+      const first = seenQuestions.get(item.q);
+      if (first) fail(`niche "${niche.slug}" reuses an FAQ question already used by "${first}"`);
+      else seenQuestions.set(item.q, niche.slug);
+    }
+  }
+}
+
 for (const operation of operations) {
   if (!operation.builtFor?.segments?.length) {
     fail(`operation "${operation.slug}" has no builtFor segments`);

@@ -23,8 +23,8 @@ import { HeroField } from '@/components/bento/hero-field';
 import { spell } from '@/lib/words';
 
 export const metadata = {
-  title: 'Industries — who the work is built for',
-  description: `${spell(niches.length, true)} business types, the operational pressure behind each, and the systems and desks that apply. Named business types, not sectors.`,
+  title: 'Industries — who the desks and systems are built for',
+  description: `${spell(niches.length, true)} business types, the operational pressure behind each one, and the systems and desks that apply to it. Named business types, not vague sectors.`,
   alternates: { canonical: '/industries' },
 };
 
