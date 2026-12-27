@@ -229,7 +229,21 @@ export async function POST(request) {
       return NextResponse.json({ ok: true, delivered: false, dev: true });
     }
 
-    console.error('Enquiry received but SMTP is not configured. Enquiry was NOT delivered.');
+    /* Name the variables that are absent, never their values. Without this the
+       only signal is a 503, which cannot tell a missing variable from an empty
+       one — and an enquiry form that silently hands off to a mail client is
+       exactly the failure this route exists to make visible. */
+    const missing = ['SMTP_HOST', 'SMTP_USER', 'SMTP_PASSWORD'].filter(
+      (key) => !process.env[key],
+    );
+    const present = ['SMTP_HOST', 'SMTP_USER', 'SMTP_PASSWORD', 'SMTP_PORT', 'SMTP_FROM']
+      .filter((key) => process.env[key])
+      .map((key) => `${key}(${String(process.env[key]).length} chars)`);
+    console.error(
+      `Enquiry received but SMTP is not configured. Enquiry was NOT delivered. Missing: ${
+        missing.join(', ') || 'none'
+      }. Present: ${present.join(', ') || 'none'}.`,
+    );
     return NextResponse.json(
       { ok: false, error: 'We could not send that just now. Please email us directly.' },
       { status: 503 },
