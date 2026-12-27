@@ -145,7 +145,7 @@ const nicheEntries = [
         note: 'Referrals, forms and records keyed into your system with an audit trail behind each entry.',
       },
     ],
-    tradePages: ['medical'],
+    tradePages: ['medical', 'dental', 'chiropractic'],
   },
   {
     slug: 'logistics',
@@ -222,7 +222,7 @@ const nicheEntries = [
         note: 'Portal and website enquiries qualified before they land in an inbox nobody is watching.',
       },
     ],
-    tradePages: ['real-estate'],
+    tradePages: ['real-estate', 'property-management'],
   },
   {
     slug: 'fintech',
@@ -387,6 +387,7 @@ const nicheEntries = [
     ],
     constraint:
       'An intake system may collect and route, never advise. The line between qualification and legal advice has to be drawn in the prompt, enforced in the tooling, and visible in the transcript.',
+    tradePages: ['legal'],
     services: ['ai-voice-agents', 'google-ads', 'seo', 'website-development'],
     operations: [
       {

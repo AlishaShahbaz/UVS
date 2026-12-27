@@ -49,7 +49,7 @@ const HALVES = [
   { value: 'unsure', label: 'Not sure yet', hint: 'that is a normal answer' },
 ];
 
-const EMPTY = { name: '', email: '', company: '', half: '', message: '', website: '' };
+const EMPTY = { name: '', email: '', phone: '', company: '', half: '', message: '', website: '' };
 
 export function EnquiryForm() {
   const [values, setValues] = useState(EMPTY);
@@ -83,6 +83,7 @@ export function EnquiryForm() {
     const body = [
       `Name: ${values.name}`,
       `Email: ${values.email}`,
+      values.phone && `Phone: ${values.phone}`,
       values.company && `Company: ${values.company}`,
       values.half && `Half: ${HALVES.find((h) => h.value === values.half)?.label}`,
       '',
@@ -293,16 +294,29 @@ export function EnquiryForm() {
         />
       </div>
 
-      <Field
-        id="company"
-        label="Company"
-        hint="Optional"
-        value={values.company}
-        onChange={set('company')}
-        error={errors.company}
-        autoComplete="organization"
-        disabled={sending}
-      />
+      <div className="grid gap-6 sm:grid-cols-2">
+        <Field
+          id="phone"
+          label="Phone"
+          type="tel"
+          hint="Optional — quickest way to get an answer"
+          value={values.phone}
+          onChange={set('phone')}
+          error={errors.phone}
+          autoComplete="tel"
+          disabled={sending}
+        />
+        <Field
+          id="company"
+          label="Company"
+          hint="Optional"
+          value={values.company}
+          onChange={set('company')}
+          error={errors.company}
+          autoComplete="organization"
+          disabled={sending}
+        />
+      </div>
 
       <fieldset className="flex flex-col gap-4" disabled={sending}>
         <legend className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">

@@ -348,6 +348,7 @@ export function HandoffSection({ handoff, target }) {
  * and no page can quietly lose it in a rewrite.
  */
 const MORE_TO_READ = [
+  { href: '/pricing', label: 'What it costs' },
   { href: '/faq', label: 'Common questions' },
   { href: '/blog', label: 'Guides and write-ups' },
   { href: '/operations', label: 'All desks' },

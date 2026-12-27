@@ -419,7 +419,7 @@ export const trades = [
   {
     slug: 'real-estate',
     label: 'Real estate and property management',
-    metaTitle: 'Real Estate & Property Management Answering Service',
+    metaTitle: 'Real Estate Answering Service for Busy Agents',
     metaDescription:
       'An answering service for estate agents and property managers: viewing enquiries answered first, and out-of-hours tenant repairs triaged by your own rules.',
     headline: {
@@ -497,7 +497,7 @@ export const trades = [
   {
     slug: 'medical',
     label: 'Medical and dental',
-    metaTitle: 'Medical Answering Service for Clinics & Dental',
+    metaTitle: 'Medical Office Answering Service for Clinics',
     metaDescription:
       'An answering service for clinics and dental practices: patient calls answered and booked, urgent ones routed by your protocol, and no clinical advice given.',
     headline: {
@@ -565,8 +565,398 @@ export const trades = [
         a: 'They are taken and passed into your own process. The desk does not make a decision about a prescription and does not chase one.',
       },
       {
-        q: 'Do dental practices use this differently?',
-        a: 'Yes. Dental desks spend more time on cancellations, recalls and pain calls, and the urgent list is shorter and more specific — which is why the protocol is written per practice rather than taken from a template.',
+        q: 'What happens to a call that arrives mid-clinic?',
+        a: 'It is answered rather than queued. Reception cannot be with the patient at the desk and on the phone at the same time, and the call that waits is usually the one trying to book. Dental practices run a different protocol again, which is why they have their own desk.',
+      },
+    ],
+    related: ['answering-service', 'after-hours-answering', 'virtual-receptionist'],
+  },
+  {
+    slug: 'property-management',
+    label: 'Property management',
+    metaTitle: 'Property Management Answering & Maintenance Line',
+    metaDescription:
+      'An answering service for property managers: tenant maintenance calls triaged on your own rules, emergencies escalated, and every call logged as a work order.',
+    headline: {
+      lead: 'A tenant with no heat at ten at night',
+      accent: 'is not a message for Monday morning.',
+    },
+    intro:
+      'Property management is the only service business where the customer has your number because they live in the building. Maintenance calls do not respect office hours, and the manager who answers them at eleven at night is the same person opening viewings at nine.',
+    forWhom:
+      'Residential, HMO and mixed-portfolio property managers, letting agents and build-to-rent operators whose tenants call one number for everything.',
+    triageTitle: 'What counts as an emergency in a let property',
+    triageLead: 'Habitability and damage are the line, and your rule draws it:',
+    triage: [
+      {
+        label: 'Contractor tonight',
+        body: 'Water escaping, no heating or hot water in cold weather, no power, a gas smell, a door or window that will not secure, or a vulnerable tenant with no facilities. These go to your on-call contractor list in the order you set, while the caller is still on the line.',
+      },
+      {
+        label: 'Work order for the morning',
+        body: 'A dripping tap, an appliance that has stopped, a slow drain, a blown bulb in a communal area. Logged with the detail a contractor needs — unit, access, pets, parking — so nobody has to ring the tenant back to ask.',
+      },
+      {
+        label: 'Not maintenance at all',
+        body: 'Rent queries, notice periods, deposit questions, lease terms and anything a landlord is asking. These are recorded and routed to you rather than answered, because a wrong answer about a tenancy is a dispute rather than a callback.',
+      },
+    ],
+    flowTitle: 'How a tenant call runs',
+    flow: [
+      'Answer in your agency name, with the greeting you supply.',
+      'Identify the property and unit against your own system before anything else — a maintenance call that cannot be matched to an address is not a work order, it is a note.',
+      'Establish whether the issue affects habitability or is causing damage right now. That one answer decides which pile the call goes in.',
+      'Take the access details a contractor will need: who is home and when, pets, parking, key arrangements, and whether the tenant can isolate water or power.',
+      'For an emergency, call your contractors in your listed order and keep calling until one accepts, then tell the tenant what was arranged.',
+      'Log the call as a work order in your system with what was said, so the morning starts with a queue rather than a voicemail box.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'The out-of-hours phone stops being yours',
+        body: 'Evening and weekend cover is the part of property management nobody budgets for and everybody absorbs personally. It moves to a desk working your rules, and the rules are yours to change.',
+      },
+      {
+        label: 'Contractors stop being called for non-emergencies',
+        body: 'An out-of-hours callout costs a premium whoever it is for. A desk that triages against your written rule only escalates what your rule says is an emergency, which is the whole saving.',
+      },
+      {
+        label: 'Every call becomes a record',
+        body: 'Reported, triaged, actioned — in the system, against the unit. That matters when a tenant later says they reported something three weeks ago, and it matters more when a landlord asks what happened.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can you call out our contractors directly?',
+        a: 'Yes, from your own list, in the order you set, for the categories you define as emergencies. The desk keeps calling until one accepts and then tells the tenant what was arranged. Anything outside those categories is logged for the morning instead.',
+      },
+      {
+        q: 'How do you know which property a tenant is calling about?',
+        a: 'By matching the caller to the unit in your own system before the call goes anywhere. A maintenance report that is not tied to an address cannot be actioned, so identifying the property is the first step rather than a detail collected at the end.',
+      },
+      {
+        q: 'What stops a tenant getting a contractor sent out for something minor?',
+        a: 'Your triage rule, written down before the desk goes live. The agent does not judge whether a fault is urgent; they ask the questions on your sheet and your rule decides. That is also what keeps two different agents giving the same answer.',
+      },
+      {
+        q: 'Can you handle landlord calls as well as tenant calls?',
+        a: 'Yes, and they are usually routed differently. Landlords ask about statements, arrears, renewals and compliance dates, which are questions for you rather than for a desk — so those calls are captured with the detail you need and passed on.',
+      },
+      {
+        q: 'Do you work in our own property management software?',
+        a: 'That is the intention. Work orders are raised in the system you already run, so there is no second list to reconcile. Where a system cannot give outside access, the desk records into whatever you can share and the handover is agreed before going live.',
+      },
+    ],
+    related: ['after-hours-answering', 'answering-service', 'virtual-assistant'],
+  },
+  {
+    slug: 'small-business',
+    label: 'Small business',
+    metaTitle: 'Small Business Answering Service — Every Call Taken',
+    metaDescription:
+      'An answering service for small businesses: calls answered in your name by a person, messages in the shape you asked for, and urgent callers put through to you.',
+    headline: {
+      lead: 'The call you cannot take',
+      accent: 'is the one that was worth taking.',
+    },
+    intro:
+      'In a business of one to ten people, the phone competes with the work. Every call answered is an interruption and every call missed is a customer who rings the next number on the list, and there is no version of the day where one person does both well.',
+    forWhom:
+      'Owner-run and small-team businesses — trades, consultants, agencies, clinics, local services — where the person who answers the phone is also the person doing the work.',
+    triageTitle: 'What happens to each kind of call',
+    triageLead: 'Three piles, and you decide what goes in each:',
+    triage: [
+      {
+        label: 'Put through',
+        body: 'The callers you always want: an existing client with a live job, anyone your list names, or a new enquiry over the value you set. The desk reaches you the way you have asked — and if you do not pick up, the caller is handled rather than dropped.',
+      },
+      {
+        label: 'Taken and sent',
+        body: 'Everything ordinary. Name, number, what they want and when they are free, captured in the format you asked for and sent where you asked — message, email or straight into your system.',
+      },
+      {
+        label: 'Filtered',
+        body: 'Sales calls, recruiters, cold outreach and the supplier chasing a decision you already made. Handled politely and not passed on, which is most of the reason the phone is a problem in the first place.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in your business name, with the greeting you wrote.',
+      'Establish who is calling and what they want, in their words, without reading a script at them.',
+      'Check the caller against your put-through list and your value rule.',
+      'Where it is a new enquiry, take the details you say you need to quote — the ones that stop the second phone call.',
+      'Deliver the message the way you chose, with the detail you asked for and nothing you did not.',
+      'Keep the record, so at the end of the month you can see how many calls arrived, when, and what they were about.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'You stop choosing between the job and the phone',
+        body: 'The interruption is the cost people underestimate. Getting back into work after a call takes longer than the call did, and a desk removes most of them without removing the callers.',
+      },
+      {
+        label: 'Missed calls stop being invisible',
+        body: 'Most small businesses cannot say how many calls they missed last week, which means the cost of the phone is never actually counted. Once every call is answered and recorded, the number stops being a guess.',
+      },
+      {
+        label: 'The business sounds bigger than one person',
+        body: 'A call answered in your name by someone who knows what you do reads as an organisation. That is not a trick — it is simply what callers expect before they will leave a number.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Will callers know it is not someone in my office?',
+        a: 'They should not. The desk answers in your business name with the greeting you supply, and agents work from what you tell them about the business. A caller who can tell the call was answered elsewhere costs more than the desk saves.',
+      },
+      {
+        q: 'I only need cover sometimes. Is that possible?',
+        a: 'Yes. Overflow is the usual starting point — the desk picks up only when your own line is busy or unanswered, so you keep taking the calls you can and nothing falls to voicemail when you cannot.',
+      },
+      {
+        q: 'Can you stop sales calls reaching me?',
+        a: 'That is one of the most common reasons owners start. Cold sales calls, recruiters and supplier chasing are handled politely and not passed on, under a rule you write, so what reaches you is customers rather than everyone with your number.',
+      },
+      {
+        q: 'How do I get the message?',
+        a: 'However you want it: a message, an email, a record in your own system, or a call put straight through for the ones you have named. The format is agreed before the desk goes live, because a message in the wrong shape just creates another job.',
+      },
+      {
+        q: 'What if I want to answer my own phone most of the time?',
+        a: 'Then you should. The desk exists for the hours and the moments you genuinely cannot, which for most small businesses is a few hours a day rather than all of them. The hours it holds are set by you and changed by you.',
+      },
+    ],
+    related: ['answering-service', 'virtual-receptionist', 'after-hours-answering'],
+  },
+  {
+    slug: 'dental',
+    label: 'Dental',
+    metaTitle: 'Dental Answering Service — Pain Calls and Recalls',
+    metaDescription:
+      'An answering service for dental practices: pain calls sorted from routine ones, cancellations refilled from your own list, and new patient enquiries answered.',
+    headline: {
+      lead: 'A patient in pain rings three practices',
+      accent: 'and books with whoever answers.',
+    },
+    intro:
+      'A dental front desk is a phone, a reception queue and a recall list being worked by the same person. The call that matters most — somebody in pain who will book today — arrives while that person is taking a payment with a patient standing in front of them.',
+    forWhom:
+      'General and specialist dental practices, including multi-site groups, with their own reception team and an on-call arrangement for out of hours.',
+    triageTitle: 'How dental calls are sorted',
+    triageLead: 'Pain and swelling set the order, and your protocol decides the rest:',
+    triage: [
+      {
+        label: 'Urgent by protocol',
+        body: 'Swelling, trauma, bleeding that will not stop, a knocked-out tooth, severe pain. Routed exactly as your written protocol says — into your emergency slots, or to your on-call clinician out of hours. The desk follows the protocol; it does not assess the patient.',
+      },
+      {
+        label: 'Booked by the desk',
+        body: 'Check-ups, hygiene, routine pain that your protocol allows to wait, broken dentures, lost crowns, new patient registrations. Booked into your practice management system against real availability.',
+      },
+      {
+        label: 'Never from a desk',
+        body: 'Any clinical advice — whether to take a painkiller, whether it can wait, what the problem might be. Agents say plainly that they cannot answer that and route it the way your protocol says. The line is written into the script and visible in the record.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in the practice name, with your greeting.',
+      'Establish whether the caller is in pain, and ask the questions on your protocol sheet — no more and no fewer.',
+      'Identify the patient in your system, or take registration details if they are new.',
+      'Route by protocol: an emergency slot, your on-call clinician, or a booking against live availability.',
+      'Offer the cancelled slot where one has come free, working your short-notice list before it goes to waste.',
+      'Record what was said against the patient, so reception does not start the morning reconstructing the night.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'Pain calls stop going to voicemail',
+        body: 'Somebody in pain does not leave a message and wait. They ring the next practice, and that practice keeps them. Answering the call is most of the work.',
+      },
+      {
+        label: 'Cancellations get refilled',
+        body: 'A chair that empties at short notice is billed to nobody. Working a short-notice list takes phone time the front desk does not have during clinic hours, and that is desk work rather than clinical work.',
+      },
+      {
+        label: 'Reception stops splitting attention',
+        body: 'The person at the desk is with the patient in front of them instead of the one on hold, which is the complaint patients actually make about practices.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Will an agent ever tell a patient what to do about pain?',
+        a: 'No. Agents collect what your protocol asks and route the call; they do not advise. The boundary is written into the script, enforced in the tooling and visible in the record, because a desk giving clinical guidance is the one outcome a practice cannot accept.',
+      },
+      {
+        q: 'Can you book into our practice management software?',
+        a: 'That is the intention — bookings against your real availability in the system you already use, so a slot cannot be double-booked. What the desk may book and what has to come back to the practice is set by you before it goes live.',
+      },
+      {
+        q: 'What happens with a knocked-out tooth at nine in the evening?',
+        a: 'Whatever your protocol says. The desk does not decide urgency, it recognises the category you have defined and follows the route attached to it — usually your on-call clinician, reached while the caller is still on the line.',
+      },
+      {
+        q: 'Can you work our recall and short-notice lists?',
+        a: 'Yes. Recalls and cancellation filling are phone work with a defined script and a defined list, which makes them well suited to a desk. Reception rarely has an uninterrupted hour to work them, which is why they slip.',
+      },
+      {
+        q: 'How is this different from a general medical answering service?',
+        a: 'Dental protocols are shorter and more specific, the urgent list is mostly pain and trauma, and far more of the work is cancellations and recalls rather than triage. The desks are built separately for that reason.',
+      },
+    ],
+    related: ['answering-service', 'after-hours-answering', 'virtual-receptionist'],
+  },
+  {
+    slug: 'chiropractic',
+    label: 'Chiropractic',
+    metaTitle: 'Chiropractic Answering Service for Busy Clinics',
+    metaDescription:
+      'An answering service for chiropractic clinics: new patient enquiries answered while you adjust, appointments booked against your diary, plan questions logged.',
+    headline: {
+      lead: 'Nobody can answer the phone',
+      accent: 'with their hands on a patient.',
+    },
+    intro:
+      'A chiropractic clinic runs on back-to-back appointments, which means the phone rings when every pair of hands in the building is already occupied. The new patient enquiry that pays for the week arrives during the adjustment that is paying for today.',
+    forWhom:
+      'Chiropractic, osteopathic and physiotherapy clinics running an appointment book, including single-practitioner clinics with no dedicated reception.',
+    triageTitle: 'What the desk does with each call',
+    triageLead: 'New patients and existing plans behave differently, so they are handled differently:',
+    triage: [
+      {
+        label: 'New patient enquiry',
+        body: 'The call worth the most and the one most likely to be missed. Qualified against what you need to know — what hurts, how long, whether they have been before, how they heard of you — and booked into a first appointment rather than promised a callback.',
+      },
+      {
+        label: 'Existing patient',
+        body: 'Rebooking, moving an appointment, cancelling, asking where they are in a plan. Handled against your book, with the plan question captured for you rather than guessed at.',
+      },
+      {
+        label: 'Passed to the clinic',
+        body: 'Anything clinical — whether an adjustment is suitable, what a symptom means, whether to keep an appointment after a flare-up — and anything about insurance decisions. Recorded and routed, never answered from the desk.',
+      },
+    ],
+    flowTitle: 'How the call runs',
+    flow: [
+      'Answer in the clinic name, with your greeting.',
+      'Establish whether the caller is a new or existing patient, because almost everything after that differs.',
+      'For a new enquiry, ask your intake questions and book the first appointment against live availability.',
+      'For an existing patient, find them in your system and handle the booking change there.',
+      'Capture anything clinical or insurance-related as a question for the clinic, with enough detail that somebody can answer it without ringing back for context.',
+      'Work the cancellation list when a slot frees up, so the gap is filled before the day starts.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'New patient calls get answered',
+        body: 'A first-time caller comparing clinics books with whoever picks up and sounds organised. That call arriving during a treatment is the normal case, not the exception.',
+      },
+      {
+        label: 'The book fills itself',
+        body: 'Short-notice gaps are filled by phoning a list, which is exactly the task nobody has time for between patients and exactly what a desk can hold.',
+      },
+      {
+        label: 'You find out what the phone is worth',
+        body: 'Once every call is answered and recorded, the number of enquiries a week stops being a feeling and becomes a figure you can plan against.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can the desk book a new patient straight into our diary?',
+        a: 'Yes, against your real availability, with the intake questions you specify asked first. Booking a new patient on the call is the point — a promised callback converts far worse than an appointment taken while the person is still interested.',
+      },
+      {
+        q: 'Will agents answer questions about treatment?',
+        a: 'No. Anything clinical is captured and routed to the clinic rather than answered. The line between taking a booking and giving health guidance is written into the script and visible in the record of the call.',
+      },
+      {
+        q: 'What about insurance and plan questions?',
+        a: 'They are recorded with enough detail that somebody at the clinic can answer without ringing the patient back for context. Cover decisions and plan balances are yours to confirm, not a desk\u2019s to interpret.',
+      },
+      {
+        q: 'Can you cover only the hours we are in treatment?',
+        a: 'Yes, and that is the usual shape. Many clinics start with overflow only — the desk picks up when the clinic line is busy or unanswered — rather than handing over the phone entirely.',
+      },
+      {
+        q: 'Do you handle cancellations and the waiting list?',
+        a: 'Yes. Taking the cancellation and then working your short-notice list to refill the slot is one task, and it is the one that recovers the revenue a late cancellation would otherwise cost.',
+      },
+    ],
+    related: ['answering-service', 'virtual-receptionist', 'after-hours-answering'],
+  },
+  {
+    slug: 'legal',
+    label: 'Law firms',
+    metaTitle: 'Virtual Receptionist for Law Firms & Solicitors',
+    metaDescription:
+      'A virtual receptionist for law firms: new enquiries qualified against your own criteria, callers never advised, and every intake recorded against the matter.',
+    headline: {
+      lead: 'A qualified case that reaches voicemail',
+      accent: 'is worth exactly nothing.',
+    },
+    intro:
+      'In a law firm the phone is the top of the funnel, and it is answered by whoever is free. That means the enquiry worth taking competes for attention with the one that was never going to qualify, and both are handled by someone billing their time to something else.',
+    forWhom:
+      'Solicitors, law firms and chambers with inbound enquiry volume — personal injury, immigration, family, employment and conveyancing — where intake is done between other work.',
+    triageTitle: 'What the desk may and may not do',
+    triageLead: 'The boundary is the whole design, and it is not flexible:',
+    triage: [
+      {
+        label: 'Collected and routed',
+        body: 'Who is calling, what happened, when it happened, what they want, whether there is a deadline, and how they found you. Recorded against your criteria and routed to the fee earner or the intake queue you name.',
+      },
+      {
+        label: 'Booked',
+        body: 'An initial consultation in the diary where your criteria are met and your rule allows it, so a qualified caller leaves the call with a time rather than a promise that somebody will ring back.',
+      },
+      {
+        label: 'Never advised',
+        body: 'Whether they have a case, what the law says, what they should do, what it is worth, or how long they have. An intake desk may collect and route, never advise. The line is written into the script, enforced in the tooling and visible in the transcript.',
+      },
+    ],
+    flowTitle: 'How an enquiry runs',
+    flow: [
+      'Answer in the firm name, with your greeting.',
+      'Establish the matter type and route it — a conveyancing enquiry and an injury enquiry do not need the same questions.',
+      'Work through your qualification criteria as written, recording the answers rather than judging them.',
+      'Flag anything time-critical — a limitation date, a hearing, a deadline the caller mentions — so it reaches you as an alert rather than a note.',
+      'Book the consultation where your rule allows, or route the enquiry to the named fee earner with everything already captured.',
+      'Record the enquiry and its source against the matter in your system, which is what makes marketing spend attributable later.',
+    ],
+    changesTitle: 'What changes',
+    changes: [
+      {
+        label: 'Intake stops being interruption work',
+        body: 'Qualification done between other tasks is done inconsistently, and the inconsistency is invisible until a good enquiry is lost. A desk working written criteria does it the same way every time.',
+      },
+      {
+        label: 'Out-of-hours enquiries get answered',
+        body: 'People ring about legal problems in the evening, because that is when they stop and think about them. A firm whose phone stops at five is competing only for the callers who ring during the working day.',
+      },
+      {
+        label: 'You can finally attribute the spend',
+        body: 'Recording how each caller found you, at the point of intake, is what turns advertising from an act of faith into a number per matter type.',
+      },
+    ],
+    faq: [
+      {
+        q: 'How do you make sure an agent never gives legal advice?',
+        a: 'The script has no path to it. Agents ask your qualification questions and record the answers; where a caller asks what they should do, they say plainly that they cannot advise and route the enquiry. Every call is recorded, so the boundary is auditable rather than assumed.',
+      },
+      {
+        q: 'What happens if a caller mentions a deadline?',
+        a: 'It is flagged immediately rather than left in a note. Limitation dates, hearings and filing deadlines are the one thing that cannot wait for somebody to read a message in the morning, so they are escalated by the rule you set.',
+      },
+      {
+        q: 'Can you run conflict checks?',
+        a: 'A desk can collect the names and record them for your check, which is the part that takes phone time. The check itself and the decision that follows stay inside the firm — that is a judgement with professional consequences attached.',
+      },
+      {
+        q: 'Can you book consultations straight into a fee earner\u2019s diary?',
+        a: 'Yes, where your rule allows it and the enquiry meets your criteria. Which matter types may be booked directly, and which must be reviewed first, is decided by you and is usually the first thing written down.',
+      },
+      {
+        q: 'Do different practice areas need different scripts?',
+        a: 'Yes, and that is usually the first piece of work. The questions that qualify an injury enquiry are not the ones that qualify a conveyancing instruction, and a single script across both produces intake nobody trusts.',
       },
     ],
     related: ['answering-service', 'after-hours-answering', 'virtual-receptionist'],

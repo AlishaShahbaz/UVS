@@ -18,6 +18,7 @@
 
 import { services, serviceBySlug } from '../content/services/index.js';
 import { operations, operationBySlug } from '../content/operations.js';
+import { pricing, unpublishableRates } from '../content/pricing.js';
 import {
   niches,
   nicheBySlug,
@@ -78,6 +79,24 @@ for (const service of services) {
         fail(`niche "${niche.slug}" reuses a desk note already used by "${first}"`);
       else seenNotes.set(entry.note, niche.slug);
     }
+  }
+}
+
+/* ── Pricing gate ─────────────────────────────────────────────────────────
+   A cost page is the easiest page on a site to get wrong: a number invented
+   to fill the gap gets repeated by assistants and contradicted at the first
+   quote. `pricing.ready` is the operator's switch; this makes flipping it
+   deliberate by failing the build if the rate card behind it is not complete
+   and confirmed. While it is false, nothing numeric renders at all. */
+{
+  const unpublishable = unpublishableRates();
+  for (const rate of unpublishable) {
+    fail(
+      `pricing is marked ready but rate "${rate.key}" has no confirmed value (value: ${rate.value}, unverified: ${rate.unverified === true})`,
+    );
+  }
+  if (!pricing.ready) {
+    console.log(`  pricing: not published — /pricing renders "${pricing.placeholder}", no figure on the page`);
   }
 }
 

@@ -67,7 +67,12 @@ function rateLimited(ip) {
    Mirrors the client-side rules. The client copy exists for fast feedback;
    this one is the one that counts, because the client can be bypassed. */
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const LIMITS = { name: 120, email: 200, company: 200, message: 5000 };
+const LIMITS = { name: 120, email: 200, phone: 40, company: 200, message: 5000 };
+
+/* Deliberately loose: international formats vary too much to validate strictly,
+   and rejecting a real number is worse than accepting an odd one. It only has
+   to look like somebody tried. */
+const PHONE = /^[\d\s()+.-]{6,}$/;
 
 function validate(body) {
   const errors = {};
@@ -75,6 +80,7 @@ function validate(body) {
 
   const name = clean(body.name);
   const email = clean(body.email);
+  const phone = clean(body.phone);
   const org = clean(body.company);
   const message = clean(body.message);
   const half = clean(body.half);
@@ -86,6 +92,9 @@ function validate(body) {
   else if (!EMAIL.test(email)) errors.email = 'That address does not look right.';
   else if (email.length > LIMITS.email) errors.email = 'That address is too long.';
 
+  if (phone && !PHONE.test(phone)) errors.phone = 'That number does not look right.';
+  else if (phone.length > LIMITS.phone) errors.phone = 'That number is too long.';
+
   if (org.length > LIMITS.company) errors.company = 'That company name is too long.';
 
   if (!message) errors.message = 'Tell us what is going wrong, in your own words.';
@@ -94,7 +103,7 @@ function validate(body) {
 
   if (half && !['run', 'build', 'unsure'].includes(half)) errors.half = 'Unrecognised option.';
 
-  return { errors, values: { name, email, company: org, message, half } };
+  return { errors, values: { name, email, phone, company: org, message, half } };
 }
 
 const HALF_LABEL = {
@@ -158,6 +167,7 @@ export async function POST(request) {
   const lines = [
     `Name:    ${values.name}`,
     `Email:   ${values.email}`,
+    values.phone ? `Phone:   ${values.phone}` : null,
     values.company ? `Company: ${values.company}` : null,
     values.half ? `Half:    ${HALF_LABEL[values.half]}` : null,
     '',
@@ -167,6 +177,45 @@ export async function POST(request) {
     `Sent from the enquiry form at ${company.url}/contact`,
     `Received: ${new Date().toISOString()}`,
   ].filter((l) => l !== null);
+
+  /* HTML alongside the plain text. Most enquiries are read on a phone, where a
+     block of monospaced labels is hard to scan — the detail that matters is who
+     called, how to reach them and what they said. Values are escaped because
+     they come from a public form. */
+  const esc = (v) =>
+    String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  const row = (label, value) =>
+    value
+      ? `<tr><td style="padding:6px 16px 6px 0;color:#6b6b6b;font-size:13px;white-space:nowrap;vertical-align:top">${label}</td><td style="padding:6px 0;font-size:15px;color:#1c1c1c">${value}</td></tr>`
+      : '';
+
+  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#f7f6f3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <div style="max-width:560px;margin:0 auto;background:#ffffff;border:1px solid #e4e0d8;border-radius:8px;overflow:hidden">
+    <div style="padding:18px 24px;border-bottom:1px solid #e4e0d8;background:#11213a">
+      <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9fb0c9">New website enquiry</div>
+      <div style="font-size:18px;font-weight:600;color:#ffffff;margin-top:4px">${esc(values.name)}${values.company ? ` · ${esc(values.company)}` : ''}</div>
+    </div>
+    <div style="padding:20px 24px">
+      <table style="border-collapse:collapse;width:100%">
+        ${row('Email', `<a href="mailto:${esc(values.email)}" style="color:#11213a">${esc(values.email)}</a>`)}
+        ${row('Phone', values.phone ? `<a href="tel:${esc(values.phone.replace(/[^\d+]/g, ''))}" style="color:#11213a">${esc(values.phone)}</a>` : '')}
+        ${row('Company', values.company ? esc(values.company) : '')}
+        ${row('Half', values.half ? esc(HALF_LABEL[values.half]) : '')}
+      </table>
+      <div style="margin-top:18px;padding-top:18px;border-top:1px solid #e4e0d8">
+        <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b6b6b;margin-bottom:8px">Message</div>
+        <div style="font-size:15px;line-height:1.6;color:#1c1c1c;white-space:pre-wrap">${esc(values.message)}</div>
+      </div>
+      <div style="margin-top:22px">
+        <a href="mailto:${esc(values.email)}?subject=Re:%20your%20enquiry" style="display:inline-block;background:#11213a;color:#ffffff;text-decoration:none;font-size:14px;padding:10px 18px;border-radius:999px">Reply to ${esc(values.name)}</a>
+      </div>
+    </div>
+    <div style="padding:14px 24px;border-top:1px solid #e4e0d8;color:#8a8a8a;font-size:12px">
+      Sent from the enquiry form at ${company.url}/contact · ${new Date().toUTCString()}
+    </div>
+  </div>
+</body></html>`;
 
   const mailer = transport();
 
@@ -197,6 +246,7 @@ export async function POST(request) {
       replyTo: `${headerSafe(values.name)} <${headerSafe(values.email)}>`,
       subject,
       text: lines.join('\n'),
+      html,
     });
 
     return NextResponse.json({ ok: true, delivered: true });
