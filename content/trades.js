@@ -496,10 +496,10 @@ export const trades = [
   },
   {
     slug: 'medical',
-    label: 'Medical and dental',
+    label: 'Medical',
     metaTitle: 'Medical Office Answering Service for Clinics',
     metaDescription:
-      'An answering service for clinics and dental practices: patient calls answered and booked, urgent ones routed by your protocol, and no clinical advice given.',
+      'A medical office and clinic answering service: patient calls answered and booked, urgent ones routed by your protocol, and no clinical advice given at the desk.',
     headline: {
       lead: 'The one thing a medical desk must never do',
       accent: 'is give an opinion.',
@@ -507,7 +507,7 @@ export const trades = [
     intro:
       'A medical answering service is defined by its boundary rather than its script. Agents take calls, book appointments and follow a practice protocol — and they do not assess symptoms, advise, or decide how serious anything is. Everything else is built around holding that line.',
     forWhom:
-      'Clinics, dental and specialty practices, and telehealth groups running their own front desk, including those with an on-call clinician out of hours.',
+      'GP surgeries, clinics, specialty practices and telehealth groups running their own front desk, including those with an on-call clinician out of hours. Dental practices run a different protocol and have their own desk.',
     triageTitle: 'What the desk does, and what it will not',
     triageLead: 'The split is simple and it is not negotiable:',
     triage: [
@@ -887,6 +887,12 @@ export const trades = [
     slug: 'legal',
     label: 'Law firms',
     metaTitle: 'Virtual Receptionist for Law Firms & Solicitors',
+    alsoSee: [
+      {
+        href: '/australia/legal-receptionist',
+        label: 'legal receptionist for Australian firms',
+      },
+    ],
     metaDescription:
       'A virtual receptionist for law firms: new enquiries qualified against your own criteria, callers never advised, and every intake recorded against the matter.',
     headline: {

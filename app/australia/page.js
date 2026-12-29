@@ -44,9 +44,14 @@ export const metadata = {
 
 const DESKS = [
   {
-    href: '/operations/virtual-receptionist',
+    href: '/australia/virtual-receptionist',
     title: 'Virtual receptionist',
-    body: 'A trained receptionist answering in your company name — greeting, screening, transferring and booking into your calendar.',
+    body: 'A trained receptionist answering in your company name — greeting, screening, transferring and booking into your calendar, on Australian hours.',
+  },
+  {
+    href: '/australia/legal-receptionist',
+    title: 'Legal receptionist',
+    body: 'Intake for Australian law firms: the matter taken properly, conflict details captured, urgent matters escalated, and no advice given at the desk.',
   },
   {
     href: '/operations/answering-service',

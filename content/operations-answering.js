@@ -43,20 +43,21 @@ export const answeringOperations = [
     headline: { lead: 'Every call answered by a person.', accent: 'Not a voicemail box.' },
     summary:
       'A live answering service on your business line — calls answered in your greeting, messages delivered, leads captured, urgent calls escalated on your rules.',
-    metaTitle: 'Small Business Answering Service | Universal Virtual Support',
+    metaTitle: 'Live Answering Service | Universal Virtual Support',
     metaDescription:
-      'Live phone answering for small businesses — every call answered, every message delivered, every lead captured. Staffed desks with a service level you set.',
+      'A live answering service on your business line — every call answered by a person, every message delivered, every lead captured, with a service level you set.',
     keywords: [
-      'answering service for small business',
       'answering service',
       'call answering service',
+      'live answering service',
+      'overflow call handling service',
     ],
 
     intent: {
       primary:
         'An owner whose phone rings while they are already busy, and who loses the caller either way.',
       queries: [
-        'answering service for small business',
+        'what is an answering service',
         'how much does an answering service cost',
         'live phone answering service',
         'call answering service for contractors',
@@ -237,6 +238,15 @@ export const answeringOperations = [
 
     faq: [
       {
+        q: 'What is overflow call handling?',
+        a: 'Your own team answers first, and the desk picks up only the calls they cannot reach — the second and third callers while the first is still on the line, and anything ringing out after a number of rings you set. Nobody hands over their phone; the calls that would have been lost are the only ones that move.',
+      },
+      {
+        q: 'Can we start with overflow only?',
+        a: 'That is the usual way in. Overflow needs no change to how your team works and no decision about handing over the line, so the first month measures something real: how many calls were going unanswered while you assumed they were not.',
+      },
+
+      {
         q: 'How does a small business answering service work?',
         a: 'You forward your line — all calls, overflow only, or outside chosen hours — and give us your greeting and instructions. Agents answer in your business name, take messages, capture lead details, answer approved questions and escalate urgent calls on the rules you set. Everything lands in your CRM.',
       },
@@ -292,6 +302,7 @@ export const answeringOperations = [
       'after hours answering service',
       '24/7 answering service',
       'out of hours call answering',
+      'after hours call center',
     ],
 
     intent: {
@@ -476,6 +487,10 @@ export const answeringOperations = [
       {
         q: 'Can urgent after-hours calls reach me directly?',
         a: 'Yes, and you define what qualifies. The urgency rule and the on-call rota are agreed before the first night of coverage, so the decision is never improvised by whoever answered.',
+      },
+      {
+        q: 'Is this an after-hours call centre?',
+        a: 'In the sense people mean when they search for one, yes — a staffed queue covering the hours your office is shut. We call it a desk rather than a call centre because the team is small, named and briefed on your business, which is the part that decides whether a caller at nine in the evening feels handled or processed.',
       },
       {
         q: 'Is after-hours answering the same as 24/7 answering?',

@@ -231,6 +231,14 @@ export default async function TradePage({ params }) {
           <Link href="/industries/home-services" className="underline underline-offset-4">
             all home services
           </Link>
+          {(trade.alsoSee ?? []).map((item) => (
+            <span key={item.href}>
+              {' · '}
+              <Link href={item.href} className="underline underline-offset-4">
+                {item.label}
+              </Link>
+            </span>
+          ))}
         </p>
       </IntentSection>
 
