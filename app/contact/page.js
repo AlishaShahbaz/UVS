@@ -72,24 +72,6 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <div className="border-paper-edge flex flex-col gap-3 border-t pt-8">
-                <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
-                  Prefer WhatsApp
-                </p>
-                <a
-                  href={`https://wa.me/${company.whatsapp.wa}`}
-                  target="_blank"
-                  rel="noopener"
-                  className="text-micro text-prose decoration-paper-edge w-fit font-medium underline underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
-                >
-                  {company.whatsapp.number}
-                </a>
-                <span className="text-micro text-prose-faint">
-                  The quickest route if you would rather type than write an
-                  email.
-                </span>
-              </div>
-
               <div className="border-paper-edge flex flex-col gap-5 border-t pt-8">
                 <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
                   Prefer email
