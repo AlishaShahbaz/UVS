@@ -20,6 +20,7 @@ import { breadcrumbSchema, faqSchema } from '@/lib/schema';
 import { Container, Eyebrow, Headline, Lead, Prose, Section, Button } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
 import { HeroField } from '@/components/bento/hero-field';
+import { MissedCallCalculator } from '@/components/sections/missed-call-calculator';
 
 export const metadata = {
   title: { absolute: 'Answering Service Cost — What Moves the Price | UVS' },
@@ -187,6 +188,14 @@ export default function PricingPage() {
             </div>
           ))}
         </dl>
+      </IntentSection>
+
+      <IntentSection
+        intent="evaluate"
+        headline={{ lead: 'Work out what', accent: 'the missed calls are worth.' }}
+        lead="A rate only means something next to the thing it replaces. Put in your own figures and see what the calls you are already losing add up to."
+      >
+        <MissedCallCalculator />
       </IntentSection>
 
       <IntentSection

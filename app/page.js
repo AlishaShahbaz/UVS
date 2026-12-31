@@ -31,6 +31,7 @@ import { IntentSection } from '@/components/sections/intent-section';
 import { HandoffFigure } from '@/components/sections/handoff-figure';
 import { HeroField } from '@/components/bento/hero-field';
 import { CompliancePosture } from '@/components/sections/compliance-posture';
+import { WhatYouGet } from '@/components/sections/what-you-get';
 import { areaServed, organizationSchema } from '@/lib/schema';
 import { spell } from '@/lib/words';
 
@@ -512,6 +513,20 @@ export default function HomePage() {
              about a staffed desk, and before Build because it qualifies the
              desks rather than the systems. ─────────────────────────────── */}
       <CompliancePosture />
+
+      {/* ── EVALUATE — the deliverable itself. Everything above this point
+             describes the desks; a buyer comparing providers cannot see any
+             of it, so they fall back on price. These three artefacts are what
+             actually arrives. ─────────────────────────────────────────────── */}
+      <IntentSection
+        intent="evaluate"
+        eyebrowOverride="What arrives"
+        headline={{ lead: 'What a desk sends you,', accent: 'not what we say about it.' }}
+        lead="Three things every client gets: the message as it lands, the morning report, and the rule they wrote. Sample data — a company and a caller that do not exist — but the shape is the real one."
+        containerSize="wide"
+      >
+        <WhatYouGet />
+      </IntentSection>
 
       {/* ── EVALUATE — Build. Second, and framed as what makes the desk
              cheaper to run rather than as a separate product line. ───────── */}
