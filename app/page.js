@@ -73,12 +73,10 @@ export default function HomePage() {
         '@type': 'QuantitativeValue',
         minValue: 500,
       },
-      contactPoint: {
-        '@type': 'ContactPoint',
-        contactType: 'customer service',
-        email: company.email,
-        availableLanguage: 'English',
-      },
+      /* contactPoint is deliberately NOT redefined here. It used to be, which
+         meant the homepage silently dropped whatever the shared Organization
+         carried — including the WhatsApp line. The spread above is the one
+         definition; see lib/schema.js. */
       knowsAbout: niches.map((n) => n.label),
       makesOffer: services.map((s) => ({
         '@type': 'Offer',

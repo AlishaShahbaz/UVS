@@ -19,6 +19,14 @@ export const company = {
   url: 'https://www.universalvirtualsupport.com',
   email: 'admin@universalvirtualsupport.com',
 
+  /* WhatsApp. `number` is what a human reads; `wa` is the digits-only form
+     wa.me requires — no plus, no spaces. Both are derived from the same
+     operator-confirmed number, and nothing else on the site hard-codes it. */
+  whatsapp: {
+    number: '+971 56 704 2669',
+    wa: '971567042669',
+  },
+
   /* Two routes, because they reach different people and a single inbox turns a
      partnership conversation into a support ticket. `email` above stays the
      general address and the default for the enquiry form. */

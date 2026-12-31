@@ -17,6 +17,7 @@
 import { Inter_Tight, Instrument_Serif, JetBrains_Mono } from 'next/font/google';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
+import { WhatsAppButton } from '@/components/layout/whatsapp-button';
 import { company } from '@/content/company';
 import { GoogleAnalytics } from '@/components/analytics/google-analytics';
 import './globals.css';
@@ -96,6 +97,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <WhatsAppButton />
         <GoogleAnalytics />
       </body>
     </html>
