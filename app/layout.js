@@ -59,7 +59,14 @@ export const metadata = {
     url: company.url,
   },
   twitter: { card: 'summary_large_image' },
-  verification: { google: 'AW_K9P9gms67VELL4SZ4qkriFV7pZpp95Bxf5fJstlE' },
+  /* Site verification. Google has a named field; Bing does not, so its tag
+     goes through `other`, which Next renders as a plain meta tag. Both are
+     public strings by design — they prove control of the site to the engine
+     and carry nothing else. */
+  verification: {
+    google: 'AW_K9P9gms67VELL4SZ4qkriFV7pZpp95Bxf5fJstlE',
+    other: { 'msvalidate.01': 'D681C743EC4C9E3D597B74B70353EC5F' },
+  },
   robots: {
     index: true,
     follow: true,
