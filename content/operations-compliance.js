@@ -136,7 +136,7 @@ export const complianceOperations = [
     },
 
     mechanism: {
-      headline: 'Where a case stops, and who it stops for.',
+      headline: 'Where does a case stop, and who does it stop for?',
       body: 'Three exits rather than two. Most queues have pass and fail, which forces every ambiguous case into one of them; the third exit is what keeps both the SLA and the standard intact.',
       module: 'kyc-path',
       nodes: ['Submitted', 'Auto-checks', 'Reviewer', 'Decision', 'Recorded'],
@@ -370,7 +370,7 @@ export const complianceOperations = [
     },
 
     mechanism: {
-      headline: 'Triage first, or the queue wins.',
+      headline: 'Why does triage come first?',
       body: 'Treating every alert with equal depth is what turns a monitoring system into a backlog. Separation happens on arrival, before anyone is waiting.',
       module: 'alert-path',
       nodes: ['Alert', 'Triage', 'Investigate', 'Disposition', 'Escalate or close'],

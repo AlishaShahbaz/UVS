@@ -137,7 +137,7 @@ export const dispatchOperations = [
     },
 
     mechanism: {
-      headline: 'From the booking to the closed-out trip.',
+      headline: 'How does a booking become a closed-out trip?',
       body: 'The desk owns the whole job, not just the phone call, which is why the pickup still happens when the plan changes.',
       module: 'dispatch-chain',
       nodes: ['Book', 'Assign', 'Track', 'Pickup', 'Close out'],
@@ -364,7 +364,7 @@ export const dispatchOperations = [
     },
 
     mechanism: {
-      headline: 'How a job moves across the board.',
+      headline: 'How does a job move across the board?',
       body: 'The controller decision is made on arrival, so a burst of bookings is allocated rather than stacked.',
       module: 'dispatch-board',
       nodes: ['Booking', 'Allocate', 'Track', 'Drop-off', 'Report'],

@@ -154,7 +154,7 @@ export const answeringOperations = [
     },
 
     mechanism: {
-      headline: 'What happens between the ring and the record.',
+      headline: 'What happens between the ring and the record?',
       body: 'The routing decision is made on arrival, which is why the answer rate holds when volume spikes.',
       module: 'answer-path',
       nodes: ['Ring', 'Answer', 'Qualify', 'Act', 'Write back'],
@@ -397,7 +397,7 @@ export const answeringOperations = [
     },
 
     mechanism: {
-      headline: 'What happens at 2am, and who finds out when.',
+      headline: 'What happens at 2am, and who finds out when?',
       body: 'The whole design is the escalation rule. Without one, out-of-hours answering is either useless or it wakes you every night.',
       module: 'after-hours-path',
       nodes: ['Ring', 'Answer', 'Triage', 'Urgent or hold', 'Morning report'],
@@ -638,7 +638,7 @@ export const answeringOperations = [
     },
 
     mechanism: {
-      headline: 'The eight seconds that decide the call.',
+      headline: 'Which eight seconds decide the call?',
       body: 'Everything a front desk does well happens before the caller has finished their first sentence: recognised, greeted correctly, and routed to the right place.',
       module: 'reception-path',
       nodes: ['Ring', 'Greet', 'Screen', 'Handle or book', 'Log'],

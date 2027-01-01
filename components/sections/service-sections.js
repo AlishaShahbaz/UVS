@@ -155,7 +155,7 @@ export function MechanismSection({ mechanism }) {
 
 export function OutcomesSection({
   outcomes,
-  headline = { lead: 'What is different', accent: 'afterwards.' },
+  headline = { lead: 'What is different', accent: 'afterwards?' },
 }) {
   return (
     <IntentSection intent="justify" headline={headline}>
@@ -262,7 +262,7 @@ export function StaffingSection({ staffing }) {
 
 export function FaqSection({
   faq,
-  headline = { lead: 'The questions', accent: 'people actually ask.' },
+  headline = { lead: 'What do people', accent: 'actually ask?' },
 }) {
   return (
     <IntentSection intent="object" headline={headline} containerSize="default">

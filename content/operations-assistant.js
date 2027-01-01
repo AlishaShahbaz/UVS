@@ -145,7 +145,7 @@ export const assistantOperations = [
     },
 
     mechanism: {
-      headline: 'How a task becomes something the desk can run.',
+      headline: 'How does a task become something the desk can run?',
       body: 'The first time is slow because it is being documented. Every time after that is the point.',
       module: 'delegation-path',
       nodes: ['Hand over', 'Document', 'Run', 'Review', 'Refine'],

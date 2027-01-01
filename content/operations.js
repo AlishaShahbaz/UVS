@@ -139,7 +139,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'What happens in the first thirty seconds.',
+      headline: 'What happens in the first thirty seconds?',
       body: 'The routing decision is made before anyone is waiting, which is why the response window holds when volume spikes.',
       module: 'queue-router',
       nodes: ['Message', 'Classify', 'Resolve or route', 'Respond', 'Log'],
@@ -374,7 +374,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'From ring to record.',
+      headline: 'What happens between the ring and the record?',
       body: 'The path is the same at three in the afternoon and three in the morning, which is the point.',
       module: 'call-path',
       nodes: ['Ring', 'Answer', 'Qualify', 'Act', 'Write back'],
@@ -609,7 +609,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'What happens to a thread in the first five minutes.',
+      headline: 'What happens to a thread in the first five minutes?',
       body: 'Ageing is prevented at intake. Once a thread has been sitting for a day, no amount of process rescues it.',
       module: 'triage-flow',
       nodes: ['Arrives', 'Classify', 'Draft', 'Review & send', 'Close or escalate'],
@@ -824,7 +824,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'Where an order can go wrong, and where it gets stopped.',
+      headline: 'Where can an order go wrong, and where is it stopped?',
       body: 'The exception path is the design. An order-taking system judged on speed alone will commit the ones it should have questioned.',
       module: 'order-path',
       nodes: ['Capture', 'Validate', 'Price', 'Commit', 'Confirm'],
@@ -1045,7 +1045,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'The sequence that does not get skipped.',
+      headline: 'Which sequence does not get skipped?',
       body: 'Most pipeline loss happens between stages, not inside them. The desk exists to make the between-stage work automatic.',
       module: 'pipeline-sequence',
       nodes: ['Source', 'Qualify', 'Book', 'Confirm', 'Follow up'],
@@ -1286,7 +1286,7 @@ const baseOperations = [
     },
 
     mechanism: {
-      headline: 'Where the threshold sits, and who moves it.',
+      headline: 'Where does the threshold sit, and who moves it?',
       body: 'The threshold is a business decision about the cost of an error versus the cost of a review. It is yours, it is visible, and it moves on evidence.',
       module: 'threshold-split',
       nodes: [
