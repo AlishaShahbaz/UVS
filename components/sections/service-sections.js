@@ -347,14 +347,31 @@ export function HandoffSection({ handoff, target }) {
  * It lives in the shared CTA so every service and operations page carries it
  * and no page can quietly lose it in a rewrite.
  */
+/* Every page on the site needs three links pointing at it. A crawl on
+   2 Jan 2027 found three that had only two: both blog posts and the new
+   Australian receptionist page. They are listed here rather than left to
+   chance, because this block renders on every service and operations page,
+   which are the pages with the best positions to pass on. */
 const MORE_TO_READ = [
   { href: '/pricing', label: 'What it costs' },
   { href: '/faq', label: 'Common questions' },
   { href: '/blog', label: 'Guides and write-ups' },
+  {
+    href: '/blog/back-office-outsourcing',
+    label: 'What back office outsourcing actually covers',
+  },
+  {
+    href: '/blog/customer-support-outsourcing',
+    label: 'Outsourcing customer support without losing the thread',
+  },
   { href: '/operations', label: 'All desks' },
   { href: '/services', label: 'All systems' },
   { href: '/technologies', label: 'Technologies we use' },
   { href: '/australia', label: 'For Australian businesses' },
+  {
+    href: '/australia/virtual-receptionist',
+    label: 'Virtual receptionist in Australia',
+  },
 ];
 
 export function CtaSection({

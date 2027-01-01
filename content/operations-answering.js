@@ -730,7 +730,7 @@ export const answeringOperations = [
         a: 'Yes, against live availability, respecting the capacity rules that matter in your business. A booking that cannot be honoured is worse than a missed call, so those rules are modelled explicitly during integration.',
       },
       {
-        q: 'What is the difference between a virtual receptionist and an answering service?',
+        q: 'When does a business outgrow an answering service and need a receptionist?',
         a: 'A receptionist is about the experience: a consistent front-desk greeting, screening and scheduling during business hours. An answering service is about coverage: making sure no call is missed, including overflow and out of hours. Many businesses run both, and they are separate desks here for that reason.',
       },
       {

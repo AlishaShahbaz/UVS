@@ -94,20 +94,22 @@ export function WhatYouGet() {
 
         <dl className="rounded-tile bg-paper-sunk m-0 flex flex-col gap-px overflow-hidden">
           {SAMPLE_REPORT.map((row) => (
+            /* A <div> inside a <dl> may hold only <dt>/<dd>. An earlier version
+               put the count in a <span> beside an inner <div>, which broke the
+               definition list and, with it, Lighthouse's accessibility-tree
+               audit. The count now lives in the <dd> where it belongs, so it is
+               also read out instead of being hidden from screen readers. */
             <div
               key={row.label}
               className="bg-paper-sunk flex items-baseline justify-between gap-4 px-5 py-4"
             >
-              <div className="flex flex-col gap-1">
-                <dt className="m-0 text-sm font-medium">{row.label}</dt>
-                <dd className="text-micro text-prose-faint m-0">{row.note}</dd>
-              </div>
-              <span
-                aria-hidden
-                className="text-h3 shrink-0 font-mono leading-none tracking-tight"
-              >
+              <dt className="m-0 flex flex-col gap-1">
+                <span className="text-sm font-medium">{row.label}</span>
+                <span className="text-micro text-prose-faint">{row.note}</span>
+              </dt>
+              <dd className="text-h3 m-0 shrink-0 font-mono leading-none tracking-tight">
                 {row.value}
-              </span>
+              </dd>
             </div>
           ))}
         </dl>
