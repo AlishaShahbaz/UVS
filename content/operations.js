@@ -129,7 +129,7 @@ const baseOperations = [
         },
         {
           title: 'Escalation by rule',
-          body: 'Handoff happens on conditions you set — topic, order value, an explicit request — not on a model scoring its own confidence.',
+          body: 'Handoff happens on conditions you set: topic, order value, an explicit request — not on a model scoring its own confidence.',
         },
         {
           title: 'A service level that is reported',
@@ -913,7 +913,7 @@ const baseOperations = [
       },
       {
         q: 'What happens with an unusual or custom order?',
-        a: 'It stops and reaches a person — yours or ours, depending on the rule. Guessing on a custom order is how the wrong thing gets manufactured.',
+        a: 'It stops and reaches a person: yours or ours, depending on the rule. Guessing on a custom order is how the wrong thing gets manufactured.',
       },
       {
         q: 'How is accuracy measured?',
@@ -1401,7 +1401,7 @@ const baseOperations = [
       },
       {
         q: 'Can you work in our systems?',
-        a: 'Yes — writing into your ERP, TMS or database directly. Where the interface is a file drop or a legacy endpoint, we work with that rather than requiring you to modernise first.',
+        a: 'Yes: writing into your ERP, TMS or database directly. Where the interface is a file drop or a legacy endpoint, we work with that rather than requiring you to modernise first.',
       },
       {
         q: 'What happens to documents that fail extraction?',
