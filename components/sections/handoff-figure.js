@@ -156,7 +156,10 @@ function Lane({
         <span
           className={cn(
             'text-eyebrow font-mono tracking-[0.16em] uppercase',
-            emphasised ? 'text-prose' : 'text-prose-faint',
+            // The panel behind this figure is bg-paper-sunk/50, which is darker
+            // than paper-sunk itself, so prose-faint lands at 4.09:1 here and was
+            // what Lighthouse flagged. prose-soft clears AA on both grounds.
+            emphasised ? 'text-prose' : 'text-prose-soft',
           )}
         >
           {label}
@@ -194,7 +197,7 @@ function Lane({
             <span
               className={cn(
                 'pr-3 text-[10px] leading-tight tracking-[0.1em] uppercase',
-                emphasised ? 'text-prose-soft font-mono' : 'text-prose-faint font-mono',
+                emphasised ? 'text-prose font-mono' : 'text-prose-soft font-mono',
               )}
             >
               {stage}

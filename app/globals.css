@@ -29,14 +29,22 @@
   /* --- Text ------------------------------------------------------------ */
   /* Ratios below are measured by scripts/verify-contrast.mjs, not estimated.
      `prose-faint` was #6f757f and measured 4.45:1 — the gate caught it, which
-     is the entire argument for having the gate. */
+     is the entire argument for having the gate.
+
+     Every text token now clears 4.5:1 against EVERY surface in its register,
+     edge included, not just the base one. The faint pair was tuned to the edge
+     surface on 2 Jan 2027 after Lighthouse failed prose-faint at 4.09:1 inside
+     a translucent panel while the gate, which only knew `paper`, reported a
+     pass. Tuning to the darkest ground means no component can reintroduce it
+     by choosing an unusual background. The three tiers stay distinct:
+     prose 15.68:1, prose-soft 7.41:1, prose-faint 5.54:1 on paper. */
   --color-prose: #16181c; /* body on paper — 15.68:1 */
   --color-prose-soft: #4e535c; /* secondary on paper — 7.42:1 */
-  --color-prose-faint: #686e78; /* tertiary — 4.92:1 on paper, 4.54:1 on paper-sunk */
+  --color-prose-faint: #606670; /* tertiary — 5.54:1 paper, 5.12:1 sunk, 4.51:1 edge */
 
   --color-prose-inv: #f4f4f2; /* body on ink — 17.31:1 */
   --color-prose-inv-soft: #a9aeb6; /* secondary on ink — 8.34:1 */
-  --color-prose-inv-faint: #7d838c; /* tertiary on ink — 5.15:1 */
+  --color-prose-inv-faint: #888e97; /* tertiary — 5.97:1 ink, 5.49:1 lift, 4.54:1 edge */
 
   /* --- Type ------------------------------------------------------------ */
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;

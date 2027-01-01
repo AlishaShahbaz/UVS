@@ -28,6 +28,7 @@ import {
   TextLink,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HandoffFigure } from '@/components/sections/handoff-figure';
 import { HeroField } from '@/components/bento/hero-field';
 import { CompliancePosture } from '@/components/sections/compliance-posture';
@@ -656,6 +657,10 @@ export default function HomePage() {
           </div>
         </Container>
       </Section>
+
+      <Container>
+        <ReviewedOn className="pb-16" />
+      </Container>
     </div>
   );
 }

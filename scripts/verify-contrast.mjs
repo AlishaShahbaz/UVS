@@ -42,6 +42,15 @@ function luminance(hex) {
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 }
 
+/** Composite `fg` over `bg` at the given alpha, the way a browser paints
+ *  bg-<token>/<n>. Returns a solid hex so the ratio helpers can use it. */
+function mix(fg, bg, alpha) {
+  const a = hexToRgb(fg);
+  const b = hexToRgb(bg);
+  const out = a.map((v, i) => Math.round(v * alpha + b[i] * (1 - alpha)));
+  return '#' + out.map((v) => v.toString(16).padStart(2, '0')).join('');
+}
+
 function ratio(a, b) {
   const [l1, l2] = [luminance(a), luminance(b)].sort((x, y) => y - x);
   return (l1 + 0.05) / (l2 + 0.05);
@@ -112,6 +121,13 @@ if (drift.length) {
 const PAPER_SUNK = token('--color-paper-sunk');
 const INK_LIFT = token('--color-ink-lift');
 
+/* paper-edge is a hairline token, but it also ends up behind text wherever a
+   translucent panel composites over it, which is how Lighthouse found a
+   prose-faint failure this gate was reporting as a pass. Checking the darkest
+   surface in the register makes the gate a floor rather than a sample. */
+const PAPER_EDGE = token('--color-paper-edge');
+const INK_EDGE = token('--color-ink-edge');
+
 const TEXT_CHECKS = [
   ['prose on paper', token('--color-prose'), PAPER, 4.5],
   ['prose on paper-sunk', token('--color-prose'), PAPER_SUNK, 4.5],
@@ -119,12 +135,16 @@ const TEXT_CHECKS = [
   ['prose-soft on paper-sunk', token('--color-prose-soft'), PAPER_SUNK, 4.5],
   ['prose-faint on paper', token('--color-prose-faint'), PAPER, 4.5],
   ['prose-faint on paper-sunk', token('--color-prose-faint'), PAPER_SUNK, 4.5],
+  ['prose-faint on paper-edge', token('--color-prose-faint'), PAPER_EDGE, 4.5],
+  ['prose-soft on paper-edge', token('--color-prose-soft'), PAPER_EDGE, 4.5],
   ['prose-inv on ink', token('--color-prose-inv'), INK, 4.5],
   ['prose-inv on ink-lift', token('--color-prose-inv'), INK_LIFT, 4.5],
   ['prose-inv-soft on ink', token('--color-prose-inv-soft'), INK, 4.5],
   ['prose-inv-soft on ink-lift', token('--color-prose-inv-soft'), INK_LIFT, 4.5],
   ['prose-inv-faint on ink', token('--color-prose-inv-faint'), INK, 4.5],
   ['prose-inv-faint on ink-lift', token('--color-prose-inv-faint'), INK_LIFT, 4.5],
+  ['prose-inv-faint on ink-edge', token('--color-prose-inv-faint'), INK_EDGE, 4.5],
+  ['prose-inv-soft on ink-edge', token('--color-prose-inv-soft'), INK_EDGE, 4.5],
 ];
 
 const failures = [];

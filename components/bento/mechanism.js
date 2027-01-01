@@ -107,7 +107,7 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                     <span
                       className={cn(
                         'font-mono text-[9px] leading-none font-semibold',
-                        lit ? 'text-paper' : 'text-prose-faint',
+                        lit ? 'text-paper' : 'text-prose-soft',
                       )}
                     >
                       {i + 1}
@@ -120,7 +120,7 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                   <p
                     className={cn(
                       'text-eyebrow font-mono tracking-[0.12em] uppercase transition-colors duration-500',
-                      lit ? 'text-prose' : 'text-prose-faint',
+                      lit ? 'text-prose' : 'text-prose-soft',
                     )}
                   >
                     {node}
@@ -133,7 +133,7 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                         aria-hidden
                         className="border-paper-edge mt-1.5 block h-4 w-3 shrink-0 rounded-bl-sm border-b border-l border-dashed"
                       />
-                      <span className="border-paper-edge text-prose-faint inline-flex items-center rounded-full border border-dashed px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] uppercase">
+                      <span className="border-paper-edge text-prose-soft inline-flex items-center rounded-full border border-dashed px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] uppercase">
                         {branchLabel}
                       </span>
                     </div>
