@@ -176,7 +176,10 @@ export function MissedCallCalculator() {
       </div>
 
       {/* Result */}
-      <div className="bg-ink text-prose-inv flex flex-col justify-between gap-8 p-7 sm:p-9">
+      <div
+        data-register="ink"
+        className="bg-ink text-prose-inv flex flex-col justify-between gap-8 p-7 sm:p-9"
+      >
         <div className="flex flex-col gap-6" role="status" aria-live="polite">
           <p className="text-eyebrow text-prose-inv-soft font-mono tracking-[0.16em] uppercase">
             Those calls were worth

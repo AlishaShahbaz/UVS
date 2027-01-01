@@ -357,6 +357,7 @@ export default async function IndustryPage({ params }) {
                   <li
                     key={operation.slug}
                     data-accent={operation.accent}
+                    data-register="ink"
                     className="bg-ink"
                   >
                     <Link

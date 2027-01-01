@@ -259,6 +259,7 @@ export default function HomePage() {
                 <Link
                   key={half.id}
                   href={half.href}
+                  data-register="ink"
                   className="group bg-ink hover:bg-ink-lift flex flex-col gap-2 p-6 transition-colors"
                 >
                   <span className="text-eyebrow flex items-center gap-3 font-mono tracking-[0.16em] text-[var(--accent)] uppercase">
@@ -475,7 +476,12 @@ export default function HomePage() {
 
           <ul className="rounded-panel border-paper-edge bg-paper-edge mt-12 grid gap-px overflow-hidden border md:mt-16 md:grid-cols-2 lg:grid-cols-3">
             {operations.map((operation) => (
-              <li key={operation.slug} data-accent={operation.accent} className="bg-ink">
+              <li
+                key={operation.slug}
+                data-accent={operation.accent}
+                data-register="ink"
+                className="bg-ink"
+              >
                 <Link
                   href={`/operations/${operation.slug}`}
                   className="group hover:bg-ink-lift flex h-full flex-col gap-3 p-7 transition-colors"
