@@ -24,7 +24,13 @@ const css = readFileSync(join(root, 'app', 'globals.css'), 'utf8');
 
 function hexToRgb(hex) {
   const h = hex.replace('#', '').trim();
-  const full = h.length === 3 ? h.split('').map((c) => c + c).join('') : h;
+  const full =
+    h.length === 3
+      ? h
+          .split('')
+          .map((c) => c + c)
+          .join('')
+      : h;
   return [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16));
 }
 
@@ -98,13 +104,27 @@ if (drift.length) {
 
 /* ── Text tokens on their grounds ─────────────────────────────────────── */
 
+/* Every text token against every ground it can actually land on, not just
+   the base one. Checking prose-* against `paper` alone reported a pass for
+   two months while Lighthouse failed the same tokens on `paper-sunk`: recessed
+   panels and table stripes are darker, so the ratio there is always the lower
+   of the two, and it is the one that decides. */
+const PAPER_SUNK = token('--color-paper-sunk');
+const INK_LIFT = token('--color-ink-lift');
+
 const TEXT_CHECKS = [
   ['prose on paper', token('--color-prose'), PAPER, 4.5],
+  ['prose on paper-sunk', token('--color-prose'), PAPER_SUNK, 4.5],
   ['prose-soft on paper', token('--color-prose-soft'), PAPER, 4.5],
+  ['prose-soft on paper-sunk', token('--color-prose-soft'), PAPER_SUNK, 4.5],
   ['prose-faint on paper', token('--color-prose-faint'), PAPER, 4.5],
+  ['prose-faint on paper-sunk', token('--color-prose-faint'), PAPER_SUNK, 4.5],
   ['prose-inv on ink', token('--color-prose-inv'), INK, 4.5],
+  ['prose-inv on ink-lift', token('--color-prose-inv'), INK_LIFT, 4.5],
   ['prose-inv-soft on ink', token('--color-prose-inv-soft'), INK, 4.5],
+  ['prose-inv-soft on ink-lift', token('--color-prose-inv-soft'), INK_LIFT, 4.5],
   ['prose-inv-faint on ink', token('--color-prose-inv-faint'), INK, 4.5],
+  ['prose-inv-faint on ink-lift', token('--color-prose-inv-faint'), INK_LIFT, 4.5],
 ];
 
 const failures = [];
@@ -121,8 +141,10 @@ for (const { name, accent, lift } of accents) {
   const onInk = ratio(lift, INK);
   rows.push([`accent "${name}" on paper`, onPaper, 4.5]);
   rows.push([`accent "${name}" on ink`, onInk, 4.5]);
-  if (onPaper < 4.5) failures.push(`accent "${name}" on paper is ${onPaper.toFixed(2)}:1, needs 4.5:1`);
-  if (onInk < 4.5) failures.push(`accent "${name}" on ink is ${onInk.toFixed(2)}:1, needs 4.5:1`);
+  if (onPaper < 4.5)
+    failures.push(`accent "${name}" on paper is ${onPaper.toFixed(2)}:1, needs 4.5:1`);
+  if (onInk < 4.5)
+    failures.push(`accent "${name}" on ink is ${onInk.toFixed(2)}:1, needs 4.5:1`);
 
   /* Accent buttons paint paper-coloured text on an accent fill. */
   const buttonPaper = ratio(PAPER, accent);
@@ -152,9 +174,13 @@ for (const { name, accent, lift } of accents) {
   const onInk = ratio(token('--color-prose-inv'), lift);
   arcRows.push([`${name} · paper`, onPaper], [`${name} · ink`, onInk]);
   if (onPaper < ARC_FLOOR)
-    failures.push(`mark arcs for "${name}" on paper separate by only ${onPaper.toFixed(2)}:1, needs ${ARC_FLOOR}:1`);
+    failures.push(
+      `mark arcs for "${name}" on paper separate by only ${onPaper.toFixed(2)}:1, needs ${ARC_FLOOR}:1`,
+    );
   if (onInk < ARC_FLOOR)
-    failures.push(`mark arcs for "${name}" on ink separate by only ${onInk.toFixed(2)}:1, needs ${ARC_FLOOR}:1`);
+    failures.push(
+      `mark arcs for "${name}" on ink separate by only ${onInk.toFixed(2)}:1, needs ${ARC_FLOOR}:1`,
+    );
 }
 
 const worstArc = arcRows.reduce((a, b) => (a[1] < b[1] ? a : b));

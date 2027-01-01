@@ -32,7 +32,7 @@
      is the entire argument for having the gate. */
   --color-prose: #16181c; /* body on paper — 15.68:1 */
   --color-prose-soft: #4e535c; /* secondary on paper — 7.42:1 */
-  --color-prose-faint: #6b717b; /* tertiary on paper — 4.71:1 */
+  --color-prose-faint: #686e78; /* tertiary — 4.92:1 on paper, 4.54:1 on paper-sunk */
 
   --color-prose-inv: #f4f4f2; /* body on ink — 17.31:1 */
   --color-prose-inv-soft: #a9aeb6; /* secondary on ink — 8.34:1 */
