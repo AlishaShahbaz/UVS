@@ -17,8 +17,17 @@ import Link from 'next/link';
 import { company } from '@/content/company';
 import { pricing } from '@/content/pricing';
 import { breadcrumbSchema, faqSchema } from '@/lib/schema';
-import { Container, Eyebrow, Headline, Lead, Prose, Section, Button } from '@/design-system';
+import {
+  Container,
+  Eyebrow,
+  Headline,
+  Lead,
+  Prose,
+  Section,
+  Button,
+} from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 import { MissedCallCalculator } from '@/components/sections/missed-call-calculator';
 
@@ -131,7 +140,7 @@ export default function PricingPage() {
 
       <IntentSection
         intent="orient"
-        headline={{ lead: 'The four ways', accent: 'answering services charge.' }}
+        headline={{ lead: 'How do answering services', accent: 'charge?' }}
         lead="Compare the model before the rate. A number quoted in a different model is not a comparison, and this is where most of the confusion in this market lives."
       >
         <div className="rounded-tile border-paper-edge overflow-hidden border">
@@ -161,11 +170,16 @@ export default function PricingPage() {
             </thead>
             <tbody>
               {MODELS.map((row) => (
-                <tr key={row.model} className="border-paper-edge border-b align-top last:border-0">
+                <tr
+                  key={row.model}
+                  className="border-paper-edge border-b align-top last:border-0"
+                >
                   <th scope="row" className="text-h4 w-[18%] px-5 py-4 font-medium">
                     {row.model}
                   </th>
-                  <td className="text-prose-soft w-[34%] px-5 py-4 leading-relaxed">{row.how}</td>
+                  <td className="text-prose-soft w-[34%] px-5 py-4 leading-relaxed">
+                    {row.how}
+                  </td>
                   <td className="text-prose-soft px-5 py-4 leading-relaxed">{row.watch}</td>
                 </tr>
               ))}
@@ -176,7 +190,7 @@ export default function PricingPage() {
 
       <IntentSection
         intent="evaluate"
-        headline={{ lead: 'Six things', accent: 'that move the number.' }}
+        headline={{ lead: 'What moves', accent: 'the number?' }}
         lead="These are the same whoever you buy from, so they are also the questions to ask a provider who has quoted you something."
         register="sunk"
       >
@@ -192,7 +206,7 @@ export default function PricingPage() {
 
       <IntentSection
         intent="evaluate"
-        headline={{ lead: 'Work out what', accent: 'the missed calls are worth.' }}
+        headline={{ lead: 'What are the calls', accent: 'you miss actually worth?' }}
         lead="A rate only means something next to the thing it replaces. Put in your own figures and see what the calls you are already losing add up to."
       >
         <MissedCallCalculator />
@@ -200,7 +214,7 @@ export default function PricingPage() {
 
       <IntentSection
         intent="understand"
-        headline={{ lead: 'What we charge', accent: '' }}
+        headline={{ lead: 'What do we charge?', accent: '' }}
       >
         <Prose>
           {pricing.ready ? (
@@ -219,38 +233,37 @@ export default function PricingPage() {
             <>
               <p>
                 <strong>{pricing.placeholder}</strong> — and you will notice nobody else in
-              this market publishes a headline rate either. That is not
-                evasion. It is that all six factors above change the answer, so a single
-                number on a page is either the cheapest possible shape of the service or
-                a figure that moves the moment anybody looks at your actual hours.
+                this market publishes a headline rate either. That is not evasion. It is
+                that all six factors above change the answer, so a single number on a page
+                is either the cheapest possible shape of the service or a figure that moves
+                the moment anybody looks at your actual hours.
               </p>
               <p>
                 There is one number worth knowing before you compare any quote, and it is
                 already running: every call that rings out is a job that went to whoever
-                answered instead. Covered around the clock if you need it, that number
-                goes to nearly nothing — and against most quotes in this market, the calls
+                answered instead. Covered around the clock if you need it, that number goes
+                to nearly nothing — and against most quotes in this market, the calls
                 recovered in the first month are the argument, not the rate.
               </p>
               <p>
-                So send a week of real call data — how many arrived, when, and how many
-                went unanswered — and you get a coverage model with a rate attached to it,
-                built on your numbers rather than an estimate of them.
+                So send a week of real call data — how many arrived, when, and how many went
+                unanswered — and you get a coverage model with a rate attached to it, built
+                on your numbers rather than an estimate of them.
               </p>
             </>
           )}
           <p>
-            If you are comparing quotes, the useful question is not whose rate is lower.
-            It is which model each one is quoting in, what happens to the price out of
-            hours, and whether the agent is allowed to do the thing you actually need
-            doing — booking, triaging or calling a contractor — or only to take a message
-            about it.
+            If you are comparing quotes, the useful question is not whose rate is lower. It
+            is which model each one is quoting in, what happens to the price out of hours,
+            and whether the agent is allowed to do the thing you actually need doing —
+            booking, triaging or calling a contractor — or only to take a message about it.
           </p>
         </Prose>
       </IntentSection>
 
       <IntentSection
         intent="object"
-        headline={{ lead: 'Questions', accent: 'about cost.' }}
+        headline={{ lead: 'What do people ask', accent: 'about cost?' }}
       >
         <dl className="flex flex-col gap-10">
           {FAQ.map((item) => (
@@ -277,11 +290,17 @@ export default function PricingPage() {
         </div>
         <p className="text-micro text-prose-faint mt-6">
           Costing a specific desk?{' '}
-          <Link href="/operations/after-hours-answering" className="underline underline-offset-4">
+          <Link
+            href="/operations/after-hours-answering"
+            className="underline underline-offset-4"
+          >
             After-hours answering
           </Link>
           ,{' '}
-          <Link href="/operations/virtual-receptionist" className="underline underline-offset-4">
+          <Link
+            href="/operations/virtual-receptionist"
+            className="underline underline-offset-4"
+          >
             virtual receptionist
           </Link>{' '}
           and{' '}
@@ -290,6 +309,7 @@ export default function PricingPage() {
           </Link>{' '}
           each price differently.
         </p>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

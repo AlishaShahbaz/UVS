@@ -19,6 +19,7 @@ import {
   Datum,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HandoffFigure } from '@/components/sections/handoff-figure';
 import { HeroField } from '@/components/bento/hero-field';
 import { spell } from '@/lib/words';
@@ -71,7 +72,7 @@ export default function AboutPage() {
             <Eyebrow>How we work</Eyebrow>
             <Headline
               level={1}
-              headline={{ lead: 'Two halves of', accent: 'the same problem.' }}
+              headline={{ lead: 'Why two halves of', accent: 'the same problem?' }}
               className="max-w-[16ch]"
             />
             <Lead className="text-prose-inv-soft">{company.positioning.body}</Lead>
@@ -82,7 +83,7 @@ export default function AboutPage() {
       <IntentSection
         intent="understand"
         eyebrowOverride="The model"
-        headline={{ lead: 'The seam is', accent: 'the whole argument.' }}
+        headline={{ lead: 'Why is the seam', accent: 'the whole argument?' }}
         lead="A system built honestly refuses, escalates and holds things at a gate. Someone has to be on the other side of that. When the same company is on both sides, the thresholds get set where the error cost says they belong."
         containerSize="wide"
         register="sunk"
@@ -216,6 +217,7 @@ export default function AboutPage() {
             </li>
           ))}
         </ol>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
 
       <Section register="ink">

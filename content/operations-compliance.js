@@ -12,7 +12,7 @@
  * on it, and the pages say so.
  *
  * WRITING CONSTRAINT IN FORCE
- *   No regulatory advice, anywhere. We describe operational capability — who
+ *   No regulatory advice, anywhere. We describe operational capability: who
  *   reviews, to what SLA, with what audit trail. Where a page brushes against
  *   what a regulation requires, it defers to the client's compliance function
  *   rather than interpreting the rule. That line is a real one: we run the
@@ -64,7 +64,7 @@ export const complianceOperations = [
           niche: 'fintech',
           label: 'Fintechs, neobanks and payment platforms',
           trigger:
-            'A campaign lands, sign-ups multiply, and the verification queue that took an hour now takes two days — so the users acquisition just paid for churn before funding an account.',
+            'A campaign lands, sign-ups multiply, and the verification queue that took an hour now takes two days, so the users acquisition just paid for churn before funding an account.',
           built:
             'A reviewer pool that flexes with volume, working your policy to an SLA you set, with straight-through cases cleared automatically and only genuine exceptions reaching a person.',
           edge: 'Capacity is contracted against your volume curve. Onboarding is spiky by nature, and a fixed team is either idle or underwater.',
@@ -126,7 +126,7 @@ export const complianceOperations = [
         },
         {
           title: 'Escalation by rule',
-          body: 'What goes to enhanced review, and what goes to your compliance team, is a written condition — not a reviewer’s instinct on the day.',
+          body: 'What goes to enhanced review, and what goes to your compliance team, is a written condition, not a reviewer’s instinct on the day.',
         },
         {
           title: 'The audit trail is the output',
@@ -251,7 +251,7 @@ export const complianceOperations = [
 
     handoff: {
       headline: 'The documents have to be read before they can be judged.',
-      body: 'A large share of this queue is extraction before it is ever a decision — pulling fields off a passport, a utility bill, a company registration in a language nobody on the team reads. The engineering that does that reliably, with a confidence score on every field, is something we build as a product. Running the review desk is what tells us where it actually breaks.',
+      body: 'A large share of this queue is extraction before it is ever a decision: pulling fields off a passport, a utility bill, a company registration in a language nobody on the team reads. The engineering that does that reliably, with a confidence score on every field, is something we build as a product. Running the review desk is what tells us where it actually breaks.',
       service: 'ai-development',
     },
 
@@ -301,7 +301,7 @@ export const complianceOperations = [
             'The monitoring system fires thousands of alerts a month, the overwhelming majority are false positives, and the queue is worked by whoever on the ops team has an afternoon.',
           built:
             'A trained analyst pool working alerts to an SLA, with triage separating the obvious from the genuine and every disposition carrying its reasoning.',
-          edge: 'We report which rules generate the most cleared alerts — so your tuning improves instead of the queue just being absorbed.',
+          edge: 'We report which rules generate the most cleared alerts, so your tuning improves instead of the queue just being absorbed.',
         },
         {
           niche: 'financial-services',
@@ -337,7 +337,7 @@ export const complianceOperations = [
 
     problem: {
       headline: 'The queue is mostly noise, and that is exactly why it gets neglected.',
-      body: 'Monitoring is deliberately tuned to over-fire, so the overwhelming majority of alerts clear. A team that works them all day learns, correctly, that almost nothing is real — and that learned expectation is what makes the one that is real easy to miss. The backlog is not a resourcing failure so much as a predictable consequence of the tuning.',
+      body: 'Monitoring is deliberately tuned to over-fire, so the overwhelming majority of alerts clear. A team that works them all day learns, correctly, that almost nothing is real, and that learned expectation is what makes the one that is real easy to miss. The backlog is not a resourcing failure so much as a predictable consequence of the tuning.',
       points: [
         'Alert volume exceeds what the team can work, so the oldest are cleared in batches to make the number look better.',
         'Dispositions are recorded as a status with no reasoning, so nobody can audit the decision later.',
@@ -467,7 +467,7 @@ export const complianceOperations = [
       },
       {
         q: 'Will you tune our monitoring rules?',
-        a: 'We report the evidence — which rules generate the most cleared alerts, and the patterns behind them — and your monitoring team tunes. We are careful about that line, because we are the party that benefits from a larger queue and should not be the one deciding its size.',
+        a: 'We report the evidence, which rules generate the most cleared alerts, and the patterns behind them, and your monitoring team tunes. We are careful about that line, because we are the party that benefits from a larger queue and should not be the one deciding its size.',
       },
       {
         q: 'How do you handle a genuine hit?',
@@ -479,7 +479,7 @@ export const complianceOperations = [
       },
       {
         q: 'Can analysts work inside our systems?',
-        a: 'Yes, and that is the arrangement we prefer — your case management, your record store, your access controls. The audit trail then lives where your auditor already looks.',
+        a: 'Yes, and that is the arrangement we prefer: your case management, your record store, your access controls. The audit trail then lives where your auditor already looks.',
       },
     ],
 

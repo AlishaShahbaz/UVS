@@ -51,7 +51,7 @@ export const companyFaq = [
       },
       {
         q: 'How do you handle confidentiality?',
-        a: 'Mutual NDA before any detail is discussed, if you want one. Agents working on your desk are trained on your material only and are not shared across competing accounts in the same category — that is a policy, not a preference.',
+        a: 'Mutual NDA before any detail is discussed, if you want one. Agents working on your desk are trained on your material only and are not shared across competing accounts in the same category, that is a policy, not a preference.',
       },
     ],
   },
@@ -60,7 +60,7 @@ export const companyFaq = [
     questions: [
       {
         q: 'How do you price build work?',
-        a: 'Fixed price per stage where scope is genuinely knowable, and time-based where it is not — usually because it depends on a system we have not seen yet. Discovery is priced separately and small, so you can buy the recommendation without committing to the build it recommends.',
+        a: 'Fixed price per stage where scope is genuinely knowable, and time-based where it is not, usually because it depends on a system we have not seen yet. Discovery is priced separately and small, so you can buy the recommendation without committing to the build it recommends.',
       },
       {
         q: 'How do you price the desks?',
@@ -89,7 +89,7 @@ export const companyFaq = [
       },
       {
         q: 'What happens when the AI gets something wrong?',
-        a: 'It escalates to a person, the trace is reviewed, and the case joins the evaluation set so the same failure does not recur. Systems that cannot fail visibly are the dangerous ones, so ours are built to refuse rather than to guess — which produces more escalations, which is why we staff them.',
+        a: 'It escalates to a person, the trace is reviewed, and the case joins the evaluation set so the same failure does not recur. Systems that cannot fail visibly are the dangerous ones, so ours are built to refuse rather than to guess, which produces more escalations, which is why we staff them.',
       },
       {
         q: 'Are you going to tell us we need more than we asked for?',

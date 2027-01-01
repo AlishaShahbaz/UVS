@@ -24,7 +24,7 @@
  * The reader this page is written for is an operations or compliance lead at a
  * supervised firm. They read vendor questionnaires all week. A badge saying
  * "ACPR compliant" tells them the vendor does not understand the regime they
- * are being asked to work inside — and that is the single fastest way to lose
+ * are being asked to work inside, and that is the single fastest way to lose
  * them. Naming the regime correctly, and naming whose obligation it is, does
  * the opposite: it is the first evidence that we have done this before.
  *
@@ -41,42 +41,36 @@ export const compliancePosture = {
   eyebrow: 'Regulated operations',
   question: 'Can I put this vendor in front of my regulator?',
   headline: {
-    lead: 'The frameworks your desk',
-    accent: 'has to work inside.',
+    lead: 'Which frameworks does your desk',
+    accent: 'have to work inside?',
   },
-  lead:
-    'Compliance work is most of what our fintech desks do, so the regimes below are not a badge row — they are the rules the queue is actually worked to. Whose obligation each one is matters, and we say it plainly.',
+  lead: 'Compliance work is most of what our fintech desks do, so the regimes below are not a badge row — they are the rules the queue is actually worked to. Whose obligation each one is matters, and we say it plainly.',
 
   regimes: [
     {
       code: 'GDPR',
       scope: 'Article 28',
-      body:
-        'We handle personal data as your processor, on your DPA and your documented instructions. Sub-processors are disclosed before they are used, never after.',
+      body: 'We handle personal data as your processor, on your DPA and your documented instructions. Sub-processors are disclosed before they are used, never after.',
     },
     {
       code: '5AMLD · 6AMLD',
       scope: 'AML operations',
-      body:
-        'Onboarding review and alert disposition worked to your AML policy and your risk appetite — not to a generic checklist we brought with us.',
+      body: 'Onboarding review and alert disposition worked to your AML policy and your risk appetite, not to a generic checklist we brought with us.',
     },
     {
       code: 'MiCA · PSAN / DASP',
       scope: 'Crypto onboarding',
-      body:
-        'Fiat-to-crypto onboarding, travel-rule counterparty data and wallet-side alert review, worked to the policy a registered crypto firm is required to hold.',
+      body: 'Fiat-to-crypto onboarding, travel-rule counterparty data and wallet-side alert review, worked to the policy a registered crypto firm is required to hold.',
     },
     {
       code: 'DORA',
       scope: 'ICT third party',
-      body:
-        'We contract as an ICT third-party provider: audit and regulator access, notice before sub-outsourcing, breach notification and a written exit plan.',
+      body: 'We contract as an ICT third-party provider: audit and regulator access, notice before sub-outsourcing, breach notification and a written exit plan.',
     },
     {
       code: 'ACPR · AMF · FCA',
       scope: 'Your supervision',
-      body:
-        'The authorisation is yours and stays yours. Our job is to be the vendor you can place under it — and to hold the outsourcing terms your supervisor expects to see.',
+      body: 'The authorisation is yours and stays yours. Our job is to be the vendor you can place under it, and to hold the outsourcing terms your supervisor expects to see.',
     },
   ],
 

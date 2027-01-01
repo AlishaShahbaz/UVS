@@ -50,7 +50,7 @@ export function SocialLinks({ size = 20, showLabels = false, className }) {
             href={social.href}
             target="_blank"
             rel="me noopener noreferrer"
-            className="group inline-flex items-center gap-2.5 text-prose-soft transition-colors hover:text-[var(--accent)]"
+            className="group text-prose-soft inline-flex items-center gap-2.5 transition-colors hover:text-[var(--accent)]"
           >
             <svg
               width={size}
@@ -88,7 +88,7 @@ export function SocialList({ className }) {
             href={social.href}
             target="_blank"
             rel="me noopener noreferrer"
-            className="group inline-flex items-center gap-3 text-prose-soft transition-colors hover:text-prose"
+            className="group text-prose-soft hover:text-prose inline-flex items-center gap-3 transition-colors"
           >
             <svg
               width="18"
@@ -106,7 +106,7 @@ export function SocialList({ className }) {
             </svg>
             <span className="text-micro">
               {social.label}
-              <span className="ml-2 text-prose-faint">{social.handle}</span>
+              <span className="text-prose-faint ml-2">{social.handle}</span>
             </span>
           </a>
         </li>

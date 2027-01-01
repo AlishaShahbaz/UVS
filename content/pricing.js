@@ -78,7 +78,7 @@ export const pricing = {
     {
       factor: 'Whose systems the work happens in',
       effect:
-        'Working inside your CRM, diary or dispatch platform costs more to set up than a desk that emails you a message, and far less to live with — because nothing has to be reconciled afterwards.',
+        'Working inside your CRM, diary or dispatch platform costs more to set up than a desk that emails you a message, and far less to live with, because nothing has to be reconciled afterwards.',
     },
     {
       factor: 'Shared or dedicated',
@@ -100,6 +100,7 @@ export const pricing = {
 export function unpublishableRates() {
   if (!pricing.ready) return [];
   return pricing.rates.filter(
-    (rate) => rate.unverified || rate.value === null || rate.value === undefined || !rate.unit,
+    (rate) =>
+      rate.unverified || rate.value === null || rate.value === undefined || !rate.unit,
   );
 }

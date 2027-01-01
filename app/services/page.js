@@ -20,6 +20,7 @@ import {
   Badge,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 import { spell } from '@/lib/words';
 
@@ -66,7 +67,7 @@ export default function ServicesPage() {
             </div>
             <Headline
               level={1}
-              headline={{ lead: 'We build the system.', accent: 'Then we run it.' }}
+              headline={{ lead: 'We build the system.', accent: 'Who runs it after?' }}
               className="max-w-[16ch]"
             />
             <Lead className="text-prose-inv-soft">
@@ -149,6 +150,7 @@ export default function ServicesPage() {
             Find your business type
           </Button>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </>
   );

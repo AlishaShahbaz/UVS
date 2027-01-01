@@ -37,20 +37,35 @@ export function generateMetadata({ params }) {
       type: 'article',
       publishedTime: post.published,
       modifiedTime: post.updated,
-      images: [{ url: post.image.src, width: post.image.width, height: post.image.height, alt: post.image.alt }],
+      images: [
+        {
+          url: post.image.src,
+          width: post.image.width,
+          height: post.image.height,
+          alt: post.image.alt,
+        },
+      ],
     },
   };
 }
 
 const longDate = (iso) =>
-  new Date(iso).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  new Date(iso).toLocaleDateString('en-AU', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
 
 export default function BlogPostPage({ params }) {
   const post = postBySlug[params.slug];
   if (!post) notFound();
 
-  const desks = (post.related?.operations ?? []).map((s) => operationBySlug[s]).filter(Boolean);
-  const builds = (post.related?.services ?? []).map((s) => serviceBySlug[s]).filter(Boolean);
+  const desks = (post.related?.operations ?? [])
+    .map((s) => operationBySlug[s])
+    .filter(Boolean);
+  const builds = (post.related?.services ?? [])
+    .map((s) => serviceBySlug[s])
+    .filter(Boolean);
   const reads = (post.related?.posts ?? [])
     .map((s) => postBySlug[s])
     .filter((p) => p && p.slug !== post.slug);
@@ -133,7 +148,9 @@ export default function BlogPostPage({ params }) {
             <article className="flex flex-col gap-14">
               {post.sections.map((section) => (
                 <section key={section.id} id={section.id} className="flex flex-col gap-5">
-                  <h2 className="text-h3 font-medium [text-wrap:balance]">{section.heading}</h2>
+                  <h2 className="text-h3 font-medium [text-wrap:balance]">
+                    {section.heading}
+                  </h2>
                   {section.body.map((para, i) => (
                     <RichText key={i} className="measure text-prose-soft leading-relaxed">
                       {para}
@@ -192,7 +209,7 @@ export default function BlogPostPage({ params }) {
               <Eyebrow>The desks behind this</Eyebrow>
               <Headline
                 level={2}
-                headline={{ lead: 'What this looks like', accent: 'when we run it.' }}
+                headline={{ lead: 'What does this look like', accent: 'when we run it?' }}
                 className="max-w-3xl"
               />
             </header>
@@ -233,7 +250,7 @@ export default function BlogPostPage({ params }) {
             <Eyebrow>Questions</Eyebrow>
             <Headline
               level={2}
-              headline={{ lead: 'The ones people', accent: 'actually search for.' }}
+              headline={{ lead: 'What else do people', accent: 'search for?' }}
               className="max-w-3xl"
             />
           </header>
@@ -244,7 +261,9 @@ export default function BlogPostPage({ params }) {
                 className="border-paper-edge grid gap-4 border-t py-8 last:border-b md:grid-cols-[1fr_1.4fr] md:gap-10"
               >
                 <dt className="text-h4 font-medium [text-wrap:balance]">{item.q}</dt>
-                <dd className="measure text-micro text-prose-soft leading-relaxed">{item.a}</dd>
+                <dd className="measure text-micro text-prose-soft leading-relaxed">
+                  {item.a}
+                </dd>
               </div>
             ))}
           </dl>
@@ -257,7 +276,10 @@ export default function BlogPostPage({ params }) {
             <Eyebrow>Start</Eyebrow>
             <Headline
               level={2}
-              headline={{ lead: 'Bring a week of real numbers', accent: 'and we will be specific.' }}
+              headline={{
+                lead: 'Bring a week of real numbers',
+                accent: 'and we will be specific.',
+              }}
               className="max-w-3xl"
             />
             <Lead className="text-prose-inv-soft">{company.contact.body}</Lead>

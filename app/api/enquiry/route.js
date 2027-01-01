@@ -98,10 +98,13 @@ function validate(body) {
   if (org.length > LIMITS.company) errors.company = 'That company name is too long.';
 
   if (!message) errors.message = 'Tell us what is going wrong, in your own words.';
-  else if (message.length < 20) errors.message = 'A little more detail helps us give you a useful answer.';
-  else if (message.length > LIMITS.message) errors.message = 'That message is too long — send us the short version.';
+  else if (message.length < 20)
+    errors.message = 'A little more detail helps us give you a useful answer.';
+  else if (message.length > LIMITS.message)
+    errors.message = 'That message is too long — send us the short version.';
 
-  if (half && !['run', 'build', 'unsure'].includes(half)) errors.half = 'Unrecognised option.';
+  if (half && !['run', 'build', 'unsure'].includes(half))
+    errors.half = 'Unrecognised option.';
 
   return { errors, values: { name, email, phone, company: org, message, half } };
 }
@@ -136,7 +139,10 @@ export async function POST(request) {
 
   if (rateLimited(ip)) {
     return NextResponse.json(
-      { ok: false, error: 'Too many enquiries from this connection. Please email us directly.' },
+      {
+        ok: false,
+        error: 'Too many enquiries from this connection. Please email us directly.',
+      },
       { status: 429 },
     );
   }
@@ -183,7 +189,11 @@ export async function POST(request) {
      called, how to reach them and what they said. Values are escaped because
      they come from a public form. */
   const esc = (v) =>
-    String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    String(v)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
 
   const row = (label, value) =>
     value

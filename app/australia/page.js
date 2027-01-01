@@ -26,6 +26,7 @@ import {
   Button,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 
 export const metadata = {
@@ -151,7 +152,7 @@ export default function AustraliaPage() {
 
       <IntentSection
         intent="orient"
-        headline={{ lead: 'What this is,', accent: 'stated plainly.' }}
+        headline={{ lead: 'What is this,', accent: 'stated plainly?' }}
         lead="Australian businesses lose the same calls everyone else does: the ones that arrive after five, during a job, or while the one person who answers the phone is on another call."
       >
         <Prose>
@@ -172,7 +173,7 @@ export default function AustraliaPage() {
 
       <IntentSection
         intent="evaluate"
-        headline={{ lead: 'The desks Australian businesses', accent: 'ask for most.' }}
+        headline={{ lead: 'Which desks do Australian businesses', accent: 'ask for most?' }}
         lead="Each one is a staffed queue with a service level you set, not a package."
       >
         <ul className="rounded-tile border-paper-edge bg-paper-edge grid gap-px overflow-hidden border sm:grid-cols-2">
@@ -194,7 +195,7 @@ export default function AustraliaPage() {
 
       <IntentSection
         intent="object"
-        headline={{ lead: 'The questions', accent: 'Australian callers ask first.' }}
+        headline={{ lead: 'What do Australian callers', accent: 'ask first?' }}
       >
         <dl className="flex flex-col gap-10">
           {FAQ.map((item) => (
@@ -219,6 +220,7 @@ export default function AustraliaPage() {
             See every desk
           </Button>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

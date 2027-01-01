@@ -74,7 +74,7 @@ export const company = {
   /**
    * MARKETS SERVED.
    *
-   * Three, and they are genuinely three — an Australian office, US-market
+   * Three, and they are genuinely three: an Australian office, US-market
    * keyword demand, and European fintech clients named in the founder's own
    * background. The SEO package that prompted this assumed a US-only business
    * and would have shipped `areaServed: United States`, which would have been
@@ -89,6 +89,11 @@ export const company = {
   ],
 
   founded: 2019,
+  // The date every content page was last read through end to end. An audit on
+  // 2 Jan 2027 found no visible freshness signal anywhere outside the blog,
+  // which both readers and answer engines use to judge whether a page is
+  // still current. Only move this when the pages have actually been reviewed.
+  reviewed: '2027-01-02',
 
   /* NOT PUBLISHED ANYWHERE. Deliberate.
 
@@ -189,7 +194,7 @@ export const company = {
   ],
 
   process: {
-    headline: 'How an engagement actually runs.',
+    headline: 'How does an engagement actually run?',
     body: 'The same six stages whether we are building a system or staffing a desk. The point of naming them is that each one has an exit — you can stop after discovery with something useful in hand.',
     stages: [
       {
@@ -240,12 +245,12 @@ export const company = {
     name: 'Founder & Managing Director',
     eyebrow: 'Who runs this',
     headline: { lead: 'Someone here has', accent: 'actually worked the queue.' },
-    body: 'Universal Virtual Support is run by its founder, whose own background is high-volume BPO operations — Tier-1 and Tier-2 support desks, and compliance workflows for European fintech clients. That matters here for one specific reason: the failure modes on these pages are described from the inside rather than from a category overview.',
+    body: 'Universal Virtual Support is run by its founder, whose own background is high-volume BPO operations: Tier-1 and Tier-2 support desks, and compliance workflows for European fintech clients. That matters here for one specific reason: the failure modes on these pages are described from the inside rather than from a category overview.',
     points: [
       'High-volume BPO operations, hands-on rather than at portfolio level.',
       'Tier-1 and Tier-2 support desks, including the escalation boundary between them.',
       'Compliance and onboarding workflows for European fintech clients.',
-      'The trade between speed, quality and cost — which is the whole job, and is never solved once.',
+      'The trade between speed, quality and cost, which is the whole job, and is never solved once.',
     ],
     note: 'Happy to talk directly rather than through an account manager. The first call is with the person who will be accountable for the desk.',
   },

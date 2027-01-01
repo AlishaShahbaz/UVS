@@ -13,8 +13,17 @@ import { services } from '@/content/services';
 import { operations } from '@/content/operations';
 import { company } from '@/content/company';
 import { breadcrumbSchema } from '@/lib/schema';
-import { Container, Eyebrow, Headline, Lead, Section, Button, Badge } from '@/design-system';
+import {
+  Container,
+  Eyebrow,
+  Headline,
+  Lead,
+  Section,
+  Button,
+  Badge,
+} from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 
 export const metadata = {
@@ -72,7 +81,7 @@ export default function TechnologiesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Section register="ink" size="loose" overlap className="border-b border-ink-edge">
+      <Section register="ink" size="loose" overlap className="border-ink-edge border-b">
         <HeroField />
         <Container className="relative">
           <div className="flex flex-col gap-7">
@@ -82,13 +91,16 @@ export default function TechnologiesPage() {
             </div>
             <Headline
               level={1}
-              headline={{ lead: 'Tools are a consequence', accent: 'of the problem, not a position.' }}
+              headline={{
+                lead: 'Tools are a consequence',
+                accent: 'of the problem, not a position.',
+              }}
               className="max-w-[20ch]"
             />
             <Lead className="text-prose-inv-soft">
-              This list is generated from the stack each service and desk actually declares, so it
-              cannot drift into claiming things nobody uses. If a tool is here, something on this
-              site depends on it.
+              This list is generated from the stack each service and desk actually declares,
+              so it cannot drift into claiming things nobody uses. If a tool is here,
+              something on this site depends on it.
             </Lead>
           </div>
         </Container>
@@ -97,16 +109,16 @@ export default function TechnologiesPage() {
       <IntentSection
         intent="evaluate"
         eyebrowOverride="The index"
-        headline={{ lead: 'Every tool,', accent: 'and what it is used for.' }}
+        headline={{ lead: 'Which tools,', accent: 'and what is each used for?' }}
         lead="Sorted by how widely each is used across the work. We change tools when the problem changes and we do not defend a choice because it is on a website."
         containerSize="wide"
       >
-        <ul className="grid gap-px overflow-hidden rounded-panel border border-paper-edge bg-paper-edge sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="rounded-panel border-paper-edge bg-paper-edge grid gap-px overflow-hidden border sm:grid-cols-2 lg:grid-cols-3">
           {index.map(({ tool, users }) => (
-            <li key={tool} className="flex flex-col gap-3 bg-paper p-6">
+            <li key={tool} className="bg-paper flex flex-col gap-3 p-6">
               <div className="flex items-baseline justify-between gap-3">
-                <h2 className="font-mono text-micro font-medium text-prose">{tool}</h2>
-                <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.12em] text-prose-faint">
+                <h2 className="text-micro text-prose font-mono font-medium">{tool}</h2>
+                <span className="text-prose-faint shrink-0 font-mono text-[10px] tracking-[0.12em] uppercase">
                   {users.length}×
                 </span>
               </div>
@@ -115,7 +127,7 @@ export default function TechnologiesPage() {
                   <li key={`${tool}-${user.slug}`} data-accent={user.accent}>
                     <Link
                       href={`${user.base}/${user.slug}`}
-                      className="text-[11px] leading-relaxed text-prose-faint transition-colors hover:text-[var(--accent)]"
+                      className="text-prose-faint text-[11px] leading-relaxed transition-colors hover:text-[var(--accent)]"
                     >
                       {user.title}
                     </Link>
@@ -130,10 +142,10 @@ export default function TechnologiesPage() {
       <IntentSection
         intent="derisk"
         eyebrowOverride="How we choose"
-        headline={{ lead: 'Four rules,', accent: 'and none of them are about fashion.' }}
+        headline={{ lead: 'Which four rules', accent: 'decide what we pick up?' }}
         register="sunk"
       >
-        <ul className="grid gap-px overflow-hidden rounded-panel border border-paper-edge bg-paper-edge sm:grid-cols-2">
+        <ul className="rounded-panel border-paper-edge bg-paper-edge grid gap-px overflow-hidden border sm:grid-cols-2">
           {[
             {
               t: 'It has to be leaveable',
@@ -152,12 +164,12 @@ export default function TechnologiesPage() {
               b: 'We work in your CRM, your helpdesk, your ERP. Migrating you to our preferred tool would be convenient for us and expensive for you.',
             },
           ].map((rule, i) => (
-            <li key={rule.t} className="flex flex-col gap-3 bg-paper p-7">
-              <span className="font-mono text-eyebrow uppercase tracking-[0.16em] text-[var(--accent)]">
+            <li key={rule.t} className="bg-paper flex flex-col gap-3 p-7">
+              <span className="text-eyebrow font-mono tracking-[0.16em] text-[var(--accent)] uppercase">
                 {String(i + 1).padStart(2, '0')}
               </span>
               <h3 className="text-h4 font-medium">{rule.t}</h3>
-              <p className="text-micro leading-relaxed text-prose-soft">{rule.b}</p>
+              <p className="text-micro text-prose-soft leading-relaxed">{rule.b}</p>
             </li>
           ))}
         </ul>
@@ -171,6 +183,7 @@ export default function TechnologiesPage() {
         <Button href="/contact" variant="primary">
           Start a conversation
         </Button>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

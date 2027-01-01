@@ -19,6 +19,7 @@ import {
   Badge,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 import { spell } from '@/lib/words';
 
@@ -127,6 +128,7 @@ export default function IndustriesPage() {
         <Button href="/contact" variant="primary">
           Start a conversation
         </Button>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </>
   );

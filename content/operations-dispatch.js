@@ -4,7 +4,7 @@
  * ## Why dispatch is a desk and not a call centre
  *
  * A dispatch line looks like an answering line from the outside — a phone that
- * rings at two in the morning — and it is a different job. An answering desk
+ * rings at two in the morning, and it is a different job. An answering desk
  * finishes when the call is logged. A dispatch desk finishes when a car is at
  * the kerb, and everything between the booking and the pickup is the desk's
  * problem: the driver who is running late, the flight that landed early, the
@@ -16,7 +16,7 @@
  *
  * Two pages, held apart deliberately:
  *
- *   limo-dispatching — pre-booked, high-value, itinerary-shaped work. Airport
+ *   limo-dispatching: pre-booked, high-value, itinerary-shaped work. Airport
  *                      meet-and-greets, multi-car events, corporate accounts.
  *                      The failure is a VIP waiting at arrivals.
  *   taxi-dispatch    — on-demand, high-volume, minute-by-minute work. Controller
@@ -43,7 +43,7 @@ export const dispatchOperations = [
       accent: 'Every time, at every hour.',
     },
     summary:
-      'Outsourced limo and chauffeur dispatch inside your own system and under your own name — bookings taken, chauffeurs assigned, flights watched and every trip closed out.',
+      'Outsourced limo and chauffeur dispatch inside your own system and under your own name: bookings taken, chauffeurs assigned, flights watched and every trip closed out.',
     metaTitle: 'Limo & Chauffeur Dispatch | Universal Virtual Support',
     metaDescription:
       'Outsourced limo and chauffeur dispatching: bookings, chauffeur assignment, live flight monitoring and passenger updates, worked in your system under your brand.',
@@ -74,7 +74,7 @@ export const dispatchOperations = [
           niche: 'limo-chauffeur',
           label: 'Limo and executive chauffeur companies',
           trigger:
-            'The owner takes the late calls, watches the early flights and assigns the morning runs — and the business cannot grow past the hours one person can stay awake.',
+            'The owner takes the late calls, watches the early flights and assigns the morning runs, and the business cannot grow past the hours one person can stay awake.',
           built:
             'A dispatch desk working your booking system under your company name: reservations taken, chauffeurs assigned, every airport job tracked against the live flight and passengers updated, with the owner pulled in only on the rules they set.',
           edge: 'We work inside your platform and watch the flight rather than the booking, so there is no second system to reconcile and no pickup set from a schedule the airline has already changed.',
@@ -104,7 +104,7 @@ export const dispatchOperations = [
 
     problem: {
       headline: 'Dispatch is the job that never closes.',
-      body: 'A chauffeur business sells certainty, and certainty is produced at the dispatch desk: the right car, the right chauffeur, at the right door, adjusted for everything that changed since the booking was made. Most operators cover that desk with the owner and whoever else will answer at night — which works until the business grows, or the owner wants to sleep.',
+      body: 'A chauffeur business sells certainty, and certainty is produced at the dispatch desk: the right car, the right chauffeur, at the right door, adjusted for everything that changed since the booking was made. Most operators cover that desk with the owner and whoever else will answer at night, which works until the business grows, or the owner wants to sleep.',
       points: [
         'Bookings arriving overnight wait until morning, and some of them book elsewhere.',
         'Flight delays are discovered by the chauffeur at arrivals rather than by dispatch an hour earlier.',
@@ -115,7 +115,7 @@ export const dispatchOperations = [
 
     solution: {
       headline: 'A dispatch desk that works in your name.',
-      body: 'Trained dispatchers on your booking platform, answering as your company and following your protocols. The desk takes the reservation, assigns the chauffeur, watches the flight, briefs the driver and closes the trip — and your team only hears about the jobs your rules say they should.',
+      body: 'Trained dispatchers on your booking platform, answering as your company and following your protocols. The desk takes the reservation, assigns the chauffeur, watches the flight, briefs the driver and closes the trip, and your team only hears about the jobs your rules say they should.',
       pillars: [
         {
           title: 'Inside your system',
@@ -138,7 +138,7 @@ export const dispatchOperations = [
 
     mechanism: {
       headline: 'From the booking to the closed-out trip.',
-      body: 'The desk owns the whole job, not just the phone call — which is why the pickup still happens when the plan changes.',
+      body: 'The desk owns the whole job, not just the phone call, which is why the pickup still happens when the plan changes.',
       module: 'dispatch-chain',
       nodes: ['Book', 'Assign', 'Track', 'Pickup', 'Close out'],
       branchAt: 'Track',
@@ -168,12 +168,19 @@ export const dispatchOperations = [
       },
     ],
 
-    stack: ['Limo Anywhere', 'Moovs', 'iCabbi', 'FlightAware', 'Twilio', 'WhatsApp Business'],
+    stack: [
+      'Limo Anywhere',
+      'Moovs',
+      'iCabbi',
+      'FlightAware',
+      'Twilio',
+      'WhatsApp Business',
+    ],
 
     process: [
       {
         step: 'Operations audit',
-        body: 'We sit with your current dispatch — the platform, the call recordings, the job sheet — before writing a single procedure.',
+        body: 'We sit with your current dispatch: the platform, the call recordings, the job sheet — before writing a single procedure.',
         artifacts: [
           'Job types and volumes by hour and day',
           'Your platform workflow documented',
@@ -383,7 +390,7 @@ export const dispatchOperations = [
       },
       {
         title: 'Lost work becomes visible',
-        body: 'Every booking that was not served is recorded with a reason — usually the first time an operator has seen that number at all.',
+        body: 'Every booking that was not served is recorded with a reason, usually the first time an operator has seen that number at all.',
         measure: 'Lost bookings per shift, categorised by cause.',
       },
     ],
@@ -425,7 +432,7 @@ export const dispatchOperations = [
       },
       {
         step: 'Pilot shift',
-        body: 'One shift first — usually nights or weekends — alongside your own controllers, with daily review and your team able to take back the board at any time.',
+        body: 'One shift first: usually nights or weekends — alongside your own controllers, with daily review and your team able to take back the board at any time.',
         artifacts: ['Pilot shift live', 'Daily review', 'Tuned playbook'],
       },
       {
@@ -438,7 +445,7 @@ export const dispatchOperations = [
     faq: [
       {
         q: 'What does an outsourced taxi controller actually do?',
-        a: 'The same work as a controller in your office: answering bookings, entering and allocating jobs, watching the board, supporting drivers with problems on a live job and keeping prebooks and accounts in order — remotely, on your system.',
+        a: 'The same work as a controller in your office: answering bookings, entering and allocating jobs, watching the board, supporting drivers with problems on a live job and keeping prebooks and accounts in order: remotely, on your system.',
       },
       {
         q: 'Which taxi dispatch systems do you work with?',
@@ -460,7 +467,7 @@ export const dispatchOperations = [
 
     handoff: {
       headline: 'The system that books the routine ride on its own.',
-      body: 'Most taxi calls are the same booking with a different address. A voice agent can take those at the first ring during the busiest burst of the night, leaving controllers on allocation and exceptions — and because we staff the control room behind it, the handover to a person is set where the job needs it.',
+      body: 'Most taxi calls are the same booking with a different address. A voice agent can take those at the first ring during the busiest burst of the night, leaving controllers on allocation and exceptions, and because we staff the control room behind it, the handover to a person is set where the job needs it.',
       service: 'ai-voice-agents',
     },
 

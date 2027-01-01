@@ -1,5 +1,5 @@
 /**
- * NICHE TAXONOMY — who the work is actually for.
+ * NICHE TAXONOMY, who the work is actually for.
  *
  * This file exists because the old site had a failure mode worth naming: it
  * listed twelve industries on one page and nine services on another, and never
@@ -39,6 +39,8 @@ const nicheEntries = [
       'After-hours answering, dispatch and booking support for HVAC, plumbing, roofing and electrical companies. Calls answered at the hour the job is won or lost.',
     label: 'Home services',
     accent: 'ember',
+    answer:
+      'We run your phone when the vans are out and after you close: calls answered, emergencies triaged by a rule you wrote, jobs booked into your own diary and the rest waiting in a morning report. The missed call stops being the thing that loses the job.',
     who: 'HVAC, plumbing, roofing, electrical, pest and restoration companies running dispatch off a phone line.',
     pressure:
       'Demand arrives as an emergency, at the worst hour, and goes to whoever picks up first. A missed call is not a delayed sale — it is a sale that closed with a competitor before the voicemail finished recording.',
@@ -81,6 +83,8 @@ const nicheEntries = [
       'Staffed chat, email and order support for DTC brands and marketplace sellers, scaled for peak weeks and worked inside the helpdesk and store platform you run.',
     label: 'E-commerce & DTC',
     accent: 'magenta',
+    answer:
+      'We run the support queues a DTC brand lives or dies by: live chat, email and order taking, handled in your own helpdesk and to your own tone. Response times hold through a launch or a peak season without you hiring for a spike that ends in January.',
     who: 'Direct-to-consumer brands, subscription boxes and marketplace sellers shipping physical product.',
     pressure:
       'Support volume is not proportional to revenue — it is proportional to shipping incidents, and those spike exactly when revenue does. Q4 doubles orders and triples tickets.',
@@ -104,7 +108,7 @@ const nicheEntries = [
       },
       {
         slug: 'order-taking',
-        note: 'Where is my order, changed address, wrong size — handled against the store, not a spreadsheet.',
+        note: 'Where is my order, changed address, wrong size: handled against the store, not a spreadsheet.',
       },
     ],
   },
@@ -115,6 +119,8 @@ const nicheEntries = [
       'Trained agents answering patient calls, booking appointments and covering front-desk overflow for clinics, dental practices, specialty and telehealth groups.',
     label: 'Healthcare & clinics',
     accent: 'teal',
+    answer:
+      'We run your front desk when it cannot pick up: patient calls answered and booked, urgent ones routed by your own protocol, and everything logged for the morning. Nobody at the desk gives clinical advice, and the boundary is written down before a single call is taken.',
     who: 'Multi-site clinics, dental and specialty practices, and telehealth groups running their own front desk.',
     pressure:
       'The front desk is simultaneously the phone line, the scheduler, the intake team and the billing chase. Every minute on hold is a patient who books somewhere else, and every no-show is an hour of clinician time billed to nobody.',
@@ -125,7 +131,7 @@ const nicheEntries = [
       'Recall and follow-up campaigns are run when someone finds the time',
     ],
     constraint:
-      'Patient data has a boundary it cannot cross, and every automated action needs an audit trail. Where data cannot leave your infrastructure, the system runs inside it — that is an architecture decision made on day one, not a setting toggled later.',
+      'Patient data has a boundary it cannot cross, and every automated action needs an audit trail. Where data cannot leave your infrastructure, the system runs inside it, that is an architecture decision made on day one, not a setting toggled later.',
     services: ['ai-voice-agents', 'ai-agents', 'website-development', 'seo'],
     operations: [
       {
@@ -154,6 +160,8 @@ const nicheEntries = [
       'Track and trace calls, load entry, carrier follow-up and document handling for freight brokers, 3PLs and last-mile carriers, across the hours freight moves.',
     label: 'Logistics & freight',
     accent: 'slate',
+    answer:
+      'We staff the desks a freight business runs on: the phone, the email inbox, the data entry behind every load, and outbound to shippers. Work happens in your own TMS under your own reference numbers, so nothing has to be reconciled afterwards.',
     who: 'Freight brokers, 3PL operators, last-mile carriers and warehousing companies.',
     pressure:
       'Margin lives in the gap between quoted and actual, and that gap is closed by people making phone calls. Check calls, load updates and rate confirmations are high-volume, low-judgement work that still occupies experienced staff.',
@@ -192,9 +200,11 @@ const nicheEntries = [
       'Virtual assistants and live call answering for brokerages, property managers and proptech platforms: enquiries qualified, viewings booked, follow-up done.',
     label: 'Real estate & property',
     accent: 'amber',
+    answer:
+      'We take the inbound a property business cannot answer at volume: enquiry calls, chat, email and the viewing bookings that follow. Leads are qualified against the rules you set and land in your CRM, so the agents spend their day on the ones worth their time.',
     who: 'Brokerages, property management firms and proptech platforms handling inbound enquiry at volume.',
     pressure:
-      'Lead value decays in minutes. A portal enquiry answered in five minutes converts several times better than the same enquiry answered in an hour — and agents are, by definition, out showing property when enquiries land.',
+      'Lead value decays in minutes. A portal enquiry answered in five minutes converts several times better than the same enquiry answered in an hour, and agents are, by definition, out showing property when enquiries land.',
     signals: [
       'Portal leads sit unactioned until the end of a viewing',
       'Maintenance requests arrive by phone, text and email with no single queue',
@@ -231,6 +241,8 @@ const nicheEntries = [
       'Trained reviewers on verification, onboarding and alert queues, plus staffed customer support, worked to an SLA with every decision recorded and auditable.',
     label: 'Fintech, neobanks & web3',
     accent: 'cyan',
+    answer:
+      'We run the compliance-adjacent queues a fintech cannot staff fast enough: KYC onboarding, transaction monitoring review, live chat and email. The desks sit inside your own tooling and follow your written policy, so the decisions stay yours and only the volume moves.',
     who: 'Fintechs, neobanks, payment platforms and web3 companies growing faster than their compliance function can hire.',
     pressure:
       'Growth and compliance scale on different curves. Sign-ups can multiply in a quarter; a trained KYC reviewer takes months to bring up and cannot be hired on the day a campaign lands. Meanwhile every new market adds a regulator, and the onboarding queue that used to take an hour becomes the reason users churn before they ever fund an account.',
@@ -242,7 +254,7 @@ const nicheEntries = [
       'Nobody can reconstruct, for a regulator, why a specific account was cleared',
     ],
     constraint:
-      'Every decision has to be reconstructable months later — who reviewed it, against which policy version, on what evidence. Data residency is fixed by jurisdiction rather than chosen, and the audit trail is not a reporting feature added afterwards; it is the shape of the system from the first day.',
+      'Every decision has to be reconstructable months later, who reviewed it, against which policy version, on what evidence. Data residency is fixed by jurisdiction rather than chosen, and the audit trail is not a reporting feature added afterwards; it is the shape of the system from the first day.',
     services: ['ai-development', 'ai-agents', 'website-development', 'seo'],
     operations: [
       {
@@ -284,7 +296,7 @@ const nicheEntries = [
      * the opposite of what the line was written to achieve.
      *
      * And on this site specifically it would break commitment 06 — every figure
-     * we publish is one we can evidence — which is the strongest thing we have.
+     * we publish is one we can evidence, which is the strongest thing we have.
      *
      * So this block describes what a supervised client can actually verify: the
      * contractual position, the processing locations, and the clauses their own
@@ -303,7 +315,7 @@ const nicheEntries = [
      *
      * These are contract and privacy statements. They need review by a
      * qualified EU data-protection adviser before publication — particularly
-     * the transfer wording — and the underlying documents have to exist before
+     * the transfer wording, and the underlying documents have to exist before
      * the claims are true.
      */
     dueDiligence: {
@@ -330,7 +342,7 @@ const nicheEntries = [
       ],
       notYet: {
         title: 'What we do not have yet',
-        body: 'We do not hold ISO 27001 or SOC 2, and we will not dress up something adjacent to look like one. If a certificate is a hard requirement for this engagement, say so on the first call and we will tell you honestly whether to wait for us or go elsewhere. Otherwise we will show you our controls, our access logs and our sub-processor list instead — and tell you plainly which lines of your questionnaire we cannot answer.',
+        body: 'We do not hold ISO 27001 or SOC 2, and we will not dress up something adjacent to look like one. If a certificate is a hard requirement for this engagement, say so on the first call and we will tell you honestly whether to wait for us or go elsewhere. Otherwise we will show you our controls, our access logs and our sub-processor list instead, and tell you plainly which lines of your questionnaire we cannot answer.',
       },
       note: 'This describes contractual position, not certification. No vendor can be “ACPR compliant” — that supervision applies to you, not to us — and there is no general GDPR certificate to hold. Ask us for the documents; they are the only thing worth checking.',
     },
@@ -342,6 +354,8 @@ const nicheEntries = [
       'Document processing, client servicing and regulated back-office work for lenders, brokers, accountants and advisers, with an audit trail behind every action.',
     label: 'Financial services',
     accent: 'deep',
+    answer:
+      'We take the administrative load off regulated client work: data entry, document handling, inbox cover and client calls. The desks work to your procedures inside your own systems, and anything that needs a qualified opinion is routed to you rather than answered.',
     who: 'Established lenders, insurance brokers, accounting practices and wealth advisers handling regulated client work. (Building a fintech or neobank? That is a different set of pressures — see fintech.)',
     pressure:
       'Every client interaction is a compliance artefact, and the document handling that surrounds it is enormous. Applications, statements, KYC packs and claims all arrive as unstructured files that a qualified person currently reads.',
@@ -376,6 +390,8 @@ const nicheEntries = [
       'After-hours answering and trained intake for personal injury, immigration, family and conveyancing firms. Every enquiry captured before it calls elsewhere.',
     label: 'Legal practices',
     accent: 'clay',
+    answer:
+      "We take your firm's inbound enquiries properly: the matter type, the parties, the critical date and how they found you, captured while the caller is still on the line. No advice is given and no fee is quoted at the desk, and urgent matters reach the solicitor on call.",
     who: 'Personal injury, immigration, family and conveyancing firms with high inbound enquiry volume.',
     pressure:
       'Intake is the whole business and it is done by whoever is free. A qualified case that reaches voicemail is worth nothing, and an unqualified case that reaches an attorney costs an hour.',
@@ -415,9 +431,11 @@ const nicheEntries = [
       'Tier one and tier two support for software and API businesses: chat, email and ticket queues worked to your SLA by agents who can read a log and file a bug.',
     label: 'B2B SaaS & platforms',
     accent: 'iris',
+    answer:
+      'We staff technical support queues properly: live chat and email handled by named agents briefed on your product and your stack, with a written escalation line to your engineers. Your own team stops being interrupted by the questions your documentation already answers, and keeps shipping.',
     who: 'Software companies, API businesses and platform operators supporting technical customers.',
     pressure:
-      'Support quality is a retention input, not a cost line — but the volume is repetitive and the people qualified to answer it are the people you need building. Tier-one questions consume engineering attention.',
+      'Support quality is a retention input, not a cost line, but the volume is repetitive and the people qualified to answer it are the people you need building. Tier-one questions consume engineering attention.',
     signals: [
       'Engineers are in the support rotation and resent it',
       'The docs answer the question, and customers still ask it',
@@ -449,6 +467,8 @@ const nicheEntries = [
       'Live answering and reservation handling for independent hotels, restaurant groups and tour operators, so direct bookings are taken, not lost to voicemail.',
     label: 'Hospitality & travel',
     accent: 'ember',
+    answer:
+      "We take the bookings and enquiries your team cannot reach during service: calls answered in your venue's name, reservations entered in your own system, and orders taken accurately at the times you are busiest. Direct bookings stop leaking to the platforms that charge you for them.",
     who: 'Independent hotels, restaurant groups, tour operators and venue businesses taking direct bookings.',
     pressure:
       'Every booking taken through an aggregator costs commission, and every booking missed on the phone goes to one. The direct channel is the margin, and the direct channel is a phone nobody has time to answer during service.',
@@ -487,6 +507,8 @@ const nicheEntries = [
       'Staffed enquiry, admissions and student support desks for course providers, tutoring companies and EdTech platforms, across the hours applicants actually ask.',
     label: 'Education & training',
     accent: 'violet',
+    answer:
+      'We cover the enquiry and support load around a teaching business: live chat, email and the data entry behind enrolments. The desks hold through the intake peaks that make hiring impossible to plan, and quiet down again without a redundancy conversation.',
     who: 'Online course providers, tutoring companies, training institutes and EdTech platforms.',
     pressure:
       'Enrolment is seasonal and enquiry-driven. The window between interest and enrolment is short, the questions are the same fifty questions, and the admissions team is three people in September and three people in June.',
@@ -521,6 +543,8 @@ const nicheEntries = [
       'Call answering, appointment booking and follow-up for dealership groups, service centres and fleet operators, so a booking is never lost to a ringing phone.',
     label: 'Automotive',
     accent: 'azure',
+    answer:
+      'We answer the service line when the workshop cannot: bookings taken, parts enquiries handled, and outbound follow-up on quotes that went quiet. Everything lands in your own DMS, so the service advisers walk in to a diary that is already filled rather than a voicemail box.',
     who: 'Dealership groups, independent service centres, parts distributors and fleet operators.',
     pressure:
       'Service bays are a fixed capacity sold by the hour, and they are filled by phone. An unbooked bay is revenue that cannot be recovered later, and the service advisor booking it is also the person handing over keys.',
@@ -559,6 +583,8 @@ const nicheEntries = [
       'Order capture, quote follow-up and trade account support for manufacturers, wholesalers and distributors, worked inside your own ERP, not a separate tool.',
     label: 'Manufacturing & distribution',
     accent: 'moss',
+    answer:
+      "We run the order desk and the admin behind it: trade orders taken accurately, data entered into your own ERP, inbox cover and outbound to accounts that have gone quiet. The people who know the product stop spending their day typing other people's purchase orders.",
     who: 'Industrial manufacturers, wholesalers and distributors selling into trade accounts.',
     pressure:
       'Orders arrive as emailed purchase orders, phoned-in part numbers and spreadsheets, and every one of them is typed into an ERP by a person. The error rate is small and the cost of each error is not.',
@@ -597,6 +623,8 @@ const nicheEntries = [
       'Outsourced dispatch, booking and after-hours cover for limousine, chauffeur and airport transfer companies, run inside your own system and under your name.',
     label: 'Limo & chauffeur',
     accent: 'amber',
+    answer:
+      'We run your dispatch desk inside your own booking platform and under your own name: bookings taken, chauffeurs allocated, flight times watched and the overnight enquiries answered. The owner stops being the four-in-the-morning dispatcher, and the passenger never hears a difference.',
     who: 'Limousine, executive chauffeur and airport transfer companies running pre-booked, high-value journeys.',
     pressure:
       'The client has paid for certainty, and certainty is produced at the dispatch desk at four in the morning. The owner usually covers that desk personally, which is why the business stops growing at the number of hours one person can stay awake.',
@@ -631,6 +659,8 @@ const nicheEntries = [
       'Outsourced controllers for cab and private-hire fleets: bookings answered, jobs allocated and drivers kept moving across the peak hours you cannot fully staff.',
     label: 'Taxi & private hire',
     accent: 'azure',
+    answer:
+      'We run your control room alongside your own team or instead of the night shift: on-demand and pre-booked jobs taken, drivers allocated in your own dispatch system, and the calls that used to ring out at two in the morning answered by a person.',
     who: 'Taxi, cab and private-hire operators running a control room for on-demand and pre-booked work.',
     pressure:
       'Demand arrives in bursts — the last train, closing time, the first flights, a wet Friday — and the control room is staffed for the average. Every minute the phones queue, passengers book whoever answers first and drivers sit idle in the wrong part of town.',
@@ -728,8 +758,8 @@ export function nichesForOperation(operationSlug) {
  * Unresolved `[TOKEN]` markers inside a niche's due-diligence block.
  *
  * The legal pages already have their own scanner. This one exists because the
- * due-diligence copy makes contractual statements — where data is processed,
- * which certifications are held — and those are exactly the sentences that must
+ * due-diligence copy makes contractual statements, where data is processed,
+ * which certifications are held, and those are exactly the sentences that must
  * never reach production half-written. Same gate, same production failure.
  */
 export function nichePlaceholders() {

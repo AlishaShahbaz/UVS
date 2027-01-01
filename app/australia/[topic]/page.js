@@ -21,6 +21,7 @@ import {
   Button,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 
 export function generateStaticParams() {
@@ -90,7 +91,7 @@ export default function AustraliaTopicPage({ params }) {
 
       <IntentSection
         intent="orient"
-        headline={{ lead: 'The short answer,', accent: 'before the detail.' }}
+        headline={{ lead: 'What is the short answer,', accent: 'before the detail?' }}
       >
         <Prose>
           <p>{topic.answer}</p>
@@ -113,7 +114,7 @@ export default function AustraliaTopicPage({ params }) {
 
       <IntentSection
         intent="object"
-        headline={{ lead: 'The questions', accent: 'that come first.' }}
+        headline={{ lead: 'What do people ask', accent: 'first?' }}
       >
         <dl className="flex flex-col gap-10">
           {topic.faq.map((item) => (
@@ -149,6 +150,7 @@ export default function AustraliaTopicPage({ params }) {
             ))}
           </ul>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

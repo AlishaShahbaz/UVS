@@ -15,7 +15,7 @@
  *
  * That argument is real, not a rationalisation. The one-assistant model has a
  * failure mode nobody selling it puts on their page: your assistant takes
- * holiday, gets sick, or leaves — and every process they learned leaves with
+ * holiday, gets sick, or leaves, and every process they learned leaves with
  * them, because it lived in one person's head rather than in a documented
  * standard. A desk does not go on holiday.
  *
@@ -66,7 +66,7 @@ export const assistantOperations = [
           trigger:
             'Engineers and founders are doing CRM hygiene, scheduling and inbox triage because it is nobody’s job and it never stops.',
           built:
-            'A desk taking the recurring admin — pipeline upkeep, scheduling, research, follow-up — with the process documented rather than learned by one person.',
+            'A desk taking the recurring admin: pipeline upkeep, scheduling, research, follow-up — with the process documented rather than learned by one person.',
           edge: 'The documentation is the deliverable. It is yours, and it survives us.',
         },
         {
@@ -112,7 +112,7 @@ export const assistantOperations = [
 
     problem: {
       headline: 'The dedicated assistant is a single point of failure.',
-      body: 'One person learns your business, and for a while it works better than anything. Then they take leave, get ill, or leave — and the processes go with them, because they were never written down anywhere except in that person’s memory. You start again, and the second onboarding is slower than the first because nobody documented the first.',
+      body: 'One person learns your business, and for a while it works better than anything. Then they take leave, get ill, or leave, and the processes go with them, because they were never written down anywhere except in that person’s memory. You start again, and the second onboarding is slower than the first because nobody documented the first.',
       points: [
         'Your assistant is on holiday and the work simply stops for two weeks.',
         'Processes live in one person’s head, so cover means re-explaining everything.',
@@ -123,7 +123,7 @@ export const assistantOperations = [
 
     solution: {
       headline: 'Document the work, then staff it properly.',
-      body: 'The advantage of a dedicated assistant is context. The way to keep that advantage without the fragility is to write the context down — so it belongs to your business rather than to one person — and then put a trained team behind it.',
+      body: 'The advantage of a dedicated assistant is context. The way to keep that advantage without the fragility is to write the context down, so it belongs to your business rather than to one person, and then put a trained team behind it.',
       pillars: [
         {
           title: 'Processes written down',

@@ -175,7 +175,7 @@ export const marketing = [
     process: [
       {
         step: 'Capacity audit',
-        body: 'What happens to an enquiry today — the route, the hours, the delay. This sets the ceiling on how much demand is worth creating.',
+        body: 'What happens to an enquiry today: the route, the hours, the delay. This sets the ceiling on how much demand is worth creating.',
         artifacts: [
           'Enquiry flow documented end to end',
           'Response time measured, by hour and channel',
@@ -821,7 +821,7 @@ export const marketing = [
       accent: 'That is the whole problem to solve.',
     },
     summary:
-      'Paid social built for demand creation — creative volume as the main lever, tested against incremental revenue rather than platform-attributed conversions.',
+      'Paid social built for demand creation: creative volume as the main lever, tested against incremental revenue rather than platform-attributed conversions.',
     metaTitle: 'Facebook & Instagram Ads Agency | Universal Virtual Support',
     metaDescription:
       'Facebook and Instagram advertising built around creative volume and incrementality testing, for businesses that create demand rather than only capturing it.',

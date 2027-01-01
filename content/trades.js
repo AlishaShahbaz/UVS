@@ -38,7 +38,7 @@ export const trades = [
       'Heating and cooling demand does not arrive evenly. It arrives on the first cold night of the year, in the first week over thirty-five degrees, and at the hours when the office is closed and the caller is uncomfortable enough to keep dialling until somebody picks up.',
     forWhom:
       'Residential and light commercial HVAC companies running an on-call rotation, usually between two and twenty trucks, where the office manager is also the dispatcher and the scheduler.',
-    triageTitle: 'What counts as an HVAC emergency',
+    triageTitle: 'What counts as an HVAC emergency?',
     triageLead:
       'You write the rule, we follow it. Most HVAC desks end up sorting calls into three piles that look roughly like this:',
     triage: [
@@ -55,7 +55,7 @@ export const trades = [
         body: 'Maintenance plan renewals, filter questions, quotes for replacement systems, and the caller who wants to talk about a heat pump. Captured properly and left for the office.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your company name, with the greeting you supply.',
       'Confirm the address is inside your service area before anything else, so an out-of-area caller is not sent a technician.',
@@ -64,7 +64,7 @@ export const trades = [
       'Apply your escalation rule. Where the call qualifies, the on-call technician is reached by the route you chose, and the caller is told what happens next and when.',
       'Everything else is booked or written up in the system you already use, so the morning starts with jobs rather than with a voicemail list.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Peak weeks stop being a staffing problem',
@@ -114,10 +114,10 @@ export const trades = [
       accent: 'is whether the water is still moving.',
     },
     intro:
-      'A plumbing emergency is measured by damage per minute. The caller with a burst pipe is standing in it, and the longer the phone rings the more of the house is affected — which is why that caller rarely leaves a voicemail and rarely calls back.',
+      'A plumbing emergency is measured by damage per minute. The caller with a burst pipe is standing in it, and the longer the phone rings the more of the house is affected, which is why that caller rarely leaves a voicemail and rarely calls back.',
     forWhom:
       'Plumbing and drainage companies taking emergency work, from a one-van operation to a multi-crew shop with a rota, including those covering commercial contracts with a response obligation.',
-    triageTitle: 'What counts as a plumbing emergency',
+    triageTitle: 'What counts as a plumbing emergency?',
     triageLead:
       'Water is the test, not the word emergency. These are the categories most plumbing desks are given:',
     triage: [
@@ -134,15 +134,15 @@ export const trades = [
         body: 'A dripping tap, a slow drain, a quote for a bathroom, a boiler service. Booked into the diary and left there.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your company name and confirm the address is one you cover.',
-      'Establish whether water is still escaping, and whether the caller has found and closed the stop tap. If they have not, they are talked through finding it before anything else — that is a safety and damage question, not a sales one.',
+      'Establish whether water is still escaping, and whether the caller has found and closed the stop tap. If they have not, they are talked through finding it before anything else, that is a safety and damage question, not a sales one.',
       'Record what the caller can see rather than what they think the cause is: where the water is coming from, how long it has been going, which floor, whether there is a ceiling involved.',
-      'Apply your escalation rule and reach the on-call plumber by the route you set, with the detail they need to decide whether to get out of bed — not a name and the word leak.',
+      'Apply your escalation rule and reach the on-call plumber by the route you set, with the detail they need to decide whether to get out of bed, not a name and the word leak.',
       'Routine calls are booked, and quote enquiries are captured with enough information that the callback is a conversation rather than a second interview.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Freeze weeks are covered',
@@ -160,7 +160,7 @@ export const trades = [
     faq: [
       {
         q: 'Who decides what counts as an emergency?',
-        a: 'You do, in writing, before the desk goes live. Most plumbing rules come down to active water, loss of an essential service, and active property damage — but a commercial contract with a response obligation changes the list, and so does a landlord client with out-of-hours duties.',
+        a: 'You do, in writing, before the desk goes live. Most plumbing rules come down to active water, loss of an essential service, and active property damage, but a commercial contract with a response obligation changes the list, and so does a landlord client with out-of-hours duties.',
       },
       {
         q: 'Will the agent tell the caller to turn the water off?',
@@ -195,7 +195,7 @@ export const trades = [
       'Electrical calls split in an unusual way. The urgent ones are a safety matter before they are a job, and the profitable ones — a panel upgrade, a rewire, an EV charger installation — arrive in the middle of the afternoon while the electrician is on a ladder and cannot pick up.',
     forWhom:
       'Electrical contractors doing domestic and small commercial work, including those on call for landlords, letting agents or facilities contracts.',
-    triageTitle: 'What counts as an electrical emergency',
+    triageTitle: 'What counts as an electrical emergency?',
     triageLead:
       'The first sort is safety, not scheduling. A desk working an electrical line is given a short list of words that stop the normal script:',
     triage: [
@@ -212,7 +212,7 @@ export const trades = [
         body: 'Consumer unit upgrades, rewires, EV charger installations, EICR reports, extra circuits for an extension. These are the calls that pay for the cover, and they arrive during the working day.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your company name, confirm the address is inside your area, and listen for the words on your stop list before running the normal questions.',
       'Where a hazard is described, deliver your safety instruction first and record the caller’s own words rather than a summary. "It smells like burning plastic near the kitchen socket" is evidence; "electrical fault" is not.',
@@ -220,7 +220,7 @@ export const trades = [
       'Escalate hazard calls by the route you set, and tell the caller what will happen and roughly when.',
       'For quote work, take the job properly — property age, what the customer wants, whether there is a deadline such as a sale or an inspection — so the callback can be priced rather than restarted.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'The daytime quote call gets answered',
@@ -273,7 +273,7 @@ export const trades = [
       'Roofing demand does not arrive steadily. It arrives with the weather — a storm passes through on Tuesday night and Wednesday brings a week of calls in a single morning, from people whose ceilings are already marked.',
     forWhom:
       'Roofing contractors doing repair and replacement work, including storm and insurance work, where the owner is usually on a roof and the phone is in a van.',
-    triageTitle: 'What counts as a roofing emergency',
+    triageTitle: 'What counts as a roofing emergency?',
     triageLead:
       'Water inside the building is the line. Everything else is a job with a date on it:',
     triage: [
@@ -290,16 +290,16 @@ export const trades = [
         body: 'Full replacements, flat roof renewals, insurance claims and surveys. The slowest calls and the largest invoices, and the ones most often lost because nobody answered during a working day.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your company name and confirm the property is inside your area.',
       'Establish whether water is entering the building right now, and whether the caller can safely contain it. That single answer decides which pile the call goes in.',
-      'Take what the caller can see from the ground — which part of the roof, what came off, whether there is scaffolding already up, how old the roof is if they know.',
+      'Take what the caller can see from the ground, which part of the roof, what came off, whether there is scaffolding already up, how old the roof is if they know.',
       'Record the property type and height, because a bungalow and a three-storey terrace are different jobs before anyone quotes.',
       'Ask whether an insurance claim is involved, so the paperwork conversation starts on the first call rather than the third.',
       'Escalate by your rule or book the inspection, and leave the job written up where your team already looks for work.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Storm days get answered',
@@ -352,7 +352,7 @@ export const trades = [
       'Construction is the trade where the emergency is not the problem. The problem is that the calls that matter — a tender invitation, an architect with a project, a client ready to start — all arrive between eight and five, which is exactly when the phone is in a pocket on a noisy site.',
     forWhom:
       'Main contractors, builders, fit-out and specialist trade firms where the person who wins work is also the person running the site.',
-    triageTitle: 'What a construction desk sorts',
+    triageTitle: 'What does a construction desk sort?',
     triageLead:
       'The sorting here is commercial rather than urgent. Most construction desks run three lanes:',
     triage: [
@@ -369,7 +369,7 @@ export const trades = [
         body: 'Recruitment calls, sales calls and the ones that are not worth your afternoon. Filtered out, logged, and not passed on.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your company name, and identify quickly whether this is new work, a live job, or neither.',
       'For new work, run your qualification questions: type of project, location, approximate value or size, when it starts, who else is involved, and whether there are drawings or a specification already.',
@@ -377,7 +377,7 @@ export const trades = [
       'Capture the caller’s preferred callback window, because a developer who cannot reach you twice will call the next contractor.',
       'Write it up where your team already works, so the enquiry is in the pipeline rather than in somebody’s phone.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Tender invitations stop being missed',
@@ -430,7 +430,7 @@ export const trades = [
       'Property is unusual because the same number carries two completely different calls. One is an applicant who is ringing three agencies and will register with whoever answers. The other is a tenant at eleven at night with water coming through a light fitting, and a landlord obligation attached to the answer.',
     forWhom:
       'Sales and lettings agencies, property managers and block managers, including those carrying out-of-hours obligations for landlords or freeholders.',
-    triageTitle: 'How the two lines get sorted',
+    triageTitle: 'How do the two lines get sorted?',
     triageLead:
       'The first question is which business the call belongs to, because the rules after that are different:',
     triage: [
@@ -447,7 +447,7 @@ export const trades = [
         body: 'Viewing requests, valuation enquiries, applicants and landlords looking for an agent. Speed decides these. A viewing booked at eight in the evening is a viewing your competitor did not get.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your agency name, and establish immediately whether the caller is a tenant, an applicant, a landlord or a contractor.',
       'For a tenant, take the property address and the tenancy reference if they have it, then work your emergency definition — is there water, heat, power or security involved.',
@@ -455,7 +455,7 @@ export const trades = [
       'For an applicant, book the viewing or register the enquiry while they are still on the phone, with budget, area and timescale captured.',
       'Everything is written into your system against the right property, so the morning starts with a diary rather than a voicemail list.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'The evening applicant becomes a viewing',
@@ -505,10 +505,10 @@ export const trades = [
       accent: 'is give an opinion.',
     },
     intro:
-      'A medical answering service is defined by its boundary rather than its script. Agents take calls, book appointments and follow a practice protocol — and they do not assess symptoms, advise, or decide how serious anything is. Everything else is built around holding that line.',
+      'A medical answering service is defined by its boundary rather than its script. Agents take calls, book appointments and follow a practice protocol, and they do not assess symptoms, advise, or decide how serious anything is. Everything else is built around holding that line.',
     forWhom:
       'GP surgeries, clinics, specialty practices and telehealth groups running their own front desk, including those with an on-call clinician out of hours. Dental practices run a different protocol and have their own desk.',
-    triageTitle: 'What the desk does, and what it will not',
+    triageTitle: 'What will the desk do, and what will it not?',
     triageLead: 'The split is simple and it is not negotiable:',
     triage: [
       {
@@ -524,7 +524,7 @@ export const trades = [
         body: 'Clinical advice, symptom assessment, reassurance about whether something can wait, or any sentence that could be read as triage. If a call goes beyond the protocol, it goes to a clinician.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in the practice name with the greeting you supply.',
       'Identify the patient against your system, and confirm the detail your practice uses for that.',
@@ -532,7 +532,7 @@ export const trades = [
       'Otherwise, book, move or cancel the appointment in your own system, respecting the rules that govern which clinician and which appointment type.',
       'Record the call against the patient record the way your practice requires, so the morning list and the notes agree.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Reception stops choosing between the desk and the phone',
@@ -554,7 +554,7 @@ export const trades = [
       },
       {
         q: 'Is the service HIPAA compliant?',
-        a: 'Compliance is an arrangement, not a badge. What matters is what data the desk touches, where it is stored, what the agreement says and what is logged — and that is written down and signed before the desk goes live rather than claimed on a web page. Practices outside the United States have their own equivalent, and the same applies.',
+        a: 'Compliance is an arrangement, not a badge. What matters is what data the desk touches, where it is stored, what the agreement says and what is logged, and that is written down and signed before the desk goes live rather than claimed on a web page. Practices outside the United States have their own equivalent, and the same applies.',
       },
       {
         q: 'Can you book into our practice management system?',
@@ -585,7 +585,7 @@ export const trades = [
       'Property management is the only service business where the customer has your number because they live in the building. Maintenance calls do not respect office hours, and the manager who answers them at eleven at night is the same person opening viewings at nine.',
     forWhom:
       'Residential, HMO and mixed-portfolio property managers, letting agents and build-to-rent operators whose tenants call one number for everything.',
-    triageTitle: 'What counts as an emergency in a let property',
+    triageTitle: 'What counts as an emergency in a let property?',
     triageLead: 'Habitability and damage are the line, and your rule draws it:',
     triage: [
       {
@@ -601,7 +601,7 @@ export const trades = [
         body: 'Rent queries, notice periods, deposit questions, lease terms and anything a landlord is asking. These are recorded and routed to you rather than answered, because a wrong answer about a tenancy is a dispute rather than a callback.',
       },
     ],
-    flowTitle: 'How a tenant call runs',
+    flowTitle: 'How does a tenant call run?',
     flow: [
       'Answer in your agency name, with the greeting you supply.',
       'Identify the property and unit against your own system before anything else — a maintenance call that cannot be matched to an address is not a work order, it is a note.',
@@ -610,7 +610,7 @@ export const trades = [
       'For an emergency, call your contractors in your listed order and keep calling until one accepts, then tell the tenant what was arranged.',
       'Log the call as a work order in your system with what was said, so the morning starts with a queue rather than a voicemail box.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'The out-of-hours phone stops being yours',
@@ -640,7 +640,7 @@ export const trades = [
       },
       {
         q: 'Can you handle landlord calls as well as tenant calls?',
-        a: 'Yes, and they are usually routed differently. Landlords ask about statements, arrears, renewals and compliance dates, which are questions for you rather than for a desk — so those calls are captured with the detail you need and passed on.',
+        a: 'Yes, and they are usually routed differently. Landlords ask about statements, arrears, renewals and compliance dates, which are questions for you rather than for a desk, so those calls are captured with the detail you need and passed on.',
       },
       {
         q: 'Do you work in our own property management software?',
@@ -662,13 +662,13 @@ export const trades = [
     intro:
       'In a business of one to ten people, the phone competes with the work. Every call answered is an interruption and every call missed is a customer who rings the next number on the list, and there is no version of the day where one person does both well.',
     forWhom:
-      'Owner-run and small-team businesses — trades, consultants, agencies, clinics, local services — where the person who answers the phone is also the person doing the work.',
-    triageTitle: 'What happens to each kind of call',
+      'Owner-run and small-team businesses — trades, consultants, agencies, clinics, local services, where the person who answers the phone is also the person doing the work.',
+    triageTitle: 'What happens to each kind of call?',
     triageLead: 'Three piles, and you decide what goes in each:',
     triage: [
       {
         label: 'Put through',
-        body: 'The callers you always want: an existing client with a live job, anyone your list names, or a new enquiry over the value you set. The desk reaches you the way you have asked — and if you do not pick up, the caller is handled rather than dropped.',
+        body: 'The callers you always want: an existing client with a live job, anyone your list names, or a new enquiry over the value you set. The desk reaches you the way you have asked, and if you do not pick up, the caller is handled rather than dropped.',
       },
       {
         label: 'Taken and sent',
@@ -679,7 +679,7 @@ export const trades = [
         body: 'Sales calls, recruiters, cold outreach and the supplier chasing a decision you already made. Handled politely and not passed on, which is most of the reason the phone is a problem in the first place.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in your business name, with the greeting you wrote.',
       'Establish who is calling and what they want, in their words, without reading a script at them.',
@@ -688,7 +688,7 @@ export const trades = [
       'Deliver the message the way you chose, with the detail you asked for and nothing you did not.',
       'Keep the record, so at the end of the month you can see how many calls arrived, when, and what they were about.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'You stop choosing between the job and the phone',
@@ -741,7 +741,7 @@ export const trades = [
       'A dental front desk is a phone, a reception queue and a recall list being worked by the same person. The call that matters most — somebody in pain who will book today — arrives while that person is taking a payment with a patient standing in front of them.',
     forWhom:
       'General and specialist dental practices, including multi-site groups, with their own reception team and an on-call arrangement for out of hours.',
-    triageTitle: 'How dental calls are sorted',
+    triageTitle: 'How are dental calls sorted?',
     triageLead: 'Pain and swelling set the order, and your protocol decides the rest:',
     triage: [
       {
@@ -757,7 +757,7 @@ export const trades = [
         body: 'Any clinical advice — whether to take a painkiller, whether it can wait, what the problem might be. Agents say plainly that they cannot answer that and route it the way your protocol says. The line is written into the script and visible in the record.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in the practice name, with your greeting.',
       'Establish whether the caller is in pain, and ask the questions on your protocol sheet — no more and no fewer.',
@@ -766,7 +766,7 @@ export const trades = [
       'Offer the cancelled slot where one has come free, working your short-notice list before it goes to waste.',
       'Record what was said against the patient, so reception does not start the morning reconstructing the night.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Pain calls stop going to voicemail',
@@ -792,7 +792,7 @@ export const trades = [
       },
       {
         q: 'What happens with a knocked-out tooth at nine in the evening?',
-        a: 'Whatever your protocol says. The desk does not decide urgency, it recognises the category you have defined and follows the route attached to it — usually your on-call clinician, reached while the caller is still on the line.',
+        a: 'Whatever your protocol says. The desk does not decide urgency, it recognises the category you have defined and follows the route attached to it, usually your on-call clinician, reached while the caller is still on the line.',
       },
       {
         q: 'Can you work our recall and short-notice lists?',
@@ -819,8 +819,9 @@ export const trades = [
       'A chiropractic clinic runs on back-to-back appointments, which means the phone rings when every pair of hands in the building is already occupied. The new patient enquiry that pays for the week arrives during the adjustment that is paying for today.',
     forWhom:
       'Chiropractic, osteopathic and physiotherapy clinics running an appointment book, including single-practitioner clinics with no dedicated reception.',
-    triageTitle: 'What the desk does with each call',
-    triageLead: 'New patients and existing plans behave differently, so they are handled differently:',
+    triageTitle: 'What does the desk do with each call?',
+    triageLead:
+      'New patients and existing plans behave differently, so they are handled differently:',
     triage: [
       {
         label: 'New patient enquiry',
@@ -835,7 +836,7 @@ export const trades = [
         body: 'Anything clinical — whether an adjustment is suitable, what a symptom means, whether to keep an appointment after a flare-up — and anything about insurance decisions. Recorded and routed, never answered from the desk.',
       },
     ],
-    flowTitle: 'How the call runs',
+    flowTitle: 'How does the call run?',
     flow: [
       'Answer in the clinic name, with your greeting.',
       'Establish whether the caller is a new or existing patient, because almost everything after that differs.',
@@ -844,7 +845,7 @@ export const trades = [
       'Capture anything clinical or insurance-related as a question for the clinic, with enough detail that somebody can answer it without ringing back for context.',
       'Work the cancellation list when a slot frees up, so the gap is filled before the day starts.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'New patient calls get answered',
@@ -902,8 +903,8 @@ export const trades = [
     intro:
       'In a law firm the phone is the top of the funnel, and it is answered by whoever is free. That means the enquiry worth taking competes for attention with the one that was never going to qualify, and both are handled by someone billing their time to something else.',
     forWhom:
-      'Solicitors, law firms and chambers with inbound enquiry volume — personal injury, immigration, family, employment and conveyancing — where intake is done between other work.',
-    triageTitle: 'What the desk may and may not do',
+      'Solicitors, law firms and chambers with inbound enquiry volume — personal injury, immigration, family, employment and conveyancing, where intake is done between other work.',
+    triageTitle: 'What may the desk do, and what may it not?',
     triageLead: 'The boundary is the whole design, and it is not flexible:',
     triage: [
       {
@@ -919,7 +920,7 @@ export const trades = [
         body: 'Whether they have a case, what the law says, what they should do, what it is worth, or how long they have. An intake desk may collect and route, never advise. The line is written into the script, enforced in the tooling and visible in the transcript.',
       },
     ],
-    flowTitle: 'How an enquiry runs',
+    flowTitle: 'How does an enquiry run?',
     flow: [
       'Answer in the firm name, with your greeting.',
       'Establish the matter type and route it — a conveyancing enquiry and an injury enquiry do not need the same questions.',
@@ -928,7 +929,7 @@ export const trades = [
       'Book the consultation where your rule allows, or route the enquiry to the named fee earner with everything already captured.',
       'Record the enquiry and its source against the matter in your system, which is what makes marketing spend attributable later.',
     ],
-    changesTitle: 'What changes',
+    changesTitle: 'What changes once the desk is on?',
     changes: [
       {
         label: 'Intake stops being interruption work',
@@ -954,7 +955,7 @@ export const trades = [
       },
       {
         q: 'Can you run conflict checks?',
-        a: 'A desk can collect the names and record them for your check, which is the part that takes phone time. The check itself and the decision that follows stay inside the firm — that is a judgement with professional consequences attached.',
+        a: 'A desk can collect the names and record them for your check, which is the part that takes phone time. The check itself and the decision that follows stay inside the firm, that is a judgement with professional consequences attached.',
       },
       {
         q: 'Can you book consultations straight into a fee earner\u2019s diary?',

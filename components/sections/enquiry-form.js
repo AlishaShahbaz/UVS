@@ -44,12 +44,24 @@ import { Button, cn } from '@/design-system';
 /* Run first, matching the ordering the rest of the site uses. Operations is the
    primary offer, so it is the first option a visitor reads here too. */
 const HALVES = [
-  { value: 'run', label: 'Run — a queue to hold', hint: 'chat, voice, email, orders, data' },
+  {
+    value: 'run',
+    label: 'Run — a queue to hold',
+    hint: 'chat, voice, email, orders, data',
+  },
   { value: 'build', label: 'Build — a system to make', hint: 'AI, software or campaigns' },
   { value: 'unsure', label: 'Not sure yet', hint: 'that is a normal answer' },
 ];
 
-const EMPTY = { name: '', email: '', phone: '', company: '', half: '', message: '', website: '' };
+const EMPTY = {
+  name: '',
+  email: '',
+  phone: '',
+  company: '',
+  half: '',
+  message: '',
+  website: '',
+};
 
 export function EnquiryForm() {
   const [values, setValues] = useState(EMPTY);
@@ -66,7 +78,8 @@ export function EnquiryForm() {
     if (!values.email.trim()) next.email = 'We need an email address to reply to.';
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email))
       next.email = 'That address does not look right — check it for us?';
-    if (!values.message.trim()) next.message = 'Tell us what is going wrong, in your own words.';
+    if (!values.message.trim())
+      next.message = 'Tell us what is going wrong, in your own words.';
     else if (values.message.trim().length < 20)
       next.message = 'A little more detail helps us give you a useful answer.';
     return next;
@@ -161,21 +174,23 @@ export function EnquiryForm() {
         ref={doneRef}
         tabIndex={-1}
         role="status"
-        className="flex flex-col gap-4 rounded-panel border border-paper-edge bg-paper-sunk p-8"
+        className="rounded-panel border-paper-edge bg-paper-sunk flex flex-col gap-4 border p-8"
       >
         <p className="rule-eyebrow">Received</p>
         <p className="text-h3 font-medium [text-wrap:balance]">
           That is with us.{' '}
-          <span className="accent-phrase text-prose-soft">We reply within one business day.</span>
+          <span className="accent-phrase text-prose-soft">
+            We reply within one business day.
+          </span>
         </p>
-        <p className="measure text-micro leading-relaxed text-prose-soft">
-          A person reads every enquiry. If we are the wrong fit for what you described, we will say
-          so — and point you at who is not, where we can.
+        <p className="measure text-micro text-prose-soft leading-relaxed">
+          A person reads every enquiry. If we are the wrong fit for what you described, we
+          will say so — and point you at who is not, where we can.
         </p>
         <button
           type="button"
           onClick={() => setStatus('idle')}
-          className="w-fit text-micro text-prose underline decoration-paper-edge underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
+          className="text-micro text-prose decoration-paper-edge w-fit underline underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
         >
           Send another
         </button>
@@ -193,26 +208,29 @@ export function EnquiryForm() {
         ref={doneRef}
         tabIndex={-1}
         role="status"
-        className="flex flex-col gap-4 rounded-panel border border-paper-edge bg-paper-sunk p-8"
+        className="rounded-panel border-paper-edge bg-paper-sunk flex flex-col gap-4 border p-8"
       >
         <p className="rule-eyebrow">One more step</p>
         <p className="text-h3 font-medium [text-wrap:balance]">
           Your email app should have opened.{' '}
-          <span className="accent-phrase text-prose-soft">Press send and it reaches us.</span>
+          <span className="accent-phrase text-prose-soft">
+            Press send and it reaches us.
+          </span>
         </p>
-        <p className="measure text-micro leading-relaxed text-prose-soft">
-          Everything you typed is already in the message, addressed to us. Nothing else is needed.
+        <p className="measure text-micro text-prose-soft leading-relaxed">
+          Everything you typed is already in the message, addressed to us. Nothing else is
+          needed.
         </p>
 
-        <div className="flex flex-col gap-2 border-t border-paper-edge pt-5">
-          <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+        <div className="border-paper-edge flex flex-col gap-2 border-t pt-5">
+          <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
             Nothing opened?
           </p>
-          <p className="measure text-micro leading-relaxed text-prose-soft">
+          <p className="measure text-micro text-prose-soft leading-relaxed">
             Some desktop browsers have no mail app registered. Email us directly at{' '}
             <a
               href={`mailto:${company.email}`}
-              className="font-medium text-prose underline decoration-paper-edge underline-offset-4 hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
+              className="text-prose decoration-paper-edge font-medium underline underline-offset-4 hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
             >
               {company.email}
             </a>{' '}
@@ -224,14 +242,14 @@ export function EnquiryForm() {
           <button
             type="button"
             onClick={handOffToMailClient}
-            className="text-micro text-prose underline decoration-paper-edge underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
+            className="text-micro text-prose decoration-paper-edge underline underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
           >
             Try opening it again
           </button>
           <button
             type="button"
             onClick={() => setStatus('idle')}
-            className="text-micro text-prose-faint underline decoration-paper-edge underline-offset-4 transition-colors hover:text-prose"
+            className="text-micro text-prose-faint decoration-paper-edge hover:text-prose underline underline-offset-4 transition-colors"
           >
             Back to the form
           </button>
@@ -250,9 +268,9 @@ export function EnquiryForm() {
           ref={summaryRef}
           tabIndex={-1}
           role="alert"
-          className="flex flex-col gap-2 rounded-tile border border-paper-edge bg-paper-sunk p-5"
+          className="rounded-tile border-paper-edge bg-paper-sunk flex flex-col gap-2 border p-5"
         >
-          <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-[var(--accent)]">
+          <p className="text-eyebrow font-mono tracking-[0.16em] text-[var(--accent)] uppercase">
             {errorList.length} thing{errorList.length > 1 ? 's' : ''} to fix
           </p>
           <ul className="flex flex-col gap-1">
@@ -260,7 +278,7 @@ export function EnquiryForm() {
               <li key={field}>
                 <a
                   href={`#${field}`}
-                  className="text-micro text-prose-soft underline decoration-paper-edge underline-offset-4"
+                  className="text-micro text-prose-soft decoration-paper-edge underline underline-offset-4"
                 >
                   {message}
                 </a>
@@ -319,15 +337,15 @@ export function EnquiryForm() {
       </div>
 
       <fieldset className="flex flex-col gap-4" disabled={sending}>
-        <legend className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+        <legend className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
           Which half is this? — optional
         </legend>
-        <div className="grid gap-px overflow-hidden rounded-tile border border-paper-edge bg-paper-edge sm:grid-cols-3">
+        <div className="rounded-tile border-paper-edge bg-paper-edge grid gap-px overflow-hidden border sm:grid-cols-3">
           {HALVES.map((half) => (
             <label
               key={half.value}
               className={cn(
-                'group flex cursor-pointer flex-col gap-1 bg-paper p-5 transition-colors',
+                'group bg-paper flex cursor-pointer flex-col gap-1 p-5 transition-colors',
                 values.half === half.value ? 'bg-paper-sunk' : 'hover:bg-paper-sunk/60',
               )}
             >
@@ -356,9 +374,9 @@ export function EnquiryForm() {
                     )}
                   />
                 </span>
-                <span className="text-micro font-medium text-prose">{half.label}</span>
+                <span className="text-micro text-prose font-medium">{half.label}</span>
               </span>
-              <span className="pl-[1.625rem] text-micro text-prose-faint">{half.hint}</span>
+              <span className="text-micro text-prose-faint pl-[1.625rem]">{half.hint}</span>
             </label>
           ))}
         </div>
@@ -408,13 +426,15 @@ export function EnquiryForm() {
 
 function Field({ id, label, hint, error, as = 'input', className, ...props }) {
   const Tag = as;
-  const describedBy = [hint && `${id}-hint`, error && `${id}-error`].filter(Boolean).join(' ');
+  const describedBy = [hint && `${id}-hint`, error && `${id}-error`]
+    .filter(Boolean)
+    .join(' ');
 
   return (
     <div className="flex flex-col gap-2">
       <label
         htmlFor={id}
-        className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint"
+        className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase"
       >
         {label}
         {props.required && (
@@ -436,7 +456,7 @@ function Field({ id, label, hint, error, as = 'input', className, ...props }) {
         aria-invalid={error ? 'true' : undefined}
         aria-describedby={describedBy || undefined}
         className={cn(
-          'w-full rounded-tile border bg-paper px-4 py-3 text-body text-prose transition-colors placeholder:text-prose-faint focus:outline-none focus-visible:border-[var(--accent)] disabled:opacity-60',
+          'rounded-tile bg-paper text-body text-prose placeholder:text-prose-faint w-full border px-4 py-3 transition-colors focus:outline-none focus-visible:border-[var(--accent)] disabled:opacity-60',
           error ? 'border-[var(--accent)]' : 'border-paper-edge hover:border-prose-faint',
           as === 'textarea' && 'resize-y leading-relaxed',
           className,

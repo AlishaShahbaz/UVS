@@ -25,7 +25,11 @@ export const metadata = {
 };
 
 const longDate = (iso) =>
-  new Date(iso).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  new Date(iso).toLocaleDateString('en-AU', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
 
 export default function BlogIndexPage() {
   const ordered = [...posts].sort((a, b) => b.published.localeCompare(a.published));
@@ -72,13 +76,17 @@ export default function BlogIndexPage() {
             </div>
             <Headline
               level={1}
-              headline={{ lead: 'What we know about', accent: 'running other people’s queues.' }}
+              headline={{
+                lead: 'What we know about',
+                accent: 'running other people’s queues.',
+              }}
               className="max-w-[18ch]"
             />
             <Lead className="text-prose-inv-soft">
-              Guides to outsourcing operations — back office, customer support and compliance
-              desks. Written from running them rather than from a category overview, which means
-              they name the things that break as well as the things that work.
+              Guides to outsourcing operations — back office, customer support and
+              compliance desks. Written from running them rather than from a category
+              overview, which means they name the things that break as well as the things
+              that work.
             </Lead>
           </div>
         </Container>

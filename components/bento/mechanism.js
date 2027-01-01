@@ -54,7 +54,7 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
 
   return (
     <figure ref={ref} className={cn('flex flex-col gap-8', className)}>
-      <div className="relative rounded-panel border border-paper-edge bg-paper-sunk/60 p-6 sm:p-10">
+      <div className="rounded-panel border-paper-edge bg-paper-sunk/60 relative border p-6 sm:p-10">
         {/* The rail. Horizontal on desktop, vertical on small screens — a
             six-stage horizontal diagram is unreadable at 360px. */}
         <ol className="flex flex-col gap-0 sm:flex-row sm:items-start sm:gap-0">
@@ -71,13 +71,13 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                   {!isLast && (
                     <span
                       aria-hidden
-                      className="absolute left-1/2 top-3 hidden h-px w-full bg-paper-edge sm:block"
+                      className="bg-paper-edge absolute top-3 left-1/2 hidden h-px w-full sm:block"
                     />
                   )}
                   {!isLast && (
                     <motion.span
                       aria-hidden
-                      className="absolute left-1/2 top-3 hidden h-px bg-[var(--accent)] sm:block"
+                      className="absolute top-3 left-1/2 hidden h-px bg-[var(--accent)] sm:block"
                       initial={false}
                       animate={{ width: lit && (still || i < active) ? '100%' : '0%' }}
                       transition={{ duration: STAGE_MS / 1600, ease: [0.22, 1, 0.36, 1] }}
@@ -87,7 +87,7 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                   {!isLast && (
                     <span
                       aria-hidden
-                      className="absolute left-3 top-6 h-full w-px bg-paper-edge sm:hidden"
+                      className="bg-paper-edge absolute top-6 left-3 h-full w-px sm:hidden"
                     />
                   )}
 
@@ -100,15 +100,13 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                         : 'border-paper-edge bg-paper',
                     )}
                     animate={
-                      !still && i === active
-                        ? { scale: [1, 1.18, 1] }
-                        : { scale: 1 }
+                      !still && i === active ? { scale: [1, 1.18, 1] } : { scale: 1 }
                     }
                     transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <span
                       className={cn(
-                        'font-mono text-[9px] font-semibold leading-none',
+                        'font-mono text-[9px] leading-none font-semibold',
                         lit ? 'text-paper' : 'text-prose-faint',
                       )}
                     >
@@ -118,10 +116,10 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                 </div>
 
                 {/* Label */}
-                <div className="flex-1 pb-6 sm:pb-0 sm:pr-4">
+                <div className="flex-1 pb-6 sm:pr-4 sm:pb-0">
                   <p
                     className={cn(
-                      'font-mono text-eyebrow uppercase tracking-[0.12em] transition-colors duration-500',
+                      'text-eyebrow font-mono tracking-[0.12em] uppercase transition-colors duration-500',
                       lit ? 'text-prose' : 'text-prose-faint',
                     )}
                   >
@@ -133,9 +131,9 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
                     <div className="mt-3 flex items-start gap-2">
                       <span
                         aria-hidden
-                        className="mt-1.5 block h-4 w-3 shrink-0 rounded-bl-sm border-b border-l border-dashed border-paper-edge"
+                        className="border-paper-edge mt-1.5 block h-4 w-3 shrink-0 rounded-bl-sm border-b border-l border-dashed"
                       />
-                      <span className="inline-flex items-center rounded-full border border-dashed border-paper-edge px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-prose-faint">
+                      <span className="border-paper-edge text-prose-faint inline-flex items-center rounded-full border border-dashed px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] uppercase">
                         {branchLabel}
                       </span>
                     </div>
@@ -150,8 +148,11 @@ export function Mechanism({ nodes = [], branchAt, branchLabel, notes = [], class
       {notes.length > 0 && (
         <figcaption className="grid gap-x-8 gap-y-4 sm:grid-cols-3">
           {notes.map((note, i) => (
-            <p key={i} className="text-micro leading-relaxed text-prose-soft">
-              <span aria-hidden className="mr-2 font-mono text-eyebrow text-[var(--accent)]">
+            <p key={i} className="text-micro text-prose-soft leading-relaxed">
+              <span
+                aria-hidden
+                className="text-eyebrow mr-2 font-mono text-[var(--accent)]"
+              >
                 {String(i + 1).padStart(2, '0')}
               </span>
               {note}

@@ -84,13 +84,13 @@ export function Logo({
       <Mark size={size} className={markClassName} />
       <span className="flex flex-col">
         <span
-          className="font-mono font-semibold leading-none tracking-[0.2em] text-prose"
+          className="text-prose font-mono leading-none font-semibold tracking-[0.2em]"
           style={{ fontSize: Math.max(11, size * 0.46) }}
         >
           UVS
         </span>
         {descriptor && (
-          <span className="mt-1 font-mono text-[0.5rem] uppercase leading-none tracking-[0.22em] text-prose-faint">
+          <span className="text-prose-faint mt-1 font-mono text-[0.5rem] leading-none tracking-[0.22em] uppercase">
             Universal Virtual Support
           </span>
         )}

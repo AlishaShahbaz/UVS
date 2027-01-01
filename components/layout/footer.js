@@ -18,26 +18,26 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer data-register="ink" className="border-t border-ink-edge">
+    <footer data-register="ink" className="border-ink-edge border-t">
       <Container size="wide" className="pt-16 pb-10 md:pt-24 md:pb-12">
         {/* The model, restated. */}
-        <div className="grid gap-10 border-b border-paper-edge pb-14 md:grid-cols-[1.2fr_1fr] md:gap-16">
+        <div className="border-paper-edge grid gap-10 border-b pb-14 md:grid-cols-[1.2fr_1fr] md:gap-16">
           <div className="flex flex-col gap-6">
             {/* Full lockup here — 40px is the size at which the descriptor is
                 legible, so the footer is where the company name is spelled out. */}
             <Logo size={40} descriptor />
-            <p className="text-h2 font-medium leading-[1.05] [text-wrap:balance]">
+            <p className="text-h2 leading-[1.05] font-medium [text-wrap:balance]">
               We build the system.{' '}
               <span className="accent-phrase text-prose-soft">Then we run it.</span>
             </p>
           </div>
           <div className="flex flex-col justify-end gap-4">
-            <p className="text-micro leading-relaxed text-prose-soft measure">
+            <p className="text-micro text-prose-soft measure leading-relaxed">
               {company.positioning.body}
             </p>
             <Link
               href="/contact"
-              className="inline-flex w-fit items-center gap-2 rounded-full bg-prose px-6 py-3 text-micro font-medium text-paper transition-opacity hover:opacity-90"
+              className="bg-prose text-micro text-paper inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 font-medium transition-opacity hover:opacity-90"
             >
               Start a conversation
               <span aria-hidden>→</span>
@@ -46,10 +46,13 @@ export function Footer() {
         </div>
 
         {/* The index. */}
-        <nav aria-label="Footer" className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <nav
+          aria-label="Footer"
+          className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4"
+        >
           {footerNav.map((column) => (
             <div key={column.title}>
-              <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+              <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
                 {column.title}
               </p>
               <ul className="mt-4 flex flex-col gap-2.5">
@@ -57,7 +60,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-micro text-prose-soft transition-colors hover:text-prose"
+                      className="text-micro text-prose-soft hover:text-prose transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -82,15 +85,15 @@ export function Footer() {
             socials to the far right edge, leaving a void across the middle.
             Three blocks of unequal width read better evenly distributed than
             snapped to a column track. */}
-        <div className="flex flex-col gap-8 border-t border-paper-edge pt-10 lg:flex-row lg:items-start lg:justify-around lg:gap-10">
+        <div className="border-paper-edge flex flex-col gap-8 border-t pt-10 lg:flex-row lg:items-start lg:justify-around lg:gap-10">
           {company.emails.map((route) => (
             <div key={route.key} className="flex flex-col gap-2">
-              <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+              <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
                 {route.label}
               </p>
               <a
                 href={`mailto:${route.address}`}
-                className="break-all text-micro text-prose-soft transition-colors hover:text-prose"
+                className="text-micro text-prose-soft hover:text-prose break-all transition-colors"
               >
                 {route.address}
               </a>
@@ -98,7 +101,7 @@ export function Footer() {
           ))}
 
           <div className="flex flex-col gap-2">
-            <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+            <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
               Elsewhere
             </p>
             <SocialLinks size={19} />
@@ -106,7 +109,7 @@ export function Footer() {
         </div>
 
         {/* Copyright alone, centred — the only thing left in the bottom bar. */}
-        <div className="mt-10 border-t border-paper-edge pt-8 text-micro text-prose-faint">
+        <div className="border-paper-edge text-micro text-prose-faint mt-10 border-t pt-8">
           <p className="text-center">
             © {year} {company.name}. All rights reserved.
           </p>

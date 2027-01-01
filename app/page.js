@@ -68,7 +68,7 @@ export default function HomePage() {
          adds on top. */
       ...organizationSchema,
       description:
-        'Support and AI engineering. We build the systems — AI, software and campaigns — then staff the queues those systems create.',
+        'Support and AI engineering. We build the systems: AI, software and campaigns. Then we staff the queues those systems create.',
       numberOfEmployees: {
         '@type': 'QuantitativeValue',
         minValue: 500,
@@ -112,7 +112,7 @@ export default function HomePage() {
               {/* The company name sits here rather than only in the header.
                   "UVS" is a short form nobody arriving from an ad has seen
                   before, and the headline is a positioning line rather than an
-                  introduction — so without this, a first-time visitor did not
+                  introduction, so without this, a first-time visitor did not
                   learn the actual name until the footer. It stands alone: the
                   headline and lead directly beneath already say what the
                   company does, so a category label here only competes with them. */}
@@ -127,7 +127,7 @@ export default function HomePage() {
               <Lead className="text-prose-inv-soft">
                 Most vendors sell you one half. An agency builds the system and hands you
                 the queue it creates. A BPO staffs the queue and has no way to reduce it. We
-                do both — which is why the seam between them is the part we care most about.
+                do both, which is why the seam between them is the part we care most about.
               </Lead>
 
               <div className="flex flex-wrap items-center gap-3">
@@ -149,7 +149,7 @@ export default function HomePage() {
                   <Link
                     href="#dispatch"
                     aria-describedby="dispatch-preview"
-                    className="border-ink-edge hover:bg-ink-lift group-focus-within/dispatch:bg-ink-lift text-micro flex items-center gap-3 rounded-full border py-2 pr-5 pl-2 transition-colors hover:border-[var(--accent-lift)] group-focus-within/dispatch:border-[var(--accent-lift)]"
+                    className="border-ink-edge hover:bg-ink-lift group-focus-within/dispatch:bg-ink-lift text-micro flex items-center gap-3 rounded-full border py-2 pr-5 pl-2 transition-colors group-focus-within/dispatch:border-[var(--accent-lift)] hover:border-[var(--accent-lift)]"
                   >
                     <span className="text-ink flex items-center gap-1.5 rounded-full bg-[var(--accent-lift)] px-2.5 py-1 font-mono text-[10px] font-medium tracking-[0.14em] uppercase">
                       <span aria-hidden className="relative flex h-1.5 w-1.5">
@@ -186,7 +186,11 @@ export default function HomePage() {
 
                       <ul className="bg-ink-edge grid gap-px sm:grid-cols-2">
                         {DISPATCH_DESKS.map((desk) => (
-                          <li key={desk.slug} data-accent={desk.accent} className="bg-ink-lift">
+                          <li
+                            key={desk.slug}
+                            data-accent={desk.accent}
+                            className="bg-ink-lift"
+                          >
                             <Link
                               href={`/operations/${desk.slug}`}
                               className="group/desk hover:bg-ink flex h-full flex-col gap-2.5 p-5 transition-colors"
@@ -300,10 +304,10 @@ export default function HomePage() {
                   <span className="accent-phrase">Booked, allocated, closed out.</span>
                 </h2>
                 <p className="measure text-micro text-prose-soft leading-relaxed">
-                  Trained dispatchers and taxi controllers working inside your own
-                  platform, in your company name — bookings, chauffeur and driver
-                  allocation, flight and board monitoring, and the changes nobody planned
-                  for. Nights and peaks, or the whole week.
+                  Trained dispatchers and taxi controllers working inside your own platform,
+                  in your company name — bookings, chauffeur and driver allocation, flight
+                  and board monitoring, and the changes nobody planned for. Nights and
+                  peaks, or the whole week.
                 </p>
 
                 <ul className="grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
@@ -369,8 +373,8 @@ export default function HomePage() {
       <IntentSection
         intent="understand"
         eyebrowOverride="The handoff"
-        headline={{ lead: 'The interesting part is', accent: 'where the two halves meet.' }}
-        lead="A system built honestly will refuse, escalate and hold things at a gate. That produces a queue of exactly the work it decided not to handle — and a vendor who only sells software has every incentive to make that queue somebody else's problem."
+        headline={{ lead: 'Where do the two halves', accent: 'actually meet?' }}
+        lead="A system built honestly will refuse, escalate and hold things at a gate. That produces a queue of exactly the work it decided not to handle, and a vendor who only sells software has every incentive to make that queue somebody else's problem."
         containerSize="wide"
         register="sunk"
       >
@@ -415,7 +419,7 @@ export default function HomePage() {
       {/* ── QUALIFY — the niche layer, on the homepage. ────────────────── */}
       <IntentSection
         intent="qualify"
-        headline={{ lead: 'Start with your business,', accent: 'not our service list.' }}
+        headline={{ lead: 'Which half is', accent: 'your problem in?' }}
         lead="Every service page names the business types it was built for, and says who it is not for. If your week is described on one of these pages, the rest of the site will make sense. If it is not, we would rather you found out here."
         containerSize="wide"
       >
@@ -456,13 +460,13 @@ export default function HomePage() {
             <Headline
               level={2}
               headline={{
-                lead: `${spell(operations.length, true)} desks.`,
-                accent: 'Each one a queue with a number on it.',
+                lead: `${spell(operations.length, true)} desks. Which queue is yours?`,
+                accent: '',
               }}
               className="max-w-4xl"
             />
             <Lead className="text-prose-inv-soft">
-              What you buy is a response window that holds under load — not a headcount. The
+              What you buy is a response window that holds under load, not a headcount. The
               AI layer takes the repetitive share, trained people take the rest, and the
               split between them is measured and reported weekly rather than asserted here.
             </Lead>
@@ -519,8 +523,8 @@ export default function HomePage() {
       <IntentSection
         intent="evaluate"
         eyebrowOverride="What arrives"
-        headline={{ lead: 'What a desk sends you,', accent: 'not what we say about it.' }}
-        lead="Three things every client gets: the message as it lands, the morning report, and the rule they wrote. Sample data — a company and a caller that do not exist — but the shape is the real one."
+        headline={{ lead: 'What does a desk', accent: 'actually send you?' }}
+        lead="Three things every client gets: the message as it lands, the morning report, and the rule they wrote. Sample data — a company and a caller that do not exist, but the shape is the real one."
         containerSize="wide"
       >
         <WhatYouGet />
@@ -531,7 +535,7 @@ export default function HomePage() {
       <IntentSection
         intent="evaluate"
         eyebrowOverride="Build"
-        headline={{ lead: 'And the systems that', accent: 'make the desk cheaper to run.' }}
+        headline={{ lead: 'Which systems make', accent: 'the desk cheaper to run?' }}
         lead="Every desk above gets more affordable as more of its volume is absorbed automatically. That is what this half builds — plus the campaigns that fill the queue in the first place."
         containerSize="wide"
         register="sunk"

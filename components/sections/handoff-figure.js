@@ -70,7 +70,7 @@ export function HandoffFigure({ className }) {
 
   return (
     <figure ref={ref} className={cn('flex flex-col gap-6', className)}>
-      <div className="relative overflow-hidden rounded-panel border border-paper-edge bg-paper-sunk/50 px-5 py-8 sm:px-8 sm:py-10">
+      <div className="rounded-panel border-paper-edge bg-paper-sunk/50 relative overflow-hidden border px-5 py-8 sm:px-8 sm:py-10">
         {/* The seam. Vertical, centred, and the most prominent line here. */}
         <div
           aria-hidden
@@ -78,7 +78,7 @@ export function HandoffFigure({ className }) {
         />
         <div
           aria-hidden
-          className="absolute left-1/2 top-3 -translate-x-1/2 bg-paper-sunk px-2 font-mono text-[9px] uppercase tracking-[0.24em] text-[var(--accent)]"
+          className="bg-paper-sunk absolute top-3 left-1/2 -translate-x-1/2 px-2 font-mono text-[9px] tracking-[0.24em] text-[var(--accent)] uppercase"
         >
           the seam
         </div>
@@ -98,9 +98,9 @@ export function HandoffFigure({ className }) {
 
           {/* The crossing. Drawn as a real elbow so the causality is visible. */}
           <div aria-hidden className="relative -my-5 h-10">
-            <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 border-l border-dashed border-[var(--accent)]" />
-            <div className="absolute left-1/2 top-1/2 flex -translate-y-1/2 translate-x-3 items-center gap-2">
-              <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-[var(--accent)]">
+            <div className="absolute top-0 left-1/2 h-full w-px -translate-x-1/2 border-l border-dashed border-[var(--accent)]" />
+            <div className="absolute top-1/2 left-1/2 flex translate-x-3 -translate-y-1/2 items-center gap-2">
+              <span className="font-mono text-[9px] tracking-[0.14em] text-[var(--accent)] uppercase">
                 refusals, escalations, gates
               </span>
             </div>
@@ -120,32 +120,42 @@ export function HandoffFigure({ className }) {
           />
         </div>
 
-        <div className="mt-8 flex items-center justify-center gap-3 border-t border-paper-edge pt-5">
+        <div className="border-paper-edge mt-8 flex items-center justify-center gap-3 border-t pt-5">
           <span aria-hidden className="h-px w-6 bg-[var(--accent)]" />
-          <span className="text-center font-mono text-eyebrow uppercase tracking-[0.16em] text-prose">
+          <span className="text-eyebrow text-prose text-center font-mono tracking-[0.16em] uppercase">
             One outcome for the customer
           </span>
           <span aria-hidden className="h-px w-6 bg-[var(--accent)]" />
         </div>
       </div>
 
-      <figcaption className="measure text-micro leading-relaxed text-prose-faint">
-        Proportions here are illustrative, not a claim. The share of work that crosses the seam
-        depends on your volume and your escalation rules — we measure it during a pilot and report
-        it weekly rather than quoting an industry figure.
+      <figcaption className="measure text-micro text-prose-faint leading-relaxed">
+        Proportions here are illustrative, not a claim. The share of work that crosses the
+        seam depends on your volume and your escalation rules — we measure it during a pilot
+        and report it weekly rather than quoting an industry figure.
       </figcaption>
     </figure>
   );
 }
 
-function Lane({ label, stages, offset, emphasised, tick, running, tokens, laneIndex, dotClass }) {
+function Lane({
+  label,
+  stages,
+  offset,
+  emphasised,
+  tick,
+  running,
+  tokens,
+  laneIndex,
+  dotClass,
+}) {
   return (
     <div className={cn('flex flex-col gap-3', offset && 'sm:pl-[18%]')}>
       <div className="flex items-center gap-2.5">
         <span aria-hidden className={cn('h-1.5 w-1.5 rounded-full', dotClass)} />
         <span
           className={cn(
-            'font-mono text-eyebrow uppercase tracking-[0.16em]',
+            'text-eyebrow font-mono tracking-[0.16em] uppercase',
             emphasised ? 'text-prose' : 'text-prose-faint',
           )}
         >
@@ -158,7 +168,7 @@ function Lane({ label, stages, offset, emphasised, tick, running, tokens, laneIn
         <span
           aria-hidden
           className={cn(
-            'absolute left-2 right-2 top-2 h-px',
+            'absolute top-2 right-2 left-2 h-px',
             emphasised ? 'bg-[var(--accent)] opacity-40' : 'bg-paper-edge',
           )}
         />
@@ -170,7 +180,7 @@ function Lane({ label, stages, offset, emphasised, tick, running, tokens, laneIn
               className={cn(
                 'relative z-10 block h-4 w-4 rounded-full border-2',
                 emphasised
-                  ? 'border-[var(--accent)] bg-paper-sunk'
+                  ? 'bg-paper-sunk border-[var(--accent)]'
                   : 'border-paper-edge bg-paper-sunk',
               )}
             >
@@ -183,8 +193,8 @@ function Lane({ label, stages, offset, emphasised, tick, running, tokens, laneIn
             </span>
             <span
               className={cn(
-                'pr-3 text-[10px] uppercase leading-tight tracking-[0.1em]',
-                emphasised ? 'font-mono text-prose-soft' : 'font-mono text-prose-faint',
+                'pr-3 text-[10px] leading-tight tracking-[0.1em] uppercase',
+                emphasised ? 'text-prose-soft font-mono' : 'text-prose-faint font-mono',
               )}
             >
               {stage}
@@ -199,7 +209,8 @@ function Lane({ label, stages, offset, emphasised, tick, running, tokens, laneIn
             const age = tick - token.id;
             if (age < 0 || age > TOTAL_STEPS) return null;
 
-            const onThisLane = laneIndex === 0 ? age <= 2 || !token.diverts : token.diverts && age > 2;
+            const onThisLane =
+              laneIndex === 0 ? age <= 2 || !token.diverts : token.diverts && age > 2;
             if (!onThisLane) return null;
 
             const pos = laneIndex === 0 ? Math.min(age, 3) : Math.min(age - 2, 3);

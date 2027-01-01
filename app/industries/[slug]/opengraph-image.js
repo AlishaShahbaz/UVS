@@ -14,14 +14,25 @@ export function generateStaticParams() {
 export async function generateImageMetadata({ params }) {
   const { slug } = await params;
   const niche = nicheBySlug[slug];
-  return [{ id: slug, size: OG_SIZE, contentType: OG_CONTENT_TYPE, alt: niche?.who ?? 'Universal Virtual Support' }];
+  return [
+    {
+      id: slug,
+      size: OG_SIZE,
+      contentType: OG_CONTENT_TYPE,
+      alt: niche?.who ?? 'Universal Virtual Support',
+    },
+  ];
 }
 
 export default async function Image({ params }) {
   const { slug } = await params;
   const niche = nicheBySlug[slug];
   if (!niche) {
-    return renderOgImage({ eyebrow: 'Industry', title: 'Universal Virtual Support', accent: 'slate' });
+    return renderOgImage({
+      eyebrow: 'Industry',
+      title: 'Universal Virtual Support',
+      accent: 'slate',
+    });
   }
   return renderOgImage({
     eyebrow: 'Built for',

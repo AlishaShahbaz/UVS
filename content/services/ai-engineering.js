@@ -76,7 +76,7 @@ export const aiEngineering = [
           trigger:
             'Rate confirmations and BOLs are re-keyed from PDF into a TMS that was written a decade ago.',
           built:
-            'Extraction into your TMS on its own terms — file drop, EDI or a legacy endpoint — with exceptions surfaced rather than silently corrected.',
+            'Extraction into your TMS on its own terms: file drop, EDI or a legacy endpoint — with exceptions surfaced rather than silently corrected.',
           edge: 'We integrate with the system of record you have, not the one a modern architecture diagram assumes.',
         },
         {
@@ -312,7 +312,7 @@ export const aiEngineering = [
             'Dispatchers spend the first three hours of every day making check calls and updating loads.',
           built:
             'An agent that runs status checks, updates the TMS and escalates only the loads that are actually off-plan.',
-          edge: 'It escalates on a rule you set — hours late, not "seems concerning".',
+          edge: 'It escalates on a rule you set: hours late, not "seems concerning".',
         },
         {
           niche: 'ecommerce',
@@ -510,7 +510,7 @@ export const aiEngineering = [
       },
       {
         q: 'Can it work with the tools we already use?',
-        a: 'Anything with an API — Zendesk, Intercom, HubSpot, Salesforce, Shopify, Stripe, Slack, your own systems. Where there is no API we build the integration layer, and where the system is old we accept its terms rather than assume modern ones.',
+        a: 'Anything with an API: Zendesk, Intercom, HubSpot, Salesforce, Shopify, Stripe, Slack, your own systems. Where there is no API we build the integration layer, and where the system is old we accept its terms rather than assume modern ones.',
       },
       {
         q: 'How much supervision does this need?',
@@ -670,7 +670,7 @@ export const aiEngineering = [
         },
         {
           title: 'Handoff by rule',
-          body: 'Transfer happens on conditions you define — call type, caller value, an explicit request — not on a confidence score the model calculates about itself.',
+          body: 'Transfer happens on conditions you define: call type, caller value, an explicit request — not on a confidence score the model calculates about itself.',
         },
         {
           title: 'Every call in writing',
@@ -803,7 +803,7 @@ export const aiEngineering = [
 
     handoff: {
       headline: 'Someone still has to take the transfer.',
-      body: 'A voice agent set up honestly transfers more calls, not fewer — the ones needing judgement, the upset caller, the deal worth a person. That only works if a trained human is reachable when it happens. We run that line as well, which is the reason we can set transfer rules at the right threshold instead of the flattering one.',
+      body: 'A voice agent set up honestly transfers more calls, not fewer: the ones needing judgement, the upset caller, the deal worth a person. That only works if a trained human is reachable when it happens. We run that line as well, which is the reason we can set transfer rules at the right threshold instead of the flattering one.',
       operation: 'voice-calls',
     },
 

@@ -12,7 +12,7 @@
  * with "the United Kingdom" and the page still read correctly, the page is not
  * worth having. What makes these pages Australian is the roster, the law the
  * contract sits under, the holidays that differ by state, and the things
- * Australian callers ask first — not the word in the title.
+ * Australian callers ask first, not the word in the title.
  *
  * No claim here goes beyond what the site already publishes: an
  * Australian-registered company, terms under Queensland law, desks staffed
@@ -33,31 +33,31 @@ export const australiaTopics = [
     },
     lead: 'Australian business hours are a night shift where our desks are staffed. That is our scheduling problem to solve, and it is the whole reason this costs what it does.',
     answer:
-      'A virtual receptionist answers your line in your company name, screens the caller, transfers the ones who should reach you and books the rest into your calendar. For an Australian business the only question that matters is whether the desk is awake at 8:30 in Brisbane — and it is, because that window is covered by a rostered shift rather than by asking a day team to stay late.',
+      'A virtual receptionist answers your line in your company name, screens the caller, transfers the ones who should reach you and books the rest into your calendar. For an Australian business the only question that matters is whether the desk is awake at 8:30 in Brisbane, and it is, because that window is covered by a rostered shift rather than by asking a day team to stay late.',
     sections: [
       {
-        heading: 'Why the time zone is the whole question',
+        heading: 'Why is the time zone the whole question?',
         body: [
           'Every Australian business that has looked at outsourced reception has run into the same thing: the cheapest desks are offshore, and offshore is asleep when Australia is open. The usual answer is an overnight skeleton crew, which is why so many trials end with callers reaching someone who sounds like they were woken up.',
           'We treat Australian hours as a shift in their own right. The people on it start their working day when yours starts, which means the caller at 8:40 on a Tuesday gets the same desk as the caller at 2pm. You are not paying for a favour, and nobody is being asked to work a second day.',
         ],
       },
       {
-        heading: 'Public holidays are a state question, not a national one',
+        heading: 'Whose public holiday calendar applies?',
         body: [
           'Australia does not have one holiday calendar. Melbourne stops for a Tuesday in November that means nothing in Perth; Brisbane closes for a show day that Sydney works through. A desk built on a national calendar gets this wrong twice a year, usually on a day when your own office is shut and the phone is the only thing still running.',
           'Your coverage is set against the calendar of the state you trade in, and against your own closures, which are rarely the same thing. You tell us the days; they go in the roster.',
         ],
       },
       {
-        heading: 'What the receptionist is allowed to say',
+        heading: 'What is the receptionist allowed to say?',
         body: [
           'A receptionist who improvises is worse than voicemail, because the caller believes them. So the boundary is written down before the desk opens: the greeting, who gets put through and who gets taken a message, what counts as urgent, and the questions that get a straight "I will have someone call you back" rather than a guess.',
           'Agents are native in English and answer in your company name. We do not script a local accent, we do not claim a local address, and we do not let a receptionist invent an answer to keep a caller happy.',
         ],
       },
       {
-        heading: 'Where the company actually sits',
+        heading: 'Where does the company actually sit?',
         body: [
           'Universal Virtual Support is an Australian-registered company and our terms are governed by Queensland law. The desks are staffed offshore and the work is delivered remotely. There is no branch for your customers to visit, so this page will never appear in the Google map results, and we would rather say that than imply otherwise.',
           'Data handling and retention sit on the privacy page, including the five-year retention that Australian tax law requires for business records. Where your own obligations are stricter, they go in the contract and the desk is built around them.',
@@ -83,13 +83,19 @@ export const australiaTopics = [
       },
       {
         q: 'Can the receptionist book into our calendar?',
-        a: 'Yes, where you give the desk access and tell it the rules — which slots are bookable, how long a job takes, what has to be confirmed with you first. Without those rules a receptionist booking a calendar does more harm than good, so they are agreed before the desk opens.',
+        a: 'Yes, where you give the desk access and tell it the rules, which slots are bookable, how long a job takes, what has to be confirmed with you first. Without those rules a receptionist booking a calendar does more harm than good, so they are agreed before the desk opens.',
       },
     ],
     related: [
-      { href: '/operations/virtual-receptionist', label: 'The virtual receptionist desk in full' },
+      {
+        href: '/operations/virtual-receptionist',
+        label: 'The virtual receptionist desk in full',
+      },
       { href: '/operations/after-hours-answering', label: 'After-hours and weekend cover' },
-      { href: '/australia/legal-receptionist', label: 'Virtual receptionist for Australian law firms' },
+      {
+        href: '/australia/legal-receptionist',
+        label: 'Virtual receptionist for Australian law firms',
+      },
     ],
   },
   {
@@ -107,35 +113,35 @@ export const australiaTopics = [
       'A virtual legal receptionist answers your firm line in your firm name, takes the enquiry properly — parties, matter type, dates, how they found you — and routes it by rules you set. What it never does is give advice, quote a fee or tell a caller whether they have a case. That boundary is the point of the service.',
     sections: [
       {
-        heading: 'Intake is the work, not the message',
+        heading: 'Why is intake the work, not the message?',
         body: [
           'A message that says "Peter rang about a property matter" is worth almost nothing by the time you read it. The firms that convert enquiries are the ones that capture the matter type, the other side, the critical date and the referral source while the caller is still on the line.',
-          'The intake fields are yours. A conveyancing practice wants the settlement date and the address; a family practice wants the other party\'s name so a conflict check can run before anyone calls back. We build the form around what your practice areas actually need, and the desk fills it in every time rather than when it occurs to someone.',
+          "The intake fields are yours. A conveyancing practice wants the settlement date and the address; a family practice wants the other party's name so a conflict check can run before anyone calls back. We build the form around what your practice areas actually need, and the desk fills it in every time rather than when it occurs to someone.",
         ],
       },
       {
-        heading: 'Conflict details get captured, not checked',
+        heading: 'Who runs the conflict check?',
         body: [
           'The receptionist takes the names of the parties and flags the enquiry for your conflict check. It does not run the check, clear the matter or tell the caller you can act — a desk is not in a position to do any of that, and a firm that lets one try has a problem that no amount of call volume makes up for.',
           'Where a caller names someone your file notes already flag, the enquiry is escalated rather than booked. You set that list; the desk reads it.',
         ],
       },
       {
-        heading: 'What the desk will not say',
+        heading: 'What will the desk never say?',
         body: [
-          'No advice, no opinion on prospects, no fee quoted, no estimate of how long something takes, and no comment on another firm\'s conduct. A caller who pushes gets the same answer every time: a solicitor will come back to them, and here is when.',
+          "No advice, no opinion on prospects, no fee quoted, no estimate of how long something takes, and no comment on another firm's conduct. A caller who pushes gets the same answer every time: a solicitor will come back to them, and here is when.",
           'This is written into the script before the desk opens and it is the thing we check in quality review. The risk of an untrained person answering a legal question is not a small one, and it is the single reason most firms have not outsourced their phones before.',
         ],
       },
       {
-        heading: 'After hours is when the hard calls arrive',
+        heading: 'What happens to the calls that arrive after hours?',
         body: [
-          'Family matters, bail, tenancy and anything with a court date tomorrow do not arrive between nine and five. For most firms the choice has been a partner\'s mobile or a voicemail box, and both have obvious costs.',
+          "Family matters, bail, tenancy and anything with a court date tomorrow do not arrive between nine and five. For most firms the choice has been a partner's mobile or a voicemail box, and both have obvious costs.",
           'An escalation rule sits between them: most after-hours callers get their enquiry taken properly and a call-back time, and the narrow set you define — the matter types and the words that signal real urgency — reach the solicitor on call. You write the list of what qualifies.',
         ],
       },
       {
-        heading: 'Where the company sits',
+        heading: 'Where does the company sit?',
         body: [
           'Universal Virtual Support is an Australian-registered company with terms governed by Queensland law. Desks are staffed offshore and the work is delivered remotely, and agents are native in English. There is no branch, and no claim of one.',
           'Client confidentiality, data handling and retention are set out on the privacy page. Where your practice carries stricter obligations, those go in the contract before the desk takes a call.',
@@ -166,7 +172,10 @@ export const australiaTopics = [
     ],
     related: [
       { href: '/answering/legal', label: 'Answering service for law firms' },
-      { href: '/australia/virtual-receptionist', label: 'Virtual receptionist in Australia' },
+      {
+        href: '/australia/virtual-receptionist',
+        label: 'Virtual receptionist in Australia',
+      },
       { href: '/operations/after-hours-answering', label: 'After-hours and weekend cover' },
     ],
   },

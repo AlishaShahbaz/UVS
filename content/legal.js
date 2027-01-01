@@ -139,7 +139,7 @@ export const legal = [
     sections: [
       {
         heading: 'Our target',
-        body: 'This site targets WCAG 2.2 Level AA. One part of that is enforced rather than asserted: every foreground and background pairing in the design system is checked against the AA contrast thresholds on every build, and a release that fails does not ship. The rest of Level AA is a standard we build to, not a result we have audited — so treat it as a target we hold ourselves to rather than a certified pass.',
+        body: 'This site targets WCAG 2.2 Level AA. One part of that is enforced rather than asserted: every foreground and background pairing in the design system is checked against the AA contrast thresholds on every build, and a release that fails does not ship. The rest of Level AA is a standard we build to, not a result we have audited, so treat it as a target we hold ourselves to rather than a certified pass.',
       },
       {
         heading: 'How we test',

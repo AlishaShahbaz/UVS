@@ -1,5 +1,5 @@
 /**
- * SERVICES — single source of truth.
+ * SERVICES: single source of truth.
  *
  * Everything downstream derives from this array: the header menu, the mobile
  * drawer, the footer, the services hub, every service page, the sitemap and the

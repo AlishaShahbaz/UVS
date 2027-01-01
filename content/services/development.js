@@ -1,5 +1,5 @@
 /**
- * DEVELOPMENT — service content.
+ * DEVELOPMENT: service content.
  *
  * Same writing rules as the AI Engineering set: the substitution test, and no
  * borrowed proof. Where these pages need to build trust they do it by being
@@ -307,7 +307,7 @@ export const development = [
     title: 'Mobile App Development',
     headline: { lead: 'Most businesses do not need an app.', accent: 'Some genuinely do.' },
     summary:
-      'Native and cross-platform apps built where a mobile app is the right answer — offline capability, device hardware, or a workflow people run all day in the field.',
+      'Native and cross-platform apps built where a mobile app is the right answer: offline capability, device hardware, or a workflow people run all day in the field.',
     metaTitle: 'Mobile App Development | Universal Virtual Support',
     metaDescription:
       'Mobile app development for businesses with a genuine mobile case: offline-first field tools, device hardware access, and workflows that live on a phone.',
@@ -428,7 +428,7 @@ export const development = [
       branchLabel: 'Conflict → rule',
       notes: [
         'Actions complete instantly against local storage. The user never waits on a network they may not have.',
-        'Conflicts resolve on a rule agreed with you during design — last-write, server-wins or held for review, per record type.',
+        'Conflicts resolve on a rule agreed with you during design: last-write, server-wins or held for review, per record type.',
         'The queue survives a force-quit, a flat battery and an app update. It is storage, not memory.',
       ],
     },
@@ -554,7 +554,7 @@ export const development = [
    * WEBSITE MAINTENANCE.
    *
    * Added because the research put it among the largest winnable terms on the
-   * whole list — website maintenance services runs at 4,400 searches in the US
+   * whole list: website maintenance services runs at 4,400 searches in the US
    * at difficulty 23, 1,900 in the UK and 1,600 in Australia — and because the
    * work is already being done for clients without a page saying so.
    *

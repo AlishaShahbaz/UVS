@@ -15,14 +15,25 @@ export function generateStaticParams() {
 export async function generateImageMetadata({ params }) {
   const { slug } = await params;
   const service = serviceBySlug[slug];
-  return [{ id: slug, size: OG_SIZE, contentType: OG_CONTENT_TYPE, alt: service?.summary ?? 'Universal Virtual Support' }];
+  return [
+    {
+      id: slug,
+      size: OG_SIZE,
+      contentType: OG_CONTENT_TYPE,
+      alt: service?.summary ?? 'Universal Virtual Support',
+    },
+  ];
 }
 
 export default async function Image({ params }) {
   const { slug } = await params;
   const service = serviceBySlug[slug];
   if (!service) {
-    return renderOgImage({ eyebrow: 'Build', title: 'Universal Virtual Support', accent: 'iris' });
+    return renderOgImage({
+      eyebrow: 'Build',
+      title: 'Universal Virtual Support',
+      accent: 'iris',
+    });
   }
   return renderOgImage({
     eyebrow: service.eyebrow,

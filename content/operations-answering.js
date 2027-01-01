@@ -1,12 +1,12 @@
 /**
- * ANSWERING DESKS — the phone cluster, written for how its buyers search.
+ * ANSWERING DESKS: the phone cluster, written for how its buyers search.
  *
  * ## Why these exist separately from Voice Calls
  *
  * `voice-calls` is the operational framing: a staffed line with an SLA, sold to
  * an operations lead who already thinks in queues and coverage. It is correct,
  * and it is invisible to the people who type "answering service for small
- * business" — which is a 2,900/mo query at $70.59 CPC, the highest commercial
+ * business", which is a 2,900/mo query at $70.59 CPC, the highest commercial
  * value in this market.
  *
  * These three pages are the same capability entered from the buyer's vocabulary
@@ -24,7 +24,7 @@
  *
  * Search vocabulary goes in the title, the H1 and the metadata, because that is
  * where a search engine reads. The body stays in this company's voice — desks,
- * service levels, an AI layer and trained people — because that is what is
+ * service levels, an AI layer and trained people, because that is what is
  * actually being sold, and a page that switches personality between its heading
  * and its first paragraph reads as written for a robot.
  *
@@ -144,7 +144,7 @@ export const answeringOperations = [
         },
         {
           title: 'Escalation by rule',
-          body: 'What interrupts you is a condition you wrote — call type, caller value, an explicit request — not an agent guessing on the day.',
+          body: 'What interrupts you is a condition you wrote: call type, caller value, an explicit request — not an agent guessing on the day.',
         },
         {
           title: 'Reported weekly',
@@ -180,7 +180,7 @@ export const answeringOperations = [
       },
       {
         title: 'The phone becomes measurable',
-        body: 'Volume, reason, outcome and duration for every call — usually the first time this has been visible at all.',
+        body: 'Volume, reason, outcome and duration for every call, usually the first time this has been visible at all.',
         measure: 'Call reason and outcome, categorised, for every call.',
       },
     ],
@@ -248,7 +248,7 @@ export const answeringOperations = [
 
       {
         q: 'How does a small business answering service work?',
-        a: 'You forward your line — all calls, overflow only, or outside chosen hours — and give us your greeting and instructions. Agents answer in your business name, take messages, capture lead details, answer approved questions and escalate urgent calls on the rules you set. Everything lands in your CRM.',
+        a: 'You forward your line: all calls, overflow only, or outside chosen hours — and give us your greeting and instructions. Agents answer in your business name, take messages, capture lead details, answer approved questions and escalate urgent calls on the rules you set. Everything lands in your CRM.',
       },
       {
         q: 'Do I have to forward all my calls?',
@@ -260,7 +260,7 @@ export const answeringOperations = [
       },
       {
         q: 'What does an answering service cost?',
-        a: 'It is priced against coverage and volume rather than headcount, and we size it from your real call data during the audit — so the comparison against a staffed seat is arithmetic rather than a promise. We do not publish a rate card because the honest number depends on your call mix.',
+        a: 'It is priced against coverage and volume rather than headcount, and we size it from your real call data during the audit, so the comparison against a staffed seat is arithmetic rather than a promise. We do not publish a rate card because the honest number depends on your call mix.',
       },
       {
         q: 'Is this the same as your Voice Calls desk?',
@@ -364,7 +364,7 @@ export const answeringOperations = [
 
     problem: {
       headline: 'The closed line sends your best callers to a competitor.',
-      body: 'Calls outside business hours skew urgent: the emergency, the time-sensitive request, the buyer comparing providers in the evening because that is when they have time. All of them meet a recorded message and move to the next open line — and because a missed call leaves no trace, the loss never appears in any report.',
+      body: 'Calls outside business hours skew urgent: the emergency, the time-sensitive request, the buyer comparing providers in the evening because that is when they have time. All of them meet a recorded message and move to the next open line, and because a missed call leaves no trace, the loss never appears in any report.',
       points: [
         'Evening and weekend calls become voicemail and are returned after the job is booked elsewhere.',
         'Staff are informally on call, answering their own phones out of goodwill.',
@@ -383,7 +383,7 @@ export const answeringOperations = [
         },
         {
           title: 'Urgency is a written rule',
-          body: 'What wakes someone, who it wakes, and what waits for morning — agreed before the first night, not improvised at 2am.',
+          body: 'What wakes someone, who it wakes, and what waits for morning: agreed before the first night, not improvised at 2am.',
         },
         {
           title: 'Bookings, not just messages',
@@ -391,7 +391,7 @@ export const answeringOperations = [
         },
         {
           title: 'The morning handover',
-          body: 'Everything that was not urgent arrives as an organised, categorised list — not eleven voicemails to listen through.',
+          body: 'Everything that was not urgent arrives as an organised, categorised list, not eleven voicemails to listen through.',
         },
       ],
     },
@@ -404,7 +404,7 @@ export const answeringOperations = [
       branchAt: 'Urgent or hold',
       branchLabel: 'Wake the on-call',
       notes: [
-        'Triage happens on the call, against your written definition of urgent — not a judgement call by whoever answered.',
+        'Triage happens on the call, against your written definition of urgent, not a judgement call by whoever answered.',
         'Non-urgent calls become a structured morning report, categorised by reason.',
         'Coverage falls back to your existing line automatically if the desk is unavailable. The failure mode is what you have today.',
       ],
@@ -413,7 +413,7 @@ export const answeringOperations = [
     outcomes: [
       {
         title: 'The after-hours call converts',
-        body: 'Calls that previously became voicemail become booked work — and they are usually the most urgent calls you receive all week.',
+        body: 'Calls that previously became voicemail become booked work, and they are usually the most urgent calls you receive all week.',
         measure: 'Booked work originating outside staffed hours.',
       },
       {
@@ -520,7 +520,7 @@ export const answeringOperations = [
 
     handoff: {
       headline: 'Nobody staffs 3am cheaply with people alone.',
-      body: 'Out-of-hours coverage is only affordable because an AI layer absorbs the predictable share of overnight calls and a trained person takes the rest. Building that layer and staffing the escalation behind it are the same job — which is why the transfer threshold here is set on call quality rather than on cost.',
+      body: 'Out-of-hours coverage is only affordable because an AI layer absorbs the predictable share of overnight calls and a trained person takes the rest. Building that layer and staffing the escalation behind it are the same job, which is why the transfer threshold here is set on call quality rather than on cost.',
       service: 'ai-voice-agents',
     },
 
@@ -605,7 +605,7 @@ export const answeringOperations = [
 
     problem: {
       headline: 'The front desk is a full-time cost for a part-time volume.',
-      body: 'A receptionist is the most visible role in a small office and often the least justifiable on volume alone. So the job gets absorbed by whoever is nearest the phone — which means the greeting, the screening standard and the booking accuracy all vary by who answered, and the caller notices.',
+      body: 'A receptionist is the most visible role in a small office and often the least justifiable on volume alone. So the job gets absorbed by whoever is nearest the phone, which means the greeting, the screening standard and the booking accuracy all vary by who answered, and the caller notices.',
       points: [
         'The greeting changes depending on who reaches the phone first.',
         'Calls are screened by instinct, so the wrong ones interrupt and the right ones do not.',
@@ -749,7 +749,7 @@ export const answeringOperations = [
 
     handoff: {
       headline: 'The predictable calls should never reach a person.',
-      body: 'A front desk spends most of its day on four questions — opening hours, location, availability, and a booking. A voice agent answers those instantly and hands over the moment the conversation needs judgement, which is what makes a trained receptionist affordable on a small line.',
+      body: 'A front desk spends most of its day on four questions: opening hours, location, availability, and a booking. A voice agent answers those instantly and hands over the moment the conversation needs judgement, which is what makes a trained receptionist affordable on a small line.',
       service: 'ai-voice-agents',
     },
 

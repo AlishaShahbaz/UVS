@@ -28,7 +28,8 @@ export default function NotFound() {
               className="max-w-[16ch]"
             />
             <Lead className="text-prose-inv-soft">
-              Either it moved or it never existed. Both halves of the business are one click away.
+              Either it moved or it never existed. Both halves of the business are one click
+              away.
             </Lead>
             <div className="flex flex-wrap gap-3 pt-2">
               {company.halves.map((half) => (

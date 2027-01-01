@@ -87,7 +87,7 @@ export const nicheFaqs = {
     },
     {
       q: 'Do you work inside our booking system or your own?',
-      a: 'Yours. A second system that has to be reconciled afterwards creates more work than it removes, so controllers work your live board with your real vehicle availability — not a copy of the jobs that goes stale the moment something changes.',
+      a: 'Yours. A second system that has to be reconciled afterwards creates more work than it removes, so controllers work your live board with your real vehicle availability, not a copy of the jobs that goes stale the moment something changes.',
     },
     {
       q: 'Who watches flight delays on airport transfers?',
@@ -152,7 +152,7 @@ export const nicheFaqs = {
     },
     {
       q: 'What happens to patient data?',
-      a: 'It stays inside your boundary. Where data cannot leave your infrastructure, the desk runs inside it — that is an architecture decision made at the start, not a setting changed later — and every automated action leaves an audit trail.',
+      a: 'It stays inside your boundary. Where data cannot leave your infrastructure, the desk runs inside it, that is an architecture decision made at the start, not a setting changed later, and every automated action leaves an audit trail.',
     },
     {
       q: 'Can you book and reschedule appointments in our system?',
@@ -179,7 +179,7 @@ export const nicheFaqs = {
     },
     {
       q: 'Can you follow a decision back for an audit?',
-      a: 'That is the point of recording the reasoning rather than the outcome. Every decision has a lineage — who handled it, against which policy, on what evidence — so audit preparation is not an exercise in reconstructing what happened from old email.',
+      a: 'That is the point of recording the reasoning rather than the outcome. Every decision has a lineage, who handled it, against which policy, on what evidence, so audit preparation is not an exercise in reconstructing what happened from old email.',
     },
     {
       q: 'The same figures are keyed into three systems. Can that stop?',
@@ -210,7 +210,7 @@ export const nicheFaqs = {
     },
     {
       q: 'What about the phone during service?',
-      a: 'That is the hour the desk exists for. The line rings through dinner service and is answered when convenient, which is the same as not being answered — so the hours the desk holds are usually the hours your own team physically cannot.',
+      a: 'That is the hour the desk exists for. The line rings through dinner service and is answered when convenient, which is the same as not being answered, so the hours the desk holds are usually the hours your own team physically cannot.',
     },
   ],
 
@@ -271,7 +271,7 @@ export const nicheFaqs = {
     },
     {
       q: 'The docs already answer the question. Why do customers still ask?',
-      a: 'Because finding the answer is work and asking is not. That gap is a support load rather than a documentation failure, and it is steady, predictable volume — which makes it the cheapest part of the queue to hand over.',
+      a: 'Because finding the answer is work and asking is not. That gap is a support load rather than a documentation failure, and it is steady, predictable volume, which makes it the cheapest part of the queue to hand over.',
     },
     {
       q: 'Can you help with onboarding calls?',
@@ -302,7 +302,7 @@ export const nicheFaqs = {
     },
     {
       q: 'Can you tell us how many calls we actually get?',
-      a: 'Yes, and most companies cannot answer that today. You get the record of what arrived, when and what happened to it — which is usually the first time the cost of the missed ones is visible rather than assumed.',
+      a: 'Yes, and most companies cannot answer that today. You get the record of what arrived, when and what happened to it, which is usually the first time the cost of the missed ones is visible rather than assumed.',
     },
   ],
 

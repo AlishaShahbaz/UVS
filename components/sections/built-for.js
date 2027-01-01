@@ -51,7 +51,7 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
         <header className="flex flex-col gap-5">
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Eyebrow>Who it is for</Eyebrow>
-            <span className="font-mono text-eyebrow uppercase tracking-[0.14em] text-prose-faint">
+            <span className="text-eyebrow text-prose-faint font-mono tracking-[0.14em] uppercase">
               Is this built for a business like mine?
             </span>
           </div>
@@ -59,14 +59,17 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
           {builtFor.intro && <Lead>{builtFor.intro}</Lead>}
         </header>
 
-        <div className="mt-12 grid gap-px overflow-hidden rounded-panel border border-paper-edge bg-paper-edge md:mt-16">
+        <div className="rounded-panel border-paper-edge bg-paper-edge mt-12 grid gap-px overflow-hidden border md:mt-16">
           {builtFor.segments.map((segment, i) => {
             const isOpen = open === i;
             return (
               <div
                 key={segment.niche}
                 data-accent={segment.accent}
-                className={cn('bg-paper transition-colors duration-300', isOpen && 'bg-paper')}
+                className={cn(
+                  'bg-paper transition-colors duration-300',
+                  isOpen && 'bg-paper',
+                )}
               >
                 <h3>
                   <button
@@ -86,7 +89,7 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
                     />
                     <span
                       className={cn(
-                        'flex-1 text-h4 font-medium transition-colors duration-300',
+                        'text-h4 flex-1 font-medium transition-colors duration-300',
                         isOpen ? 'text-prose' : 'text-prose-soft group-hover:text-prose',
                       )}
                     >
@@ -95,7 +98,7 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
                     <span
                       aria-hidden
                       className={cn(
-                        'shrink-0 font-mono text-micro text-prose-faint transition-transform duration-300',
+                        'text-micro text-prose-faint shrink-0 font-mono transition-transform duration-300',
                         isOpen && 'rotate-45',
                       )}
                     >
@@ -124,9 +127,9 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
                         <div className="lg:col-span-3">
                           <Link
                             href={segment.href}
-                            className="inline-flex items-center gap-2 text-micro text-prose transition-colors hover:text-[var(--accent)]"
+                            className="text-micro text-prose inline-flex items-center gap-2 transition-colors hover:text-[var(--accent)]"
                           >
-                            <span className="underline decoration-paper-edge underline-offset-4">
+                            <span className="decoration-paper-edge underline underline-offset-4">
                               More on {segment.nicheLabel?.toLowerCase()}
                             </span>
                             <span aria-hidden>→</span>
@@ -142,11 +145,13 @@ export function BuiltFor({ builtFor, intent = 'qualify' }) {
         </div>
 
         {builtFor.notFor && (
-          <div className="mt-10 flex flex-col gap-3 border-l-2 border-paper-edge py-1 pl-6 md:mt-12">
-            <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+          <div className="border-paper-edge mt-10 flex flex-col gap-3 border-l-2 py-1 pl-6 md:mt-12">
+            <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
               And who it is not for
             </p>
-            <p className="measure text-lead leading-relaxed text-prose-soft">{builtFor.notFor}</p>
+            <p className="measure text-lead text-prose-soft leading-relaxed">
+              {builtFor.notFor}
+            </p>
           </div>
         )}
       </Container>
@@ -159,13 +164,13 @@ function Field({ label, children, accent = false }) {
     <div className="flex flex-col gap-2">
       <p
         className={cn(
-          'font-mono text-eyebrow uppercase tracking-[0.14em]',
+          'text-eyebrow font-mono tracking-[0.14em] uppercase',
           accent ? 'text-[var(--accent)]' : 'text-prose-faint',
         )}
       >
         {label}
       </p>
-      <p className="text-micro leading-relaxed text-prose-soft">{children}</p>
+      <p className="text-micro text-prose-soft leading-relaxed">{children}</p>
     </div>
   );
 }

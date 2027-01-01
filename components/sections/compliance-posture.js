@@ -40,7 +40,9 @@ export function RegimeStrip({ regimes = compliancePosture.regimes }) {
               {regime.scope}
             </span>
           </div>
-          <p className="measure text-micro text-prose-soft leading-relaxed">{regime.body}</p>
+          <p className="measure text-micro text-prose-soft leading-relaxed">
+            {regime.body}
+          </p>
         </li>
       ))}
     </ul>

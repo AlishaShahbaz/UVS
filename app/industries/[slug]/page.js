@@ -31,6 +31,7 @@ import {
   Badge,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 import { DueDiligence } from '@/components/sections/due-diligence';
 
@@ -136,6 +137,16 @@ export default async function IndustryPage({ params }) {
                 className="max-w-[14ch]"
               />
               <Lead className="text-prose-inv-soft">{niche.who}</Lead>
+              {/* The direct answer, 40-60 words, immediately under the H1.
+                  An audit on 2 Jan 2027 found these pages leading with the
+                  audience line alone — 11 words on limo-chauffeur — which
+                  left nothing on the page that answered "what would you
+                  actually do for me?" in a form an answer engine could lift. */}
+              {niche.answer && (
+                <p className="text-prose-inv-soft max-w-[62ch] text-lg leading-relaxed">
+                  {niche.answer}
+                </p>
+              )}
               <div className="flex flex-wrap gap-3 pt-2">
                 <Button href="/contact" variant="accent">
                   Start a conversation
@@ -196,7 +207,10 @@ export default async function IndustryPage({ params }) {
       <IntentSection
         intent="recognise"
         eyebrowOverride="The pressure"
-        headline={{ lead: 'What makes this business type', accent: 'hard to run.' }}
+        headline={{
+          lead: `What makes a ${niche.label.toLowerCase()} business`,
+          accent: 'hard to run?',
+        }}
         lead={niche.pressure}
       >
         <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
@@ -238,7 +252,7 @@ export default async function IndustryPage({ params }) {
         <IntentSection
           intent="evaluate"
           eyebrowOverride="What we build"
-          headline={{ lead: 'What we would build', accent: 'for a business like this.' }}
+          headline={{ lead: 'What would we build', accent: 'for a business like this?' }}
           lead="Each of these is written for this business type specifically. If a line reads like it could apply to any sector, it should not be here."
           register="sunk"
         >
@@ -331,7 +345,7 @@ export default async function IndustryPage({ params }) {
                 <Eyebrow>The other half</Eyebrow>
                 <Headline
                   level={2}
-                  headline={{ lead: 'And the desks that', accent: 'run alongside them.' }}
+                  headline={{ lead: 'Which desks', accent: 'run alongside them?' }}
                 />
                 <p className="text-lead text-prose-inv-soft leading-relaxed">
                   Building the system creates the queue. These are the desks that hold it,
@@ -368,7 +382,10 @@ export default async function IndustryPage({ params }) {
       {/* OBJECT — the questions this business type asks before signing. */}
       <IntentSection
         intent="object"
-        headline={{ lead: 'Questions', accent: `${niche.label.toLowerCase()} businesses ask.` }}
+        headline={{
+          lead: `What do ${niche.label.toLowerCase()} businesses`,
+          accent: 'ask before signing?',
+        }}
       >
         <dl className="flex flex-col gap-10">
           {niche.faq.map((item) => (
@@ -394,6 +411,7 @@ export default async function IndustryPage({ params }) {
             Other business types
           </Button>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

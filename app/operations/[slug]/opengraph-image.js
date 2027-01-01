@@ -14,14 +14,25 @@ export function generateStaticParams() {
 export async function generateImageMetadata({ params }) {
   const { slug } = await params;
   const operation = operationBySlug[slug];
-  return [{ id: slug, size: OG_SIZE, contentType: OG_CONTENT_TYPE, alt: operation?.summary ?? 'Universal Virtual Support' }];
+  return [
+    {
+      id: slug,
+      size: OG_SIZE,
+      contentType: OG_CONTENT_TYPE,
+      alt: operation?.summary ?? 'Universal Virtual Support',
+    },
+  ];
 }
 
 export default async function Image({ params }) {
   const { slug } = await params;
   const operation = operationBySlug[slug];
   if (!operation) {
-    return renderOgImage({ eyebrow: 'Run', title: 'Universal Virtual Support', accent: 'cyan' });
+    return renderOgImage({
+      eyebrow: 'Run',
+      title: 'Universal Virtual Support',
+      accent: 'cyan',
+    });
   }
   return renderOgImage({
     eyebrow: operation.eyebrow,

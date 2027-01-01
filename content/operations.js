@@ -97,7 +97,7 @@ const baseOperations = [
             'Users ask about a pending transfer, a card decline or a stuck verification at two in the morning, and money questions do not wait until business hours.',
           built:
             'Tier-1 resolution on account, payment and verification questions with live system access, escalating to Tier-2 on written conditions with the case already investigated.',
-          edge: 'The Tier-1 / Tier-2 line is a written condition, not a judgement call — and anything touching a compliance decision leaves the desk entirely.',
+          edge: 'The Tier-1 / Tier-2 line is a written condition, not a judgement call, and anything touching a compliance decision leaves the desk entirely.',
         },
       ],
       notFor:
@@ -121,7 +121,7 @@ const baseOperations = [
       pillars: [
         {
           title: 'The AI layer takes the repeat questions',
-          body: 'Order status, delivery windows, policy questions — resolved instantly, with live system access rather than a canned reply.',
+          body: 'Order status, delivery windows, policy questions: resolved instantly, with live system access rather than a canned reply.',
         },
         {
           title: 'People take the rest',
@@ -228,7 +228,7 @@ const baseOperations = [
     faq: [
       {
         q: 'Are the agents dedicated to us?',
-        a: 'On dedicated plans, yes — the same named people, trained on your product. Shared plans cost less and use agents covering several accounts in the same category. We recommend based on your volume rather than on margin.',
+        a: 'On dedicated plans, yes: the same named people, trained on your product. Shared plans cost less and use agents covering several accounts in the same category. We recommend based on your volume rather than on margin.',
       },
       {
         q: 'How much gets handled without a person?',
@@ -250,7 +250,7 @@ const baseOperations = [
 
     handoff: {
       headline: 'The system that fills this queue.',
-      body: 'Half the volume arriving here is created by campaigns and by the site itself. When the same team builds both, the desk feeds the knowledge base and the marketing team gets the real objections — which is a loop most businesses never close because the two sides are different vendors.',
+      body: 'Half the volume arriving here is created by campaigns and by the site itself. When the same team builds both, the desk feeds the knowledge base and the marketing team gets the real objections, which is a loop most businesses never close because the two sides are different vendors.',
       service: 'ai-agents',
     },
 
@@ -341,7 +341,7 @@ const baseOperations = [
 
     problem: {
       headline: 'Voicemail is where revenue goes to be forgotten.',
-      body: 'An inbound call is the highest-intent contact a business receives and its value decays within minutes. Covering every one of them means staffing for a peak that happens twice a week at hours nobody wants — so most businesses accept the loss without measuring it, because the missed call leaves no trace.',
+      body: 'An inbound call is the highest-intent contact a business receives and its value decays within minutes. Covering every one of them means staffing for a peak that happens twice a week at hours nobody wants, so most businesses accept the loss without measuring it, because the missed call leaves no trace.',
       points: [
         'Out-of-hours calls become voicemail and are returned after the job is booked elsewhere.',
         'A generic answering service takes a message, which is not the same as taking a booking.',
@@ -400,7 +400,7 @@ const baseOperations = [
       },
       {
         title: 'The phone becomes a measured channel',
-        body: 'Volume, reason, outcome and duration for every call — usually the first time this has been visible.',
+        body: 'Volume, reason, outcome and duration for every call, usually the first time this has been visible.',
         measure: 'Call reason and outcome, categorised.',
       },
     ],
@@ -645,7 +645,7 @@ const baseOperations = [
     process: [
       {
         step: 'Inbox audit',
-        body: 'Real volume, real response times, real topic distribution — usually the first honest measurement the inbox has had.',
+        body: 'Real volume, real response times, real topic distribution, usually the first honest measurement the inbox has had.',
         artifacts: [
           'Volume and response time baseline',
           'Topic taxonomy',
@@ -686,11 +686,11 @@ const baseOperations = [
     faq: [
       {
         q: 'Do you send email as us?',
-        a: 'From your domain and in your voice, yes — that is the point. Signatures and identification follow whatever policy you set; some clients name the agent, others use a team signature.',
+        a: 'From your domain and in your voice, yes, that is the point. Signatures and identification follow whatever policy you set; some clients name the agent, others use a team signature.',
       },
       {
         q: 'How do you keep answers consistent?',
-        a: 'One knowledge base as the single source, and quality sampling on a percentage of sent threads. When two answers disagree, the knowledge base is wrong and gets fixed — that is treated as the defect rather than the agent.',
+        a: 'One knowledge base as the single source, and quality sampling on a percentage of sent threads. When two answers disagree, the knowledge base is wrong and gets fixed, that is treated as the defect rather than the agent.',
       },
       {
         q: 'What about threads needing internal knowledge?',
@@ -708,7 +708,7 @@ const baseOperations = [
 
     handoff: {
       headline: 'Every recurring question is a missing page.',
-      body: 'A support desk is the best keyword research available and almost nobody uses it. The questions arriving here every week are the questions people type into search — so the desk feeds the content programme, and the content programme reduces the desk volume. That loop only closes when the same team runs both.',
+      body: 'A support desk is the best keyword research available and almost nobody uses it. The questions arriving here every week are the questions people type into search, so the desk feeds the content programme, and the content programme reduces the desk volume. That loop only closes when the same team runs both.',
       service: 'seo',
     },
 
@@ -727,14 +727,11 @@ const baseOperations = [
       accent: 'was placed somewhere else.',
     },
     summary:
-      'Order capture across phone, chat and email — validated against live stock and written into your system, not into a spreadsheet.',
+      'Order capture across phone, chat and email: validated against live stock and written into your system, not into a spreadsheet.',
     metaTitle: 'Outsourced Order Taking Services | Universal Virtual Support',
     metaDescription:
       'Outsourced order taking across phone, chat and email, with live stock validation and direct write-back into your own commerce system or ERP rather than a copy.',
-    keywords: [
-      'order taking services',
-      'outsourced order processing',
-    ],
+    keywords: ['order taking services', 'outsourced order processing'],
 
     intent: {
       primary:
@@ -908,7 +905,7 @@ const baseOperations = [
     faq: [
       {
         q: 'Can you work directly in our ERP?',
-        a: 'Yes. We work in your system rather than ours, because an order that lives anywhere else has to be entered twice — which is the problem we were hired to remove.',
+        a: 'Yes. We work in your system rather than ours, because an order that lives anywhere else has to be entered twice, which is the problem we were hired to remove.',
       },
       {
         q: 'How do you handle account-specific pricing?',
@@ -930,7 +927,7 @@ const baseOperations = [
 
     handoff: {
       headline: 'The system that validates before we commit.',
-      body: 'The extraction and validation layer under this desk is engineering we build as a product. Running the desk is what tells us where it actually breaks — which orders it should refuse and which exceptions recur — and that feedback is not available to a vendor who only ships software.',
+      body: 'The extraction and validation layer under this desk is engineering we build as a product. Running the desk is what tells us where it actually breaks, which orders it should refuse and which exceptions recur, and that feedback is not available to a vendor who only ships software.',
       service: 'ai-development',
     },
 
@@ -1015,7 +1012,7 @@ const baseOperations = [
 
     problem: {
       headline: 'The deal did not die. It was just never called back.',
-      body: 'Sales teams are hired to close and are then asked to prospect, qualify, chase and update the CRM. The closing gets done because it is urgent, and the rest gets done when there is time — which means the second follow-up, where most deals are actually won, systematically does not happen.',
+      body: 'Sales teams are hired to close and are then asked to prospect, qualify, chase and update the CRM. The closing gets done because it is urgent, and the rest gets done when there is time, which means the second follow-up, where most deals are actually won, systematically does not happen.',
       points: [
         'Inbound leads are worked when someone is between meetings.',
         'Follow-up stops after the first attempt, which is where most deals are won.',
@@ -1026,11 +1023,11 @@ const baseOperations = [
 
     solution: {
       headline: 'Separate the discipline from the closing.',
-      body: 'The work before and after a sales conversation is process work — high volume, rule-shaped, and ruinous to skip. Splitting it from the closing means both get done properly by people suited to each.',
+      body: 'The work before and after a sales conversation is process work: high volume, rule-shaped, and ruinous to skip. Splitting it from the closing means both get done properly by people suited to each.',
       pillars: [
         {
           title: 'Qualification against your criteria',
-          body: 'Written down, applied consistently, and refined on outcomes — not improvised per rep.',
+          body: 'Written down, applied consistently, and refined on outcomes, not improvised per rep.',
         },
         {
           title: 'Follow-up that actually runs',
@@ -1144,7 +1141,7 @@ const baseOperations = [
       },
       {
         q: 'How do you know what qualifies?',
-        a: 'From your criteria, written down during onboarding and refined against outcomes. Where criteria only exist in one senior person’s head, extracting them is part of the work — and usually valuable independently of us.',
+        a: 'From your criteria, written down during onboarding and refined against outcomes. Where criteria only exist in one senior person’s head, extracting them is part of the work, and usually valuable independently of us.',
       },
       {
         q: 'Do agents work in our CRM?',
@@ -1162,7 +1159,7 @@ const baseOperations = [
 
     handoff: {
       headline: 'A desk that knows why the last campaign failed.',
-      body: 'This desk hears every objection your market has, in the words your market uses. That is the raw material for ad copy and landing pages — and because the same team runs the campaigns, the objection heard on Tuesday can be answered in the creative shipped on Friday.',
+      body: 'This desk hears every objection your market has, in the words your market uses. That is the raw material for ad copy and landing pages, and because the same team runs the campaigns, the objection heard on Tuesday can be answered in the creative shipped on Friday.',
       service: 'digital-marketing',
     },
 
@@ -1279,7 +1276,7 @@ const baseOperations = [
         },
         {
           title: 'Validated against your data',
-          body: 'Extracted values checked against your real catalogue, account list or reference data — so a plausible wrong value fails.',
+          body: 'Extracted values checked against your real catalogue, account list or reference data, so a plausible wrong value fails.',
         },
         {
           title: 'A measured error rate',
@@ -1348,7 +1345,7 @@ const baseOperations = [
       },
       {
         step: 'Threshold design',
-        body: 'What a wrong field costs, and therefore where the confidence line belongs — set per field, not per document.',
+        body: 'What a wrong field costs, and therefore where the confidence line belongs: set per field, not per document.',
         artifacts: [
           'Field-level threshold policy',
           'Error cost analysis',
@@ -1439,7 +1436,7 @@ const baseOperations = [
  */
 export const staffingModel = {
   headline: 'Every desk ships with a lead and a QA function.',
-  body: 'A pool of agents with no accountable owner is how outsourced quality degrades — slowly, invisibly, and then all at once. Four roles exist on every account, and the smallest engagement gets all four.',
+  body: 'A pool of agents with no accountable owner is how outsourced quality degrades: slowly, invisibly, and then all at once. Four roles exist on every account, and the smallest engagement gets all four.',
   roles: [
     {
       role: 'Agents',
@@ -1465,7 +1462,7 @@ export const staffingModel = {
  * COST POSITION.
  *
  * The claim carries its basis, because a bare percentage is exactly the kind of
- * unevidenced figure the rest of this site refuses to print — and it is the
+ * unevidenced figure the rest of this site refuses to print, and it is the
  * first number a serious buyer will challenge.
  */
 export const costPosition = {
@@ -1473,7 +1470,7 @@ export const costPosition = {
   claim: '50–60% lower',
   basis:
     'than a traditional agency’s blended rate for equivalent coverage and service level',
-  body: 'The number is not a discount on the same cost structure. It comes from removing a markup layer and from the share of volume the AI layer absorbs — and both are visible to you rather than asserted here.',
+  body: 'The number is not a discount on the same cost structure. It comes from removing a markup layer and from the share of volume the AI layer absorbs, and both are visible to you rather than asserted here.',
   reasons: [
     {
       title: 'No agency markup layer',

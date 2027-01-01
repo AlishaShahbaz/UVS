@@ -104,8 +104,7 @@ export function MissedCallCalculator() {
       {/* Inputs */}
       <div className="bg-paper flex flex-col gap-7 p-7 sm:p-9">
         <p className="text-micro text-prose-faint leading-relaxed">
-          Your figures, not ours. Nothing is sent anywhere, and nothing here is
-          a quote.
+          Your figures, not ours. Nothing is sent anywhere, and nothing here is a quote.
         </p>
 
         <NumberField
@@ -136,7 +135,7 @@ export function MissedCallCalculator() {
               aria-label="Currency"
               value={currency}
               onChange={(e) => setCurrency(e.target.value)}
-              className="rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint focus-visible:border-[var(--accent)] border px-3 py-3 transition-colors focus:outline-none"
+              className="rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint border px-3 py-3 transition-colors focus:outline-none focus-visible:border-[var(--accent)]"
             >
               {CURRENCIES.map((c) => (
                 <option key={c.code} value={c.code}>
@@ -156,7 +155,7 @@ export function MissedCallCalculator() {
                 onFirstChange();
                 setJobValue(e.target.value);
               }}
-              className="rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint focus-visible:border-[var(--accent)] w-full border px-4 py-3 transition-colors focus:outline-none"
+              className="rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint w-full border px-4 py-3 transition-colors focus:outline-none focus-visible:border-[var(--accent)]"
             />
           </div>
         </div>
@@ -187,14 +186,10 @@ export function MissedCallCalculator() {
             {touched ? (
               <>
                 {money(symbol, result.perMonth)}
-                <span className="text-prose-inv-soft text-h4 ml-2 font-sans">
-                  a month
-                </span>
+                <span className="text-prose-inv-soft text-h4 ml-2 font-sans">a month</span>
               </>
             ) : (
-              <span className="text-prose-inv-soft">
-                &mdash;
-              </span>
+              <span className="text-prose-inv-soft">&mdash;</span>
             )}
           </p>
 
@@ -207,9 +202,7 @@ export function MissedCallCalculator() {
                 </dd>
               </div>
               <div className="flex flex-col-reverse gap-1">
-                <dt className="text-micro text-prose-inv-soft m-0">
-                  Customers a month
-                </dt>
+                <dt className="text-micro text-prose-inv-soft m-0">Customers a month</dt>
                 <dd className="text-h3 m-0 font-mono leading-none tracking-tight">
                   {result.jobsPerMonth.toFixed(1)}
                 </dd>
@@ -217,18 +210,17 @@ export function MissedCallCalculator() {
             </dl>
           ) : (
             <p className="border-ink-edge text-prose-inv-soft m-0 border-t pt-6 text-sm leading-relaxed">
-              Change any figure on the left and this fills in. The example
-              values are a starting point, not ours and not yours.
+              Change any figure on the left and this fills in. The example values are a
+              starting point, not ours and not yours.
             </p>
           )}
         </div>
 
         <div className="flex flex-col gap-5">
           <p className="text-micro text-prose-inv-soft leading-relaxed">
-            This is arithmetic on the three numbers you typed, not a forecast
-            and not a promise. It says what the missed calls are worth — not
-            what a desk would recover, which depends on your hours, your
-            callers and the rules you set.
+            This is arithmetic on the three numbers you typed, not a forecast and not a
+            promise. It says what the missed calls are worth — not what a desk would
+            recover, which depends on your hours, your callers and the rules you set.
           </p>
           <Button href="/contact" variant="primary">
             Send a week of numbers
@@ -264,7 +256,7 @@ function NumberField({ id, label, hint, value, onChange, min, max, suffix }) {
           aria-describedby={hint ? `${id}-hint` : undefined}
           onChange={(e) => onChange(e.target.value)}
           className={cn(
-            'rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint focus-visible:border-[var(--accent)] w-full border px-4 py-3 transition-colors focus:outline-none',
+            'rounded-tile border-paper-edge bg-paper text-body text-prose hover:border-prose-faint w-full border px-4 py-3 transition-colors focus:outline-none focus-visible:border-[var(--accent)]',
             suffix && 'pr-10',
           )}
         />

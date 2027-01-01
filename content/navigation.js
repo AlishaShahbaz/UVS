@@ -53,23 +53,19 @@ export const primaryNav = [
     columns: [
       {
         title: 'By business type',
-        links: niches
-          .slice(0, Math.ceil(niches.length / 2))
-          .map((n) => ({
-            label: n.label,
-            href: `/industries/${n.slug}`,
-            accent: n.accent,
-          })),
+        links: niches.slice(0, Math.ceil(niches.length / 2)).map((n) => ({
+          label: n.label,
+          href: `/industries/${n.slug}`,
+          accent: n.accent,
+        })),
       },
       {
         title: ' ',
-        links: niches
-          .slice(Math.ceil(niches.length / 2))
-          .map((n) => ({
-            label: n.label,
-            href: `/industries/${n.slug}`,
-            accent: n.accent,
-          })),
+        links: niches.slice(Math.ceil(niches.length / 2)).map((n) => ({
+          label: n.label,
+          href: `/industries/${n.slug}`,
+          accent: n.accent,
+        })),
       },
     ],
   },

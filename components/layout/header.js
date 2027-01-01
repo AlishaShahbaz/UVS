@@ -102,19 +102,19 @@ export function Header() {
       className={cn(
         'sticky top-0 z-50 transition-all duration-300',
         floating && 'border-b border-transparent bg-transparent',
-        menuOpen && 'border-b border-paper-edge bg-paper',
-        !floating && !menuOpen && 'border-b border-paper-edge bg-paper/85 backdrop-blur-xl',
+        menuOpen && 'border-paper-edge bg-paper border-b',
+        !floating && !menuOpen && 'border-paper-edge bg-paper/85 border-b backdrop-blur-xl',
       )}
       onMouseLeave={scheduleClose}
     >
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-prose focus:px-4 focus:py-2 focus:text-micro focus:text-paper"
+        className="focus:bg-prose focus:text-micro focus:text-paper sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:px-4 focus:py-2"
       >
         Skip to content
       </a>
 
-      <div className="mx-auto flex h-16 max-w-[88rem] items-center gap-8 px-gutter">
+      <div className="px-gutter mx-auto flex h-16 max-w-[88rem] items-center gap-8">
         <LogoLink size={26} />
 
         {/* Desktop navigation */}
@@ -124,12 +124,16 @@ export function Header() {
               key={section.label}
               onMouseEnter={() => open(section.label)}
               onFocus={() => open(section.label)}
-              onClick={() => setOpenLabel(openLabel === section.label ? null : section.label)}
+              onClick={() =>
+                setOpenLabel(openLabel === section.label ? null : section.label)
+              }
               aria-expanded={openLabel === section.label}
               aria-haspopup="true"
               className={cn(
-                'relative rounded-full px-3.5 py-2 text-micro transition-colors',
-                openLabel === section.label ? 'text-prose' : 'text-prose-soft hover:text-prose',
+                'text-micro relative rounded-full px-3.5 py-2 transition-colors',
+                openLabel === section.label
+                  ? 'text-prose'
+                  : 'text-prose-soft hover:text-prose',
               )}
             >
               {section.label}
@@ -152,11 +156,11 @@ export function Header() {
             onClick={() => setDrawerOpen(true)}
             aria-label="Open menu"
             aria-expanded={drawerOpen}
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-paper-edge lg:hidden"
+            className="border-paper-edge flex h-10 w-10 items-center justify-center rounded-full border lg:hidden"
           >
             <span aria-hidden className="flex flex-col gap-1">
-              <span className="block h-px w-4 bg-prose" />
-              <span className="block h-px w-4 bg-prose" />
+              <span className="bg-prose block h-px w-4" />
+              <span className="bg-prose block h-px w-4" />
             </span>
           </button>
         </div>
@@ -166,29 +170,34 @@ export function Header() {
       <div
         className={cn(
           /* Opaque, not frosted — see the note on `menuOpen` above. */
-          'absolute inset-x-0 top-full hidden overflow-hidden border-b border-paper-edge bg-paper shadow-[0_18px_40px_-24px_rgba(10,11,13,0.28)] transition-[max-height,opacity] duration-300 lg:block',
+          'border-paper-edge bg-paper absolute inset-x-0 top-full hidden overflow-hidden border-b shadow-[0_18px_40px_-24px_rgba(10,11,13,0.28)] transition-[max-height,opacity] duration-300 lg:block',
           active ? 'max-h-[32rem] opacity-100' : 'pointer-events-none max-h-0 opacity-0',
         )}
         onMouseEnter={() => clearTimeout(closeTimer.current)}
         onMouseLeave={scheduleClose}
       >
         {active && (
-          <div className="mx-auto grid max-w-[88rem] grid-cols-[minmax(0,15rem)_1fr] gap-12 px-gutter py-10">
+          <div className="px-gutter mx-auto grid max-w-[88rem] grid-cols-[minmax(0,15rem)_1fr] gap-12 py-10">
             <div className="flex flex-col gap-3">
               <p className="rule-eyebrow">{active.label}</p>
-              <p className="text-micro leading-relaxed text-prose-soft">{active.summary}</p>
+              <p className="text-micro text-prose-soft leading-relaxed">{active.summary}</p>
               <Link
                 href={active.href}
-                className="mt-auto text-micro text-prose underline decoration-paper-edge underline-offset-4 hover:decoration-[var(--accent)]"
+                className="text-micro text-prose decoration-paper-edge mt-auto underline underline-offset-4 hover:decoration-[var(--accent)]"
               >
                 All {active.label.toLowerCase()} →
               </Link>
             </div>
 
-            <div className={cn('grid gap-x-8 gap-y-6', active.columns.length > 2 ? 'grid-cols-3' : 'grid-cols-2')}>
+            <div
+              className={cn(
+                'grid gap-x-8 gap-y-6',
+                active.columns.length > 2 ? 'grid-cols-3' : 'grid-cols-2',
+              )}
+            >
               {active.columns.map((column, i) => (
                 <div key={i} className="flex flex-col gap-3">
-                  <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+                  <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
                     {column.title}
                   </p>
                   <ul className="flex flex-col gap-2">
@@ -197,7 +206,7 @@ export function Header() {
                         <Link
                           href={link.href}
                           data-accent={link.accent}
-                          className="group flex items-center gap-2.5 text-micro text-prose-soft transition-colors hover:text-prose"
+                          className="group text-micro text-prose-soft hover:text-prose flex items-center gap-2.5 transition-colors"
                         >
                           <span
                             aria-hidden
@@ -243,7 +252,7 @@ function MobileDrawer({ open, onClose }) {
       <div
         onClick={onClose}
         className={cn(
-          'absolute inset-0 bg-ink/40 transition-opacity duration-300',
+          'bg-ink/40 absolute inset-0 transition-opacity duration-300',
           open ? 'opacity-100' : 'opacity-0',
         )}
       />
@@ -252,26 +261,28 @@ function MobileDrawer({ open, onClose }) {
         aria-modal="true"
         aria-label="Menu"
         className={cn(
-          'absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-paper transition-transform duration-300 ease-[var(--ease-out-quint)]',
+          'bg-paper absolute inset-y-0 right-0 flex w-full max-w-sm flex-col transition-transform duration-300 ease-[var(--ease-out-quint)]',
           open ? 'translate-x-0' : 'translate-x-full',
         )}
       >
-        <div className="flex h-16 items-center justify-between border-b border-paper-edge px-gutter">
+        <div className="border-paper-edge px-gutter flex h-16 items-center justify-between border-b">
           <Mark size={22} />
           <button
             onClick={onClose}
             aria-label="Close menu"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-paper-edge text-prose"
+            className="border-paper-edge text-prose flex h-10 w-10 items-center justify-center rounded-full border"
           >
             <span aria-hidden>✕</span>
           </button>
         </div>
 
-        <nav className="flex-1 overflow-y-auto px-gutter py-6" aria-label="Mobile">
+        <nav className="px-gutter flex-1 overflow-y-auto py-6" aria-label="Mobile">
           {primaryNav.map((section) => (
-            <div key={section.label} className="border-b border-paper-edge py-2">
+            <div key={section.label} className="border-paper-edge border-b py-2">
               <button
-                onClick={() => setExpanded(expanded === section.label ? null : section.label)}
+                onClick={() =>
+                  setExpanded(expanded === section.label ? null : section.label)
+                }
                 aria-expanded={expanded === section.label}
                 className="flex w-full items-center justify-between py-3 text-left"
               >
@@ -294,18 +305,23 @@ function MobileDrawer({ open, onClose }) {
               >
                 <div className="overflow-hidden">
                   <ul className="flex flex-col gap-1 pb-4">
-                    {section.columns.flatMap((c) => c.links).map((link) => (
-                      <li key={link.href}>
-                        <Link
-                          href={link.href}
-                          data-accent={link.accent}
-                          className="flex items-center gap-2.5 py-2 text-micro text-prose-soft"
-                        >
-                          <span aria-hidden className="h-1 w-1 rounded-full bg-[var(--accent)]" />
-                          {link.label}
-                        </Link>
-                      </li>
-                    ))}
+                    {section.columns
+                      .flatMap((c) => c.links)
+                      .map((link) => (
+                        <li key={link.href}>
+                          <Link
+                            href={link.href}
+                            data-accent={link.accent}
+                            className="text-micro text-prose-soft flex items-center gap-2.5 py-2"
+                          >
+                            <span
+                              aria-hidden
+                              className="h-1 w-1 rounded-full bg-[var(--accent)]"
+                            />
+                            {link.label}
+                          </Link>
+                        </li>
+                      ))}
                   </ul>
                 </div>
               </div>
@@ -313,7 +329,7 @@ function MobileDrawer({ open, onClose }) {
           ))}
         </nav>
 
-        <div className="border-t border-paper-edge p-gutter">
+        <div className="border-paper-edge p-gutter border-t">
           <Button href="/contact" className="w-full">
             Start a conversation
           </Button>

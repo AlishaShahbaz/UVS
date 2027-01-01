@@ -33,13 +33,14 @@ export function HeroField() {
           backgroundImage:
             'radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--color-prose-inv-faint) 45%, transparent) 1px, transparent 0)',
           backgroundSize: '32px 32px',
-          maskImage: 'radial-gradient(ellipse 90% 70% at 50% 40%, black 20%, transparent 75%)',
+          maskImage:
+            'radial-gradient(ellipse 90% 70% at 50% 40%, black 20%, transparent 75%)',
         }}
       />
 
       {/* The sweep. Compositor-only properties, so it does not cost layout. */}
       <div
-        className="absolute left-1/2 top-1/2 h-[120vh] w-[120vh] -translate-x-1/2 -translate-y-1/2 motion-safe:animate-[drift_28s_ease-in-out_infinite]"
+        className="absolute top-1/2 left-1/2 h-[120vh] w-[120vh] -translate-x-1/2 -translate-y-1/2 motion-safe:animate-[drift_28s_ease-in-out_infinite]"
         style={{
           background:
             'radial-gradient(circle, color-mix(in srgb, var(--accent) 18%, transparent) 0%, transparent 55%)',
@@ -49,7 +50,7 @@ export function HeroField() {
       {/* A second, offset sweep at a different period, so the motion never
           resolves into an obvious loop. */}
       <div
-        className="absolute left-1/2 top-1/2 h-[80vh] w-[80vh] -translate-x-1/2 -translate-y-1/2 opacity-60 motion-safe:animate-[drift-alt_41s_ease-in-out_infinite]"
+        className="absolute top-1/2 left-1/2 h-[80vh] w-[80vh] -translate-x-1/2 -translate-y-1/2 opacity-60 motion-safe:animate-[drift-alt_41s_ease-in-out_infinite]"
         style={{
           background:
             'radial-gradient(circle, color-mix(in srgb, var(--accent) 12%, transparent) 0%, transparent 60%)',
@@ -58,7 +59,7 @@ export function HeroField() {
 
       {/* Grounding gradient, so headline contrast never depends on where the
           sweep happens to be. This is what keeps the hero WCAG-safe. */}
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/30" />
+      <div className="from-ink via-ink/70 to-ink/30 absolute inset-0 bg-gradient-to-t" />
 
       <style>{`
         @keyframes drift {

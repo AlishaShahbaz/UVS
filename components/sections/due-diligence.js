@@ -56,7 +56,7 @@ export function DueDiligence({ dueDiligence }) {
         <header className="flex flex-col gap-5">
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Eyebrow>Vendor due diligence</Eyebrow>
-            <span className="font-mono text-eyebrow uppercase tracking-[0.14em] text-prose-faint">
+            <span className="text-eyebrow text-prose-faint font-mono tracking-[0.14em] uppercase">
               Can I put them in my outsourcing register?
             </span>
           </div>
@@ -70,14 +70,14 @@ export function DueDiligence({ dueDiligence }) {
               a questionnaire, and sending them elsewhere loses them. */}
           <RegimeStrip />
 
-          <ul className="grid gap-px overflow-hidden rounded-panel border border-paper-edge bg-paper-edge md:grid-cols-2">
+          <ul className="rounded-panel border-paper-edge bg-paper-edge grid gap-px overflow-hidden border md:grid-cols-2">
             {dueDiligence.points.map((point, i) => (
-              <li key={point.title} className="flex flex-col gap-3 bg-paper p-7">
-                <span className="font-mono text-eyebrow uppercase tracking-[0.16em] text-[var(--accent)]">
+              <li key={point.title} className="bg-paper flex flex-col gap-3 p-7">
+                <span className="text-eyebrow font-mono tracking-[0.16em] text-[var(--accent)] uppercase">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <h3 className="text-h4 font-medium">{point.title}</h3>
-                <p className="text-micro leading-relaxed text-prose-soft">
+                <p className="text-micro text-prose-soft leading-relaxed">
                   {withPlaceholders(point.body)}
                 </p>
               </li>
@@ -86,39 +86,39 @@ export function DueDiligence({ dueDiligence }) {
 
           {/* The honest panel. Deliberately the loudest thing in the section. */}
           {dueDiligence.notYet && (
-            <div className="flex flex-col gap-3 rounded-panel border-2 border-[var(--accent)] bg-paper p-7">
-              <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-[var(--accent)]">
+            <div className="rounded-panel bg-paper flex flex-col gap-3 border-2 border-[var(--accent)] p-7">
+              <p className="text-eyebrow font-mono tracking-[0.16em] text-[var(--accent)] uppercase">
                 {dueDiligence.notYet.title}
               </p>
-              <p className="measure text-lead leading-relaxed text-prose">
+              <p className="measure text-lead text-prose leading-relaxed">
                 {withPlaceholders(dueDiligence.notYet.body)}
               </p>
             </div>
           )}
 
           {dueDiligence.note && (
-            <p className="measure border-l-2 border-paper-edge py-1 pl-6 text-micro leading-relaxed text-prose-soft">
+            <p className="measure border-paper-edge text-micro text-prose-soft border-l-2 py-1 pl-6 leading-relaxed">
               {withPlaceholders(dueDiligence.note)}
             </p>
           )}
 
-          <p className="text-micro leading-relaxed text-prose-faint">
+          <p className="text-micro text-prose-faint leading-relaxed">
             The underlying documents live with the engagement, not on this page. Our{' '}
             <Link
               href="/legal/security"
-              className="text-prose underline decoration-paper-edge underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
+              className="text-prose decoration-paper-edge underline underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
             >
               security practices
             </Link>{' '}
             and{' '}
             <Link
               href="/legal/privacy"
-              className="text-prose underline decoration-paper-edge underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
+              className="text-prose decoration-paper-edge underline underline-offset-4 transition-colors hover:text-[var(--accent)] hover:decoration-[var(--accent)]"
             >
               privacy notice
             </Link>{' '}
-            set out the standing position; the DPA, sub-processor list and transfer documentation are
-            shared during due diligence.
+            set out the standing position; the DPA, sub-processor list and transfer
+            documentation are shared during due diligence.
           </p>
         </div>
       </Container>

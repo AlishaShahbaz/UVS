@@ -68,12 +68,12 @@ export const posts = [
 
     /* The search question this page exists to answer, shown under the eyebrow
        the way the desk pages show theirs. */
-    question: 'Should we outsource our back office — and what breaks if we do?',
+    question: 'Should we outsource our back office, and what breaks if we do?',
 
     sections: [
       {
         id: 'what-it-is',
-        heading: 'What back office outsourcing actually means',
+        heading: 'What does back office outsourcing actually mean?',
         body: [
           'The back office is everything a customer never sees. Orders being keyed, documents being checked, invoices being reconciled, records being updated, alerts being reviewed. It produces no revenue directly and it is impossible to grow without.',
           '**Back office outsourcing** is handing some of that work to an external team, usually offshore, usually priced per seat or per transaction rather than per employee. The front office — sales, support, anything that speaks to a customer — is a separate decision and often a separate provider.',
@@ -82,7 +82,7 @@ export const posts = [
       },
       {
         id: 'what-moves',
-        heading: 'The functions that move well',
+        heading: 'Which functions move well?',
         body: [
           'Work moves cleanly when three things are true: the rules can be written down, the output can be checked, and a mistake is visible rather than silent. On that test, most of the back office qualifies.',
         ],
@@ -97,20 +97,20 @@ export const posts = [
       },
       {
         id: 'what-breaks',
-        heading: 'The functions that quietly break',
+        heading: 'Which functions quietly break?',
         body: [
           'The failure mode of back office outsourcing is almost never a dramatic collapse. It is a slow, unmeasured degradation in work nobody was watching, discovered a quarter late.',
           'Three categories break more often than they work:',
         ],
         list: [
-          '**Work with undocumented rules.** If the correct answer lives in one person’s head, no provider can reproduce it. The honest sequence is to write the rules down first and outsource second — and if writing them down turns out to be impossible, that is the answer.',
+          '**Work with undocumented rules.** If the correct answer lives in one person’s head, no provider can reproduce it. The honest sequence is to write the rules down first and outsource second, and if writing them down turns out to be impossible, that is the answer.',
           '**Judgement calls with asymmetric cost.** A wrong call that costs a customer relationship, a licence or a regulatory finding does not belong on a desk optimised for throughput, no matter whose desk it is.',
           '**Work that is really relationship management.** Named-account service, escalations from strategic customers, anything where the person on the other end expects to be known. Outsourcing this saves money and costs the account.',
         ],
       },
       {
         id: 'response-times',
-        heading: 'Why outsourced back office work slows down — and how to stop it',
+        heading: 'Why does outsourced back office work slow down?',
         body: [
           'Enough people search for why back office outsourcing slows response times that it is worth answering directly rather than pretending it does not happen.',
           'It happens for a specific reason, and the reason is not distance or timezone. It is that the work crossed a boundary without its escalation path crossing with it.',
@@ -125,7 +125,7 @@ export const posts = [
       },
       {
         id: 'choosing',
-        heading: 'How to choose a provider — the questions that separate them',
+        heading: 'How do you choose a provider?',
         body: [
           'Every provider will tell you they have trained staff, quality assurance and a dedicated account manager. None of that distinguishes anyone. These do:',
         ],
@@ -139,16 +139,16 @@ export const posts = [
       },
       {
         id: 'cost',
-        heading: 'What it costs, and the number that actually matters',
+        heading: 'What does it cost, and which number actually matters?',
         body: [
           'Offshore back office services are usually quoted per seat per month, or per transaction for well-defined work. Seat pricing is simpler; transaction pricing aligns incentives better, because the provider only earns more by doing more work rather than by staffing more people.',
-          'The number worth watching is not the rate. It is **cost per completed item**, including the exceptions your own team ends up handling. A cheap seat that returns 15% of items unresolved is more expensive than a dearer one that returns 2% — and only one of those two numbers appears on the invoice.',
-          'This is also where automation changes the arithmetic. If document extraction handles the routine share and people handle everything below a confidence threshold, cost stops scaling one-to-one with volume. That only works when whoever builds the system is answerable for the queue it produces — which is why we do both halves, and why [AI development](/services/ai-development) and the desks are priced as one decision rather than two.',
+          'The number worth watching is not the rate. It is **cost per completed item**, including the exceptions your own team ends up handling. A cheap seat that returns 15% of items unresolved is more expensive than a dearer one that returns 2%, and only one of those two numbers appears on the invoice.',
+          'This is also where automation changes the arithmetic. If document extraction handles the routine share and people handle everything below a confidence threshold, cost stops scaling one-to-one with volume. That only works when whoever builds the system is answerable for the queue it produces, which is why we do both halves, and why [AI development](/services/ai-development) and the desks are priced as one decision rather than two.',
         ],
       },
       {
         id: 'front-office',
-        heading: 'And if the front office is the real problem',
+        heading: 'What if the front office is the real problem?',
         body: [
           'Back office outsourcing is often the wrong first move. If your team is drowning, the volume is usually arriving through a channel a customer can see — a phone line nobody answers after five, an inbox with a two-day backlog, a chat widget that nobody staffs.',
           'That is a different decision, with different failure modes, and it is covered by [customer support outsourcing](/blog/customer-support-outsourcing) rather than by a back-office desk. [Email support outsourcing](/operations/email-support) and staffed phone coverage change what your customers experience; back office work changes what your team can get through. Both are worth doing. They are not interchangeable, and doing the second while the first is broken tends to hide the problem rather than fix it.',
@@ -186,7 +186,12 @@ export const posts = [
     /* Rendered as the closing block. Slugs resolve against operations and
        services, so a renamed desk cannot leave a dead link here. */
     related: {
-      operations: ['data-entry', 'order-taking', 'kyc-onboarding', 'transaction-monitoring'],
+      operations: [
+        'data-entry',
+        'order-taking',
+        'kyc-onboarding',
+        'transaction-monitoring',
+      ],
       services: ['ai-development'],
       /* Cross-linked so neither guide sits on two inbound links, below the
          floor of three the playbook sets for any page. */
@@ -226,26 +231,26 @@ export const posts = [
     ],
 
     excerpt:
-      'Everyone considering customer support outsourcing is really asking one question: will quality drop? It usually does, for a reason that has nothing to do with who is answering — and everything to do with what happens when they cannot.',
+      'Everyone considering customer support outsourcing is really asking one question: will quality drop? It usually does, for a reason that has nothing to do with who is answering, and everything to do with what happens when they cannot.',
 
     question: 'Will quality drop if we outsource support?',
 
     sections: [
       {
         id: 'what-it-covers',
-        heading: 'What customer support outsourcing actually covers',
+        heading: 'What does customer support outsourcing actually cover?',
         body: [
           '**Customer support outsourcing** means handing some or all of your inbound customer contact to an external team. In practice that is four channels and two tiers, and providers differ enormously in which of them they will actually take.',
-          'The channels are phone, chat, email and messaging. Most buyers start with one — usually the one that is currently on fire — and add the rest once the first works. Running them separately is common and is usually a mistake, because the same customer moves between them and expects to be recognised.',
-          'The tiers matter more. **Tier 1** is everything answerable from documented knowledge: where is my order, how do I reset this, what does this charge mean. **Tier 2** is everything requiring investigation, a system change, or a judgement call. Roughly 70–80% of contact volume is Tier 1 in most businesses, which is why outsourcing it is attractive — and why the boundary between the tiers is where the whole thing succeeds or fails.',
+          'The channels are phone, chat, email and messaging. Most buyers start with one, usually the one that is currently on fire, and add the rest once the first works. Running them separately is common and is usually a mistake, because the same customer moves between them and expects to be recognised.',
+          'The tiers matter more. **Tier 1** is everything answerable from documented knowledge: where is my order, how do I reset this, what does this charge mean. **Tier 2** is everything requiring investigation, a system change, or a judgement call. Roughly 70–80% of contact volume is Tier 1 in most businesses, which is why outsourcing it is attractive, and why the boundary between the tiers is where the whole thing succeeds or fails.',
         ],
       },
       {
         id: 'why-quality-drops',
-        heading: 'Why quality drops — and it is not the accent',
+        heading: 'Why does quality drop, and is it the accent?',
         body: [
           'The fear people bring to this decision is that an outsourced agent will be worse than an in-house one. That is the wrong thing to worry about. A trained agent working from good documentation resolves a Tier 1 contact just as well from anywhere.',
-          'What actually breaks is the **escalation path**. In-house, an agent who cannot resolve something stands up and asks the person who can. That conversation takes ninety seconds and the customer never knows it happened. Outsourced, that same agent has no one to stand up and ask. The contact goes into a queue, waits for an account manager, waits for someone at your end to notice, and comes back two days later — or does not come back at all and the customer churns quietly.',
+          'What actually breaks is the **escalation path**. In-house, an agent who cannot resolve something stands up and asks the person who can. That conversation takes ninety seconds and the customer never knows it happened. Outsourced, that same agent has no one to stand up and ask. The contact goes into a queue, waits for an account manager, waits for someone at your end to notice, and comes back two days later, or does not come back at all and the customer churns quietly.',
           'This is why quality metrics on outsourced support often look fine while satisfaction falls. First-response time is measured and looks good. Resolution rate is measured and looks good. What nobody measures is the share of contacts that crossed the tier boundary and what happened to them after they did.',
           'The three numbers that actually reveal it:',
         ],
@@ -257,13 +262,13 @@ export const posts = [
       },
       {
         id: 'tier-boundary',
-        heading: 'The tier boundary is a contract term, not a hope',
+        heading: 'Where does the tier boundary sit?',
         body: [
           'Most outsourced support arrangements define what the desk handles. Very few define what happens at the edge of it, which is precisely where the cost lands.',
           'A boundary that works has four things written down before anyone takes a call:',
         ],
         list: [
-          '**A named person at your end** who answers Tier 2 questions, with a response window on your side as well as the desk\'s. This is the part buyers resist and the part that determines the outcome.',
+          "**A named person at your end** who answers Tier 2 questions, with a response window on your side as well as the desk's. This is the part buyers resist and the part that determines the outcome.",
           '**A default action for the unanswerable.** When nobody at your end responds within the window, what does the agent do — hold, refund, escalate to a manager, tell the customer a timeframe? Undefined means improvised.',
           '**A route back into documentation.** Every escalation is a gap in the knowledge base. If resolved escalations do not get written up, the same contact escalates forever and the desk never gets cheaper.',
           '**Authority limits in writing.** What can the desk decide alone — a refund up to what value, a replacement under what conditions? Agents with no authority escalate everything; agents with unclear authority guess.',
@@ -271,7 +276,7 @@ export const posts = [
       },
       {
         id: 'channels',
-        heading: 'Which channel to move first',
+        heading: 'Which channel should you move first?',
         body: [
           'The honest answer is: the one where you are currently failing, not the one that is cheapest to move.',
           'Phone is usually where the damage is, because an unanswered call is gone in seconds and leaves no record. If calls are ringing out, [call center outsourcing](/operations/voice-calls) or a simpler [answering service](/operations/answering-service) fixes a measurable revenue leak rather than a comfort problem. If the gap is specifically evenings and weekends, [after-hours answering](/operations/after-hours-answering) is a narrower and much cheaper first step than full coverage.',
@@ -281,7 +286,7 @@ export const posts = [
       },
       {
         id: 'ai',
-        heading: 'Where AI belongs, and where it does not',
+        heading: 'Where does AI belong, and where does it not?',
         body: [
           'Enough people now search for how to choose AI agents for customer support outsourcing that it needs a straight answer rather than a sales pitch.',
           'AI is genuinely good at the repetitive share — the same twenty questions that make up most of Tier 1. [AI agents](/services/ai-agents) handling those well is the difference between a desk that scales with volume and one that scales with headcount. On the phone, [AI voice agents](/services/ai-voice-agents) can carry a first-line conversation and route properly.',
@@ -292,7 +297,7 @@ export const posts = [
       },
       {
         id: 'choosing',
-        heading: 'How to choose between customer support outsourcing companies',
+        heading: 'How do you choose between customer support outsourcing companies?',
         body: [
           'Every provider claims trained agents, quality assurance and 24/7 coverage. None of it separates them. These questions do:',
         ],
@@ -306,11 +311,11 @@ export const posts = [
       },
       {
         id: 'cost',
-        heading: 'What outsourced customer support costs',
+        heading: 'What does outsourced customer support cost?',
         body: [
           'Pricing comes in three shapes. **Per seat** is a monthly rate for a full-time agent — simplest, and best when volume is steady. **Per contact** aligns incentives better but needs a clear definition of what closes a contact. **Per minute** appears on phone work and rewards short calls, which is not the same as good ones.',
           'The number to compare is not the seat rate. It is the **fully loaded cost per resolved contact**, including the time your own team spends on escalations. A desk at a low rate that escalates 20% of contacts is consuming your senior people; one at a higher rate escalating 5% may be cheaper in total and is certainly cheaper in attention.',
-          'Cost reduction in the range of 50–60% against in-house is the usual claim in this industry, ours included — and it is honest only with the basis stated: it compares against fully loaded local employment cost, and it does not hold in month one, when documentation and training absorb the difference. Any provider quoting a saving without naming the comparison is quoting a number they have not defined.',
+          'Cost reduction in the range of 50–60% against in-house is the usual claim in this industry, ours included, and it is honest only with the basis stated: it compares against fully loaded local employment cost, and it does not hold in month one, when documentation and training absorb the difference. Any provider quoting a saving without naming the comparison is quoting a number they have not defined.',
           'Back-office work prices differently again, because it is measured on completion rather than on conversation. If the queue you are worried about is documents and records rather than customers, [back office outsourcing](/blog/back-office-outsourcing) covers that decision separately.',
         ],
       },
@@ -335,7 +340,7 @@ export const posts = [
       },
       {
         q: 'Should AI handle outsourced customer support?',
-        a: 'For the repetitive share of Tier 1, yes — that is where it earns its place. It should not make decisions with asymmetric cost, such as refunds, compliance dispositions or policy exceptions. Watch for deflection rates quoted without a satisfaction number beside them: deflection measures customers who stopped asking, which is not the same as customers who were helped.',
+        a: 'For the repetitive share of Tier 1, yes, that is where it earns its place. It should not make decisions with asymmetric cost, such as refunds, compliance dispositions or policy exceptions. Watch for deflection rates quoted without a satisfaction number beside them: deflection measures customers who stopped asking, which is not the same as customers who were helped.',
       },
       {
         q: 'What is the difference between a dedicated and a pooled support team?',
@@ -344,7 +349,12 @@ export const posts = [
     ],
 
     related: {
-      operations: ['live-chat-support', 'voice-calls', 'email-support', 'answering-service'],
+      operations: [
+        'live-chat-support',
+        'voice-calls',
+        'email-support',
+        'answering-service',
+      ],
       services: ['ai-agents'],
       posts: ['back-office-outsourcing'],
     },

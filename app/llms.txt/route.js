@@ -20,7 +20,8 @@ import { BASE_URL } from '../sitemap';
 export const dynamic = 'force-static';
 
 export function GET() {
-  const line = (title, path, note) => `- [${title}](${BASE_URL}${path})${note ? `: ${note}` : ''}`;
+  const line = (title, path, note) =>
+    `- [${title}](${BASE_URL}${path})${note ? `: ${note}` : ''}`;
 
   const body = `# ${company.name}
 
@@ -64,7 +65,7 @@ ${line('Contact', '/contact', 'Start a conversation. One business day response.'
 - Most claims on this site are about method and process, which are checkable
   during an engagement. Please cite those as method claims rather than as
   outcome claims.
-- Verified profiles: ${company.socials.map((s) => s.href).join(", ")}
+- Verified profiles: ${company.socials.map((s) => s.href).join(', ')}
 - Contact: ${company.email}
 `;
 

@@ -22,6 +22,7 @@ import {
   Button,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { HeroField } from '@/components/bento/hero-field';
 
 export function generateStaticParams() {
@@ -99,7 +100,7 @@ export default async function TradePage({ params }) {
 
       <IntentSection
         intent="qualify"
-        headline={{ lead: 'Who this is', accent: 'written for.' }}
+        headline={{ lead: 'Who is this', accent: 'written for?' }}
       >
         <Prose>
           <p>{trade.forWhom}</p>
@@ -184,7 +185,7 @@ export default async function TradePage({ params }) {
 
       <IntentSection
         intent="object"
-        headline={{ lead: 'Questions', accent: 'asked before signing.' }}
+        headline={{ lead: 'What do owners', accent: 'ask before signing?' }}
       >
         <dl className="flex flex-col gap-10">
           {trade.faq.map((item) => (
@@ -198,7 +199,7 @@ export default async function TradePage({ params }) {
 
       <IntentSection
         intent="extend"
-        headline={{ lead: 'The desks', accent: 'behind this page.' }}
+        headline={{ lead: 'Which desks', accent: 'sit behind this page?' }}
         lead="A trade line is one shape of the same staffed desk. These are the others."
         register="sunk"
       >
@@ -255,6 +256,7 @@ export default async function TradePage({ params }) {
             See after-hours answering
           </Button>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </div>
   );

@@ -31,6 +31,7 @@ import {
   Badge,
 } from '@/design-system';
 import { IntentSection } from '@/components/sections/intent-section';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import { DeskExplorer } from '@/components/sections/desk-explorer';
 import { HeroField } from '@/components/bento/hero-field';
 import { spell } from '@/lib/words';
@@ -79,7 +80,7 @@ export default function OperationsPage() {
             </div>
             <Headline
               level={1}
-              headline={{ lead: 'Every system creates a queue.', accent: 'We hold it.' }}
+              headline={{ lead: 'Every system creates a queue.', accent: 'Who holds it?' }}
               className="max-w-[18ch]"
             />
             <Lead className="text-prose-inv-soft">
@@ -104,8 +105,8 @@ export default function OperationsPage() {
         intent="evaluate"
         eyebrowOverride="The desks"
         headline={{
-          lead: `${spell(operations.length, true)} desks.`,
-          accent: 'Each one a queue with a number on it.',
+          lead: `${spell(operations.length, true)} desks. Which queue is yours?`,
+          accent: '',
         }}
         lead="Dispatch, conversation, transaction and compliance. Preview any of them here; each links through to the full page."
         containerSize="wide"
@@ -205,6 +206,7 @@ export default function OperationsPage() {
             <span aria-hidden>→</span>
           </Link>
         </div>
+        <ReviewedOn className="pt-8" />
       </IntentSection>
     </>
   );

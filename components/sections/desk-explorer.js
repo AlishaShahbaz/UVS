@@ -77,15 +77,12 @@ export function DeskExplorer({ groups }) {
     [],
   );
 
-  const open = useCallback(
-    (index, immediate = false) => {
-      clearTimeout(closeTimer.current);
-      clearTimeout(openTimer.current);
-      if (immediate) setActive(index);
-      else openTimer.current = setTimeout(() => setActive(index), OPEN_DELAY_MS);
-    },
-    [],
-  );
+  const open = useCallback((index, immediate = false) => {
+    clearTimeout(closeTimer.current);
+    clearTimeout(openTimer.current);
+    if (immediate) setActive(index);
+    else openTimer.current = setTimeout(() => setActive(index), OPEN_DELAY_MS);
+  }, []);
 
   /* Leaving the component returns to the first desk rather than emptying the
      panel. An empty panel is a hole in the layout; a resting state is not. */
@@ -117,14 +114,14 @@ export function DeskExplorer({ groups }) {
     >
       {/* ── The rail ─────────────────────────────────────────────────── */}
       <div
-        className="flex flex-col gap-6 lg:border-r lg:border-paper-edge lg:pr-8"
+        className="lg:border-paper-edge flex flex-col gap-6 lg:border-r lg:pr-8"
         role="tablist"
         aria-orientation="vertical"
         aria-label="Operations desks"
       >
         {groups.map((group) => (
           <div key={group.name} className="flex flex-col gap-1.5">
-            <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+            <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
               {group.name}
             </p>
             <ul className="flex flex-col">
@@ -157,7 +154,9 @@ export function DeskExplorer({ groups }) {
                             : 'bg-paper-edge group-hover:bg-[var(--accent)]',
                         )}
                       />
-                      <span className="text-h4 font-medium leading-tight">{operation.title}</span>
+                      <span className="text-h4 leading-tight font-medium">
+                        {operation.title}
+                      </span>
                     </button>
                   </li>
                 );
@@ -166,7 +165,7 @@ export function DeskExplorer({ groups }) {
           </div>
         ))}
 
-        <p className="hidden text-micro leading-relaxed text-prose-faint lg:block">
+        <p className="text-micro text-prose-faint hidden leading-relaxed lg:block">
           Hover or focus a desk to preview it. Select one to open the full page.
         </p>
       </div>
@@ -177,7 +176,7 @@ export function DeskExplorer({ groups }) {
         <span
           aria-hidden
           key={`seam-${active}`}
-          className="absolute left-0 top-0 hidden h-full w-px origin-top animate-[seam_500ms_var(--ease-out-quint)] bg-[var(--accent)] lg:block"
+          className="absolute top-0 left-0 hidden h-full w-px origin-top animate-[seam_500ms_var(--ease-out-quint)] bg-[var(--accent)] lg:block"
           style={{ '--accent': undefined }}
           data-accent={current.accent}
         />
@@ -232,17 +231,19 @@ function DeskPanel({ operation, active, id }) {
     >
       <div className="flex flex-col gap-4">
         <p className="rule-eyebrow">{operation.eyebrow}</p>
-        <h3 className="text-h2 font-medium leading-[1.06] [text-wrap:balance]">
+        <h3 className="text-h2 leading-[1.06] font-medium [text-wrap:balance]">
           {operation.headline.lead}{' '}
           <span className="accent-phrase text-prose-soft">{operation.headline.accent}</span>
         </h3>
-        <p className="measure text-lead leading-relaxed text-prose-soft">{operation.summary}</p>
+        <p className="measure text-lead text-prose-soft leading-relaxed">
+          {operation.summary}
+        </p>
       </div>
 
       {/* The mechanism, compressed to its stages. */}
       {operation.mechanism?.nodes?.length > 0 && (
         <div className="flex flex-col gap-3">
-          <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+          <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
             How it works
           </p>
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-2">
@@ -253,14 +254,14 @@ function DeskPanel({ operation, active, id }) {
                     →
                   </span>
                 )}
-                <span className="rounded-full border border-paper-edge px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-prose-soft">
+                <span className="border-paper-edge text-prose-soft rounded-full border px-3 py-1 font-mono text-[10px] tracking-[0.12em] uppercase">
                   {node}
                 </span>
               </li>
             ))}
           </ol>
           {operation.mechanism.branchLabel && (
-            <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--accent)]">
+            <p className="font-mono text-[10px] tracking-[0.12em] text-[var(--accent)] uppercase">
               exit — {operation.mechanism.branchLabel}
             </p>
           )}
@@ -270,14 +271,14 @@ function DeskPanel({ operation, active, id }) {
       {/* Who it is for. The qualify rung, in miniature. */}
       {niches.length > 0 && (
         <div className="flex flex-col gap-3">
-          <p className="font-mono text-eyebrow uppercase tracking-[0.16em] text-prose-faint">
+          <p className="text-eyebrow text-prose-faint font-mono tracking-[0.16em] uppercase">
             Built for
           </p>
           <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
             {niches.map((segment) => (
               <li
                 key={segment.niche}
-                className="flex items-start gap-2.5 text-micro leading-relaxed text-prose-soft"
+                className="text-micro text-prose-soft flex items-start gap-2.5 leading-relaxed"
               >
                 <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-[var(--accent)]" />
                 {segment.label}
@@ -287,18 +288,21 @@ function DeskPanel({ operation, active, id }) {
         </div>
       )}
 
-      <div className="flex flex-wrap items-center gap-4 border-t border-paper-edge pt-6">
+      <div className="border-paper-edge flex flex-wrap items-center gap-4 border-t pt-6">
         <Link
           href={`/operations/${operation.slug}`}
           tabIndex={active ? undefined : -1}
-          className="group inline-flex items-center gap-2 rounded-full bg-prose px-6 py-3 text-micro font-medium text-paper transition-opacity hover:opacity-90"
+          className="group bg-prose text-micro text-paper inline-flex items-center gap-2 rounded-full px-6 py-3 font-medium transition-opacity hover:opacity-90"
         >
           Open the {operation.title} desk
-          <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-0.5">
+          <span
+            aria-hidden
+            className="transition-transform duration-300 group-hover:translate-x-0.5"
+          >
             →
           </span>
         </Link>
-        <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-prose-faint">
+        <span className="text-prose-faint font-mono text-[10px] tracking-[0.12em] uppercase">
           {operation.faq.length} questions · {operation.process.length} stages
         </span>
       </div>

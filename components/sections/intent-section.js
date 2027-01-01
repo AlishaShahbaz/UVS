@@ -35,12 +35,14 @@ export function IntentSection({
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Eyebrow>{eyebrowOverride ?? rung?.label ?? intent}</Eyebrow>
             {rung?.question && (
-              <span className="font-mono text-eyebrow uppercase tracking-[0.14em] text-prose-faint">
+              <span className="text-eyebrow text-prose-faint font-mono tracking-[0.14em] uppercase">
                 {rung.question}
               </span>
             )}
           </div>
-          {headline && <Headline level={headingLevel} headline={headline} className="max-w-4xl" />}
+          {headline && (
+            <Headline level={headingLevel} headline={headline} className="max-w-4xl" />
+          )}
           {lead && <Lead>{lead}</Lead>}
         </header>
         {children && <div className={cn('mt-12 md:mt-16')}>{children}</div>}

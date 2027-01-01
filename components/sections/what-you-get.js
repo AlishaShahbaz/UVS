@@ -44,9 +44,18 @@ const SAMPLE_REPORT = [
 ];
 
 const SAMPLE_RULE = [
-  { test: 'Water, gas or no heat in a house with children or an elderly resident', then: 'Ring the on-call engineer. Keep ringing.' },
-  { test: 'Any other emergency word', then: 'Take the detail, text the on-call engineer, confirm receipt.' },
-  { test: 'Quote, booking or question', then: 'Take it fully. It goes in the morning report.' },
+  {
+    test: 'Water, gas or no heat in a house with children or an elderly resident',
+    then: 'Ring the on-call engineer. Keep ringing.',
+  },
+  {
+    test: 'Any other emergency word',
+    then: 'Take the detail, text the on-call engineer, confirm receipt.',
+  },
+  {
+    test: 'Quote, booking or question',
+    then: 'Take it fully. It goes in the morning report.',
+  },
   { test: 'Sales call', then: 'Ends there. You never hear about it.' },
 ];
 
@@ -67,7 +76,7 @@ export function WhatYouGet() {
 
           <p className="text-h4 m-0 font-medium">{SAMPLE_MESSAGE.from}</p>
 
-          <p className="text-micro text-[var(--accent)] m-0 font-mono tracking-wide uppercase">
+          <p className="text-micro m-0 font-mono tracking-wide text-[var(--accent)] uppercase">
             {SAMPLE_MESSAGE.reason}
           </p>
 
@@ -81,8 +90,8 @@ export function WhatYouGet() {
         </div>
 
         <p className="text-micro text-prose-faint m-0 leading-relaxed">
-          Delivered where you want it — text, email, or straight into your
-          system. The fields are yours to set.
+          Delivered where you want it — text, email, or straight into your system. The
+          fields are yours to set.
         </p>
       </figure>
 
@@ -115,9 +124,8 @@ export function WhatYouGet() {
         </dl>
 
         <p className="text-micro text-prose-faint m-0 leading-relaxed">
-          Overnight arrives as a worked list, not a voicemail box. The counts
-          are what turn &ldquo;the phone rang a lot&rdquo; into a number you
-          can plan against.
+          Overnight arrives as a worked list, not a voicemail box. The counts are what turn
+          &ldquo;the phone rang a lot&rdquo; into a number you can plan against.
         </p>
       </figure>
 
@@ -143,7 +151,10 @@ export function WhatYouGet() {
           </thead>
           <tbody>
             {SAMPLE_RULE.map((row) => (
-              <tr key={row.test} className="border-paper-edge border-b last:border-0 align-top">
+              <tr
+                key={row.test}
+                className="border-paper-edge border-b align-top last:border-0"
+              >
                 <th
                   scope="row"
                   className="text-prose-soft w-[46%] py-3 pr-3 text-sm leading-relaxed font-normal"
@@ -157,8 +168,8 @@ export function WhatYouGet() {
         </table>
 
         <p className="text-micro text-prose-faint m-0 leading-relaxed">
-          Written before the desk opens and agreed with you, so no agent is
-          ever deciding on the night what counts as urgent.
+          Written before the desk opens and agreed with you, so no agent is ever deciding on
+          the night what counts as urgent.
         </p>
       </figure>
     </div>

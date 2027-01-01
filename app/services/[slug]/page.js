@@ -11,6 +11,7 @@
  */
 
 import { notFound } from 'next/navigation';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import {
   serviceBySlug,
   serviceSlugs,
@@ -123,6 +124,7 @@ export default async function ServicePage({ params }) {
         relatedBase="/services"
         relatedLabel="Related services"
       />
+      <ReviewedOn className="mx-auto w-full max-w-6xl px-6 pb-16" />
     </div>
   );
 }

@@ -10,6 +10,7 @@
  */
 
 import { notFound } from 'next/navigation';
+import { ReviewedOn } from '@/components/sections/reviewed-on';
 import {
   operationBySlug,
   operationSlugs,
@@ -141,6 +142,7 @@ export default async function OperationPage({ params }) {
         headline={{ lead: 'Tell us the volume,', accent: 'we will tell you the shape.' }}
         body="Send us a week of real numbers — calls, chats, tickets, documents — and we will come back with a coverage model and what it would cost."
       />
+      <ReviewedOn className="mx-auto w-full max-w-6xl px-6 pb-16" />
     </div>
   );
 }
